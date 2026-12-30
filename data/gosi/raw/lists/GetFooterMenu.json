@@ -1,0 +1,269 @@
+{
+ "FooterMenuList": [
+  {
+   "Created": null,
+   "ID": 11,
+   "Title": "روابط مهمة",
+   "MenuList": [
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "وزارة المالية",
+     "Icon": "",
+     "RouterLink": "https://www.mof.gov.sa/Pages/default.aspx"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "وزارة الموارد البشرية والتنمية الاجتماعية ",
+     "Icon": "",
+     "RouterLink": "https://hrsd.gov.sa/"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "المنصة الوطنية",
+     "Icon": "",
+     "RouterLink": "https://my.gov.sa/ar"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "الجمعية الدولية للضمان الاجتماعي (ISSA)",
+     "Icon": "",
+     "RouterLink": "https://ww1.issa.int/"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "منصة المشاركة الإلكترونية",
+     "Icon": "",
+     "RouterLink": "https://eparticipation.my.gov.sa/"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "الإستراتيجية الوطنية للبيانات و الذكاء الاصطناعي",
+     "Icon": "",
+     "RouterLink": "https://ai.sa/index-ar.html"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "منصة البيانات المفتوحة",
+     "Icon": "",
+     "RouterLink": "https://od.data.gov.sa/ar"
+    }
+   ]
+  },
+  {
+   "Created": null,
+   "ID": 12,
+   "Title": "قنوات التواصل الاجتماعي",
+   "MenuList": [
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "فيسبوك",
+     "Icon": "icon-facebook1",
+     "RouterLink": "https://www.facebook.com/SaudiGOSI"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "تويتر",
+     "Icon": "icon-twitter2",
+     "RouterLink": "https://www.twitter.com/saudigosi"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "لينكد ان",
+     "Icon": "icon-linkedin1",
+     "RouterLink": "https://www.linkedin.com/company/general-organization-for-social-insurance"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "يوتيوب",
+     "Icon": "icon-youtube1",
+     "RouterLink": "https://www.youtube.com/user/SaudiGOSI"
+    }
+   ]
+  },
+  {
+   "Created": null,
+   "ID": 13,
+   "Title": "تطبيقات الجوال ",
+   "MenuList": [
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "متجر أبل",
+     "Icon": "assets/images/apple-app-store-transparent-236e0741.svg",
+     "RouterLink": "/ar/MobileApp"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "متجر جوجل",
+     "Icon": "assets/images/google-play-store-transparent-4a34ba3a.svg",
+     "RouterLink": "/ar/MobileApp"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "متجر هواوي",
+     "Icon": "assets/images/huaweiApp.svg",
+     "RouterLink": "/ar/MobileApp"
+    }
+   ]
+  },
+  {
+   "Created": null,
+   "ID": 14,
+   "Title": "الرقم المجاني",
+   "MenuList": [
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "8001243344",
+     "Icon": "",
+     "RouterLink": "tel:8001243344"
+    }
+   ]
+  },
+  {
+   "Created": null,
+   "ID": 10,
+   "Title": "الدعم والمساندة",
+   "MenuList": [
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "اتصل بنا",
+     "Icon": "",
+     "RouterLink": "/ContactUs"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "الأسئلة الشائعة",
+     "Icon": "",
+     "RouterLink": "/ContactUs/Faq/BySubject"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "المشاركة الإلكترونية",
+     "Icon": "",
+     "RouterLink": "/CommunityParticipation"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "بلاغ عن فساد",
+     "Icon": "",
+     "RouterLink": "/Pages/ReportCorruption"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "خريطة الموقع",
+     "Icon": "",
+     "RouterLink": "/SiteMap"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "التوظيف",
+     "Icon": "",
+     "RouterLink": "https://career.gosi.gov.sa/ar"
+    }
+   ]
+  },
+  {
+   "Created": null,
+   "ID": 9,
+   "Title": "عن المؤسسة",
+   "MenuList": [
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "عن المؤسسة",
+     "Icon": "",
+     "RouterLink": "/AboutGOSI"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "الأخبار و الفعاليات",
+     "Icon": "",
+     "RouterLink": "/MediaCenter"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "اتفاقية الاستخدام",
+     "Icon": "",
+     "RouterLink": "/Pages/TermsofUse"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "الخصوصية وسرية البيانات",
+     "Icon": "",
+     "RouterLink": "/Pages/PrivacyPolicy"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "سياسة حرية المعلومات ",
+     "Icon": "",
+     "RouterLink": "/Pages/Info-Rights.aspx"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "سياسة أمن المنصة",
+     "Icon": "",
+     "RouterLink": "/Pages/PlatformSecurityPolicy"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "اتفاقية مستوى الخدمة",
+     "Icon": "",
+     "RouterLink": "/Pages/SLA.aspx"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "الشروط والأحكام",
+     "Icon": "",
+     "RouterLink": "/Pages/TermsandConditions"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "النشرة البريدية ",
+     "Icon": "",
+     "RouterLink": "https://www.gosi.gov.sa/ar/AboutGOSI/Subscription"
+    },
+    {
+     "Created": null,
+     "ID": 0,
+     "Title": "سياسة التعامل مع الشكاوى ورضا العملاء",
+     "Icon": "",
+     "RouterLink": "https://www.gosi.gov.sa/ar/Pages/CHACSPolicy"
+    }
+   ]
+  }
+ ],
+ "LastPublishedDate": "2026/12/10 07:08:01 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

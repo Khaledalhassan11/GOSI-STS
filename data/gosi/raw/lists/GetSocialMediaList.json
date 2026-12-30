@@ -1,0 +1,60 @@
+{
+ "ItemsCount": 6,
+ "DisplayTitle": "SocialMediaList",
+ "SocialMediaList": [
+  {
+   "Created": null,
+   "ID": 5,
+   "Title": "الفعاليات والأحداث",
+   "Icon": "icon",
+   "RouterLink": "https://www.gosi.gov.sa/ar/MediaCenter/Events",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 6,
+   "Title": "الأخبار",
+   "Icon": "icon",
+   "RouterLink": "https://www.gosi.gov.sa/ar/MediaCenter/News",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "اليوتيوب",
+   "Icon": "icon",
+   "RouterLink": "https://www.youtube.com/user/SaudiGOSI",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "تويتر",
+   "Icon": "icon",
+   "RouterLink": "https://www.twitter.com/saudigosi",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "لينكد إن",
+   "Icon": "icon",
+   "RouterLink": "https://www.linkedin.com/company/general-organization-for-social-insurance?original_referer=https%3A%2F%2Fwww.gosi.gov.sa%2F",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 4,
+   "Title": "الفيسوبك",
+   "Icon": "icon",
+   "RouterLink": "https://www.facebook.com/SaudiGOSI",
+   "ShortDescription": ""
+  }
+ ],
+ "LastPublishedDate": "2026/12/10 07:11:59 AM",
+ "SeoMetaDescription": "اكتشف جهود المؤسسة العامة للتأمينات الاجتماعية في تعزيز المشاركة المجتمعية والمسؤولية الاجتماعية من خلال مبادرات متنوعة وبرامج توعوية تسهم في تنمية المجتمع وتحقيق التنمية المستدامة.",
+ "SeoKeywords": "المشاركة المجتمعية المسؤولية الاجتماعية التوعية المجتمعية دعم المجتمع التنمية المستدامة برامج التوعية العمل التطوعي دعم المبادرات,  مشاركة مجتمعية مسؤولية اجتماعية برامج توعية دعم المجتمع تنمية مستدامة عمل تطوعي مبادرات اجتماعية توعية عامة مشاريع خيرية ال",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

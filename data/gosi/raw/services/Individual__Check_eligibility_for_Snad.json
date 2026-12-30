@@ -1,0 +1,242 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 85,
+  "Title": "التحقق من أهلية ساند",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الخدمات الاستباقية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، بحيث تتيح للمستفيدين&#160; إمكانية التحقق من أهلية المشتركين السعوديين للاستفادة من نظام ساند من خلال إدخال أرقام هويتهم الوطنية دون الحاجة لمراجعة الجهة​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "لا يوجد<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/V7QP--cYOPo?si=_5qY7RhaCLFMJFTX%22",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/bysubject/FAQ4",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/CheckSANEDEligibility.pdf",
+  "Icon": "icon-virtualVisit\n",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "3/18/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/21/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 66,
+    "Title": "استئناف صرف مستحقات التعطل عن العمل ",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-resumptionOfUnemploymentCompensationPayments",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Resumption_of_unemployment_compensation_payments",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب الاستئناف لصرف التعطل عن العمل (ساند).",
+    "TargetedRoleList": [
+     "21",
+     "11",
+     "15",
+     "19"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 65,
+    "Title": "صرف مستحقات التعطل عن العمل",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-requestUnemploymentInsuranceBenefits",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Request_Unemployment_Insurance_Benefits",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب صرف مستحقات التعطل عن العمل (ساند).",
+    "TargetedRoleList": [
+     "21",
+     "19",
+     "11",
+     "15",
+     "8",
+     "23"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 79,
+    "Title": "طلب الاستثناء من المهلة النظامية للتقديم على منفعة ساند",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-aggregationRequest",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "RequestExcemption",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب الاستثناء من المهلة النظامية للتقديم على منفعة التعطل عن العمل (ساند).",
+    "TargetedRoleList": [
+     "8",
+     "11"
+    ]
+   }
+  ],
+  "ResponseTimeName": "فوري",
+  "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Check_eligibility_for_Snad",
+  "ServiceRequirements": "لا يوجد<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br>",
+  "ShortDescription": "تحقق من أهليتك لنظام ساند. ",
+  "Steps": "<div><ol><li><span id=\"ms-rterangecursor-start\"></span>&#160;الضغط على ابدأ الخدمة&#160;</li><li>&#160;إدخال رقم الهوية الوطنية ورمز التحقق&#160;</li><li>&#160;النقر على زر تحقق​<span id=\"ms-rterangecursor-end\"></span></li></ol></div><br>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 21,
+    "Title": "الشباب",
+    "DisplayTitle": "الشباب - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 19,
+    "Title": "النساء او المرأة",
+    "DisplayTitle": "النساء او المرأة - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 16,
+    "Title": "ذوي الإعاقة",
+    "DisplayTitle": "ذوي الإعاقة - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 11,
+    "Title": "ساند",
+    "DisplayTitle": "ساند - التأمينات",
+    "Icon": "icon-arab1"
+   },
+   {
+    "Created": null,
+    "ID": 23,
+    "Title": "الأشخاص ذوي الدخل المحدود",
+    "DisplayTitle": "الأشخاص ذوي الدخل- المحدود التأمينات",
+    "Icon": ""
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/CheckSANEDEligibility.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

@@ -1,0 +1,96 @@
+import asyncio
+import contextlib
+
+import numpy as np
+import pytest
+
+from gosi import config, tts
+from gosi.speechnorm import normalize
+from tests.gosi.fake_wittify import FakeWittify
+
+
+@pytest.fixture
+def key(monkeypatch):
+    monkeypatch.setattr(config, "WITTIFY_TTS_API_KEY", "test-key")
+    monkeypatch.setattr(config, "TTS_TIMEOUT_S", 3.0)
+
+
+def dominant_hz(pcm):
+    return np.argmax(np.abs(np.fft.rfft(pcm))) * 16_000 / pcm.size
+
+
+async def test_streams_16k_audio_over_one_connection(key, monkeypatch):
+    async with FakeWittify() as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", server.url)
+        voice = tts.WittifyTTS()
+        for line in ("السلام عليكم ورحمة الله وبركاته", "اتصل على 199044"):
+            parts = [p async for p in voice.stream(line, "reem")]
+            pcm = np.concatenate(parts)
+            expected = 0.03 * len(normalize(line))
+            assert len(parts) > 1, "audio should arrive before the line is finished"
+            assert abs(pcm.size / 16_000 - expected) < 0.01
+            assert abs(dominant_hz(pcm) - 440) < 5, "resampling must keep the pitch"
+        await voice.close()
+    assert server.connections == 1
+    assert server.requests[0]["voice"] == "reem" and server.requests[0]["dialect"] == "najdi"
+    assert "199044" not in server.requests[1]["text"]
+
+
+async def test_barge_in_cancels_and_next_line_is_clean(key, monkeypatch):
+    async with FakeWittify(seconds_per_char=0.2, delay=0.01) as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", server.url)
+        voice = tts.WittifyTTS()
+        async with contextlib.aclosing(voice.stream("جملة طويلة جداً يقاطعها المتصل", "rakan")) as audio:
+            async for _ in audio:
+                break
+        pcm = np.concatenate([p async for p in voice.stream("تفضل", "rakan")])
+        assert abs(pcm.size / 16_000 - 0.8) < 0.01, "audio of the interrupted line leaked into the next"
+        await voice.close()
+    assert len(server.cancelled) == 1 and server.connections == 1
+
+
+async def test_cancelled_before_start_still_recovers(key, monkeypatch):
+    async with FakeWittify(seconds_per_char=0.2, delay=0.01) as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", server.url)
+        voice = tts.WittifyTTS()
+        await voice.connect()
+
+        async def speak():
+            async with contextlib.aclosing(voice.stream("سطر أول طويل", "rakan")) as audio:
+                async for _ in audio:
+                    pass
+
+        task = asyncio.create_task(speak())
+        await asyncio.sleep(0)
+        await asyncio.sleep(0)
+        task.cancel()
+        with contextlib.suppress(asyncio.CancelledError):
+            await task
+        pcm = np.concatenate([p async for p in voice.stream("تفضل", "rakan")])
+        assert abs(pcm.size / 16_000 - 0.8) < 0.01
+        await voice.close()
+
+
+async def test_error_then_next_line_works(key, monkeypatch):
+    async with FakeWittify() as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", server.url)
+        voice = tts.WittifyTTS()
+        with pytest.raises(tts.TTSError, match="bad_request"):
+            [p async for p in voice.stream("خطأ", "reem")]
+        assert [p async for p in voice.stream("تمام", "reem")]
+        await voice.close()
+
+
+async def test_reconnects_when_dropped_before_audio(key, monkeypatch):
+    async with FakeWittify(drop_first=True) as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", server.url)
+        assert (await tts.synthesize("تمام", "reem")).size
+        assert server.connections == 2
+
+
+async def test_bad_key_says_so(key, monkeypatch):
+    async with FakeWittify(key="another") as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", server.url)
+        with pytest.raises(tts.TTSError, match="WITTIFY_TTS_API_KEY"):
+            await tts.synthesize("تمام", "reem")
+        assert server.connections == 1, "a wrong key must not be retried"

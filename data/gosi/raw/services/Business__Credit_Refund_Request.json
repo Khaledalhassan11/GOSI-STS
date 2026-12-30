@@ -1,0 +1,193 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 26,
+  "Title": "رد رصيد دائن",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الخدمات الاستباقية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p></p><p></p><p></p><div><div><span id=\"ms-rterangepaste-start\"></span><p style=\"background-color&#58;rgb(255, 255, 255);\">من&#160;داخل&#160;المملكة&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p style=\"background-color&#58;rgb(255, 255, 255);\">&#160;من خارج المملكة&#160;&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"></p><div style=\"background-color&#58;rgb(255, 255, 255);\"><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br><br></div></div><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br><br><br></div></div>",
+  "Description": "<p></p><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية تتيح لصاحب العمل استرداد الرصيد بسهولة لحسابه البنكي بعد الاحتفاظ بما يساوي قيمة اشتراكات 3 أشهر في حساب المنشأة لدى التأمينات الاجتماعية دون الحاجة لمراجعة الجهة.​<span id=\"ms-rterangepaste-end\"></span>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "لا&#160;يوجد&#160;<br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/esNVEV3qcao?si=nLg5jfcDWfTPQlDC",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/byuser/FAQ11",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/CreditrefundrequestAR.pdf",
+  "Icon": "icon-PayUpdate",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "3/14/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "2/2/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 25,
+    "Title": "إنهاء نشاط منشأة",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-TerminationOfTheActivityOfAFacility",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Terminate_Establishment_",
+    "ShortDescription": "اطلب إنهاء نشاط المنشأة غير المسجلة استباقيًا.",
+    "TargetedRoleList": [
+     "1",
+     "3"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 27,
+    "Title": "تحويل الرصيد الدائن بين فروع المنشأة",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-TransferringCreditBranches",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Transfer_Credit_Between_Branches_",
+    "ShortDescription": "حوّل الرصيد الدائن بين فروع المنشأة.",
+    "TargetedRoleList": [
+     "1",
+     "5"
+    ]
+   }
+  ],
+  "ResponseTimeName": "4 أيام عمل",
+  "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Credit_Refund_Request",
+  "ServiceRequirements": "<p></p><div><span style=\"font-size&#58;13px;\"></span></div><div><div>*وجود رصيد دائن يغطي أكثر من اشتراكات ثلاثة أشهر.</div><div>* وجود رقم حساب آيبان مسجل ونشيط لدى التأمينات الاجتماعية.​​​​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></div><br></div><span id=\"ms-rterangepaste-start\"></span><p></p>",
+  "ShortDescription": "اطلب استعادة الرصيد الدائن للمنشأة.",
+  "Steps": "<span id=\"ms-rterangepaste-start\"></span><div></div><div><div></div><div><p></p><p></p></div><div><span id=\"ms-rterangepaste-start\"></span><div>1- الدخول على الخدمة بالضغط على &quot;ابدأ الخدمة&quot;.</div><div>2- اختيار المنشأة</div><div>3- من قائمة الخدمات المالية اختيار خدمة رد رصيد دائن.</div><div>4- إدخال المبلغ المطلوب واعتماد الطلب.</div><div>ستصلك رسالة نصية تتضمن رقم الطلب ويمكنك متابعة الطلب من <span id=\"ms-rterangepaste-start\"></span><a href=\"https&#58;//www.gosi.gov.sa/ar/TaminatyBusinessLogin\">هنا​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span></a><span id=\"ms-rterangepaste-end\"></span>​​​<br></div><span id=\"ms-rterangepaste-end\"></span><br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "أصحاب العمل",
+    "DisplayTitle": "أصحاب العمل - التأمينات",
+    "Icon": "icon-man1"
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الخدمات المالية",
+    "DisplayTitle": "الخدمات المالية",
+    "Icon": ""
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/CreditrefundrequestAR.pdf"
+ },
+ "LastPublishedDate": "2026/12/24 06:23:32 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

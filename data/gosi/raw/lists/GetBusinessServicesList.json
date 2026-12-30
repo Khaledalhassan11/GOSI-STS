@@ -1,0 +1,1475 @@
+{
+ "Categories": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "التأمينات",
+   "Icon": "icon-gosi",
+   "Roles": [
+    {
+     "Created": null,
+     "ID": 1,
+     "Title": "أصحاب العمل",
+     "DisplayTitle": "أصحاب العمل - التأمينات",
+     "Icon": "icon-man1",
+     "ShortDescription": "أصحاب العمل - التأمينات"
+    },
+    {
+     "Created": null,
+     "ID": 3,
+     "Title": "إدارة المنشأة",
+     "DisplayTitle": "إدارة المنشأة",
+     "Icon": "icon-backToWork",
+     "ShortDescription": "إدارة المنشأة"
+    },
+    {
+     "Created": null,
+     "ID": 4,
+     "Title": "خدمات المشتركين",
+     "DisplayTitle": "خدمات المشتركين",
+     "Icon": "",
+     "ShortDescription": "خدمات المشتركين"
+    },
+    {
+     "Created": null,
+     "ID": 5,
+     "Title": "الخدمات المالية",
+     "DisplayTitle": "الخدمات المالية",
+     "Icon": "",
+     "ShortDescription": "الخدمات المالية"
+    },
+    {
+     "Created": null,
+     "ID": 6,
+     "Title": "الأخطار المهنية",
+     "DisplayTitle": "الأخطار المهنية",
+     "Icon": "",
+     "ShortDescription": "الأخطار المهنية"
+    }
+   ],
+   "Services": [
+    {
+     "Created": null,
+     "ID": 50,
+     "Title": "الزيارة الافتراضية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1,
+     "Icon": "icon-virtualVisit",
+     "IsNewService": true,
+     "RouterLink": "https://visit.gosi.gov.sa/ar?isPublic=true",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "VirtualVisit",
+     "ShortDescription": "تواصل مع ممثل خدمة العملاء مباشرة عبر الاتصال المرئي.",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 51,
+     "Title": "حجز موعد",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 2,
+     "Icon": "icon-appointment",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/Appointments",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Appointments",
+     "ShortDescription": "احجز موعدًا مسبقًا للتواصل مع ممثل خدمة العملاء.",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 46,
+     "Title": "إدارة مدير حساب الفروع",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 3,
+     "Icon": "icon-FacilityOwnersManagement",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Establishment_Admin_Access?locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Addabranchaccountmanager",
+     "ShortDescription": "أضف مدير حساب الفروع.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 21,
+     "Title": "تغيير مدير حساب الفروع",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 5,
+     "Icon": "icon-ChangeBranchAccountManager",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Change_Establishment_Admin",
+     "ShortDescription": "ستبدل مدير حساب الفروع للمنشأة في تأميناتي أعمال.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 20,
+     "Title": "إدارة مُشرفي المنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 6,
+     "Icon": "icon-ManagingFacilitySupervisors",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Add_Establishment_Admin",
+     "ShortDescription": "أضف المشرفين على حساب المنشأة في تأميناتي أعمال.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 16,
+     "Title": "إصدار شهادة منشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 7,
+     "Icon": "icon-IssuanceEstablishmentCertificate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Request_Certificate",
+     "ShortDescription": "أصدر الشهادات الإلكترونية المعتمدة للمنشآت.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 17,
+     "Title": "إصدار شهادة الزكاة والدخل",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 8,
+     "Icon": "icon-IssuanceZakatAndIncomeCertificate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Issue_Zakat_Certificate",
+     "ShortDescription": "أصدر شهادة بغرض تقديمها لهيئة الزكاة والضريبة والجمارك.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 3,
+     "Title": "تسجيل مشترك",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 9,
+     "Icon": "icon-SaudiContributorRegistration",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Add_Contributor",
+     "ShortDescription": "تسجيل المشتركين والشركاء لدى صاحب العمل ",
+     "TargetedRoleList": [
+      "1",
+      "4",
+      "2"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 59,
+     "Title": "الإبلاغ عن إصابة جماعية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 10,
+     "Icon": "icon-InquireOrReportAWorkInjury",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Report_A_Group_Injury",
+     "ShortDescription": "تتيح هذه الخدمة الإبلاغ عن الإصابة الجماعية التي تحدث للمشتركين.",
+     "TargetedRoleList": [
+      "1",
+      "6"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 30,
+     "Title": "تحديث الأجور",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 14,
+     "Icon": "icon-PayUpdate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Wage_Update",
+     "ShortDescription": "تتيح هذه الخدمة تحديث الأجور الشهرية للمشتركين",
+     "TargetedRoleList": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 13,
+     "Title": "نقل مشترك بين فروع المنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 16,
+     "Icon": "icon-TransferContributorBetweenBranches",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Transfer_Contributor_to_Another_Branch_",
+     "ShortDescription": "انقل المشترك بين فروع المنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 12,
+     "Title": "نقل جميع المشتركين",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 17,
+     "Icon": "icon-TransferAllContributors",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "TransferAllContributors",
+     "ShortDescription": "انقل جميع المشتركين المسجلين بين فروع المنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 37,
+     "Title": "إصدار قائمة بالمشتركين المسجلين لدى المنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 18,
+     "Icon": "icon-IssuingContributorsListRegistered",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Add_Subsriber",
+     "ShortDescription": "أصدر قائمة تحتوي على المشتركين المسجلين في المنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 31,
+     "Title": "لوحة معلومات الفاتورة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 19,
+     "Icon": "icon-BillingDashboard",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Establishment_Account_Details",
+     "ShortDescription": "استعرض تفاصيل حساب المنشأة وفاتورة المنشأة الحالية وابحث عن إيصالات السداد للمنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "5"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 27,
+     "Title": "تحويل الرصيد الدائن بين فروع المنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 20,
+     "Icon": "icon-TransferringCreditBranches",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Transfer_Credit_Between_Branches_",
+     "ShortDescription": "حوّل الرصيد الدائن بين فروع المنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "5"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 2,
+     "Title": "تعديل مدة اشتراك مشترك نشط",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 22,
+     "Icon": "icon-backdateTerminationJoiningDate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Modify_Termination_joining_Date",
+     "ShortDescription": "عدّل تاريخ الالتحاق للمشترك.",
+     "TargetedRoleList": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 10,
+     "Title": "إضافة مدة الاشتراك بأثر رجعي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 24,
+     "Icon": "icon-registerViceng",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Add_Wage",
+     "ShortDescription": "أضف مدة الاشتراك بأثر رجعي للمشترك.",
+     "TargetedRoleList": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 32,
+     "Title": " الإبلاغ عن إصابة عمل – أعمال",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 27,
+     "Icon": "icon-InquireOrReportAWorkInjury",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Report_an_Occupational_Injury",
+     "ShortDescription": "أبلغ عن إصابة عمل تعرض لها أحد المشتركين.",
+     "TargetedRoleList": [
+      "1",
+      "6"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 34,
+     "Title": "إضافة تكاليف نقل الجثمان",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 29,
+     "Icon": "icon-CorpsePaymentExpenses",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "The_Deportation_Expenses_of_the_Remains_of_the_Deceased_",
+     "ShortDescription": "تتيح هذه الخدمة طلب صرف مستحقات نفقة ترحيل الجثمان",
+     "TargetedRoleList": [
+      "1",
+      "6"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 43,
+     "Title": "خفض نسبة الأخطار المهنية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 30,
+     "Icon": "icon-ReducingOccupationalHazards",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "ReducingOccupationalHazards",
+     "ShortDescription": "اطلب خفض نسبة الأخطار المهنية ",
+     "TargetedRoleList": [
+      "1",
+      "6"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 63,
+     "Title": "تواصل مع مسؤول",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 30,
+     "Icon": "icon-appointment",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/MeetGosiRepresentative",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "ContactAnOfficial",
+     "ShortDescription": "تتيح هذه الخدمة للعملاء تقديم طلب حجز موعد للتواصل مع مسؤول، لدراسة الطلب واتخاذ الإجراء المناسب وفقًا للأنظمة والإجراءات المعتمدة.",
+     "TargetedRoleList": [
+      "3",
+      "1",
+      "2",
+      "6",
+      "5",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 19,
+     "Title": "تقسيط مديونية منشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 31,
+     "Icon": "icon-InstallmentDebtFacility",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Installment_of_Debt",
+     "ShortDescription": "قسّط مديونية المنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "5"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 23,
+     "Title": "الإعفاء من غرامات التأخير",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 33,
+     "Icon": "icon-ExemptionFromLateFines",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Waive_Establishment_Penalty",
+     "ShortDescription": "طلب إعفاء من غرامات التأخير الناتجة عن التأخر في سداد الاشتراكات",
+     "TargetedRoleList": [
+      "1",
+      "5"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 47,
+     "Title": "عرض البيانات التاريخية للمخالفات",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 34,
+     "Icon": "icon-ViewHistoricalDataForViolations",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "ViewHistoricalDateForViolations",
+     "ShortDescription": " استعرض المخالفات المفروضة على المنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 4,
+     "Title": "استبعاد مشترك",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 36,
+     "Icon": "icon-ContributorExclusion",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Terminate_Engagement_",
+     "ShortDescription": "استبعد المشتركين المسجلين على حساب صاحب العمل.",
+     "TargetedRoleList": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 11,
+     "Title": "تعديل بيانات اشتراك بأثر رجعي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 38,
+     "Icon": "icon-backdateTerminationJoiningDate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Add_Backdated_Engagement_",
+     "ShortDescription": "عدّل تاريخ الاستبعاد وسبب الاستبعاد لمشترك غير نشيط.",
+     "TargetedRoleList": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 38,
+     "Title": "إدارة مُلاك المنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 40,
+     "Icon": "icon-FacilityOwnersManagement",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Manage_the_establishment_Owners",
+     "ShortDescription": "عدّل وأدِر بيانات ملاك المنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 39,
+     "Title": "تعديل الكيان القانوني للمنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 41,
+     "Icon": "icon-AmendingTheLegalEntityOfTheFacility",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Modify_Legal_Entity",
+     "ShortDescription": "عدّل بيانات المنشأة،",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 22,
+     "Title": "تعديل بيانات الاتصال للمنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 42,
+     "Icon": "icon-EditFacilityData",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Update_Establishment_Details",
+     "ShortDescription": "تتيح هذه الخدمة تعديل بيانات الاتصال للمنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 28,
+     "Title": "تعديل نوع المنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 43,
+     "Icon": "icon-EditFacilityType",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Modify_Main_Establishment",
+     "ShortDescription": "اطلب تعديل نوع المنشأة (رئيسي - فرع).",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 29,
+     "Title": "فصل/ربط المنشآت",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 45,
+     "Icon": "icon-SeparationAssociatedFacilities",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Delink_Link_Establishments",
+     "ShortDescription": "اطلب فصل أو ربط المنشآت.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 26,
+     "Title": "رد رصيد دائن",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 46,
+     "Icon": "icon-PayUpdate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Credit_Refund_Request",
+     "ShortDescription": "اطلب استعادة الرصيد الدائن للمنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "5"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 25,
+     "Title": "إنهاء نشاط منشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 47,
+     "Icon": "icon-TerminationOfTheActivityOfAFacility",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Terminate_Establishment_",
+     "ShortDescription": "اطلب إنهاء نشاط المنشأة غير المسجلة استباقيًا.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 48,
+     "Title": "متابعة الطلبات",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 49,
+     "Icon": "icon-requestsFollowUp",
+     "IsNewService": false,
+     "RouterLink": "https://ameen.gosi.gov.sa/establishment-public/#/home/transactions/list/history",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Track_Transaction_for_Establishment",
+     "ShortDescription": "متابعة الطلبات أو المعاملات المقدمة للمؤسسة العامة للتأمينات الاجتماعية",
+     "TargetedRoleList": [
+      "3",
+      "1",
+      "5",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 52,
+     "Title": "إصدار شهادة السلامة والصحة المهنية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 50,
+     "Icon": "icon-IssuanceEstablishmentCertificate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "occupationalhealthandsafetycertificate",
+     "ShortDescription": "أصدر شهادة السلامة والصحة المهنية  لصاحب العمل.",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 64,
+     "Title": "خدمة إصدار شهادة الالتزام للمنشآت الــحكـوميـة ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 70,
+     "Icon": "icon-IssuanceEstablishmentCertificate",
+     "IsNewService": true,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "GoodPaymentCertificateforGovernmentEntitiesCivil",
+     "ShortDescription": "",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 65,
+     "Title": "تعديل بيانات المنشأة الأساسية ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 117,
+     "Icon": "icon-backdateTerminationJoiningDate",
+     "IsNewService": true,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "3"
+     ],
+     "ServiceID": "UpdateBasicEstablishmentDetails",
+     "ShortDescription": "",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 53,
+     "Title": "تعديل بيانات القائم باستلام البدل ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-ChangeBranchAccountManager",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Edit_the_data_of_the_person_receiving_the_allowance ",
+     "ShortDescription": "عدل بيانات مستلم البدل اليومي لإصابة العمل للمشترك.",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 54,
+     "Title": "تعطيل حساب مشرف المنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-TerminationOfTheActivityOfAFacility",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Disable_the_establishment_admin_account",
+     "ShortDescription": "عطّل صلاحيات مشرف المنشأة كافة على الفور.",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 56,
+     "Title": "طلب تعويض تكاليف العلاج",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-requestUnemploymentInsuranceBenefits",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "requesting_compensation_for_treatment_costs",
+     "ShortDescription": "اطلب تعويض تكاليف العلاج للمشترك.",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 57,
+     "Title": "طلب التماس / اعتراض بشأن مخالفة صادرة من المؤسسة ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-requestsFollowUp",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "TaminatyBusinessLogin ",
+     "ShortDescription": "مراجعة المخالفة الصادرة بحق صاحب العمل",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 58,
+     "Title": "طلب التماس / اعتراض بشأن قرار متخذ من المؤسسة ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-Objection-tSubscriptionData",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "Review_Decision",
+     "ShortDescription": "طلب إعادة النظر ومراجعة القرارات الصادرة بحق العملاء",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 60,
+     "Title": "تعديل بيانات الحساب البنكي للمنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-EditFacilityData",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Update_Establishment_Bank_Account",
+     "ShortDescription": "تتيح هذه الخدمة تعديل بيانات الحساب البنكي للمنشأة.",
+     "TargetedRoleList": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 61,
+     "Title": "تعديل بيانات العنوان البريدي للمنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-EditFacilityData",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Update_Establishment_address_Details",
+     "ShortDescription": "تتيح هذه الخدمة تعديل بيانات العنوان البريدي للمنشأة.",
+     "TargetedRoleList": [
+      "3",
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 62,
+     "Title": " تعديل بيانات تعريف المنشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-EditFacilityData",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "7"
+     ],
+     "ServiceID": "Update_Establishment_identification_Details",
+     "ShortDescription": "تتيح هذه الخدمة تعديل بيانات تعريف المنشأة.",
+     "TargetedRoleList": [
+      "3",
+      "1"
+     ]
+    }
+   ],
+   "ShortDescription": "الخدمات الخاضعة لأنظمة التأمينات الإجتماعية."
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "التقاعد العسكري والمدني",
+   "Icon": "icon-ppa",
+   "Roles": [
+    {
+     "Created": null,
+     "ID": 2,
+     "Title": "أصحاب العمل",
+     "DisplayTitle": "أصحاب العمل - التقاعد العسكري والمدني",
+     "Icon": "icon-man1",
+     "ShortDescription": "أصحاب العمل - التقاعد العسكري والمدني"
+    }
+   ],
+   "Services": [
+    {
+     "Created": null,
+     "ID": 51,
+     "Title": "حجز موعد",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 2,
+     "Icon": "icon-appointment",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/Appointments",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Appointments",
+     "ShortDescription": "احجز موعدًا مسبقًا للتواصل مع ممثل خدمة العملاء.",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 3,
+     "Title": "تسجيل مشترك",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 9,
+     "Icon": "icon-SaudiContributorRegistration",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Add_Contributor",
+     "ShortDescription": "تسجيل المشتركين والشركاء لدى صاحب العمل ",
+     "TargetedRoleList": [
+      "1",
+      "4",
+      "2"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 66,
+     "Title": "استبعاد مشترك",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 23,
+     "Icon": "icon-ContributorExclusion",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "4",
+      "7",
+      "5",
+      "2"
+     ],
+     "ServiceID": "Terminate_Engagement_1",
+     "ShortDescription": "استبعد المشتركين المسجلين على حساب صاحب العمل.",
+     "TargetedRoleList": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 63,
+     "Title": "تواصل مع مسؤول",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 30,
+     "Icon": "icon-appointment",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/MeetGosiRepresentative",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "ContactAnOfficial",
+     "ShortDescription": "تتيح هذه الخدمة للعملاء تقديم طلب حجز موعد للتواصل مع مسؤول، لدراسة الطلب واتخاذ الإجراء المناسب وفقًا للأنظمة والإجراءات المعتمدة.",
+     "TargetedRoleList": [
+      "3",
+      "1",
+      "2",
+      "6",
+      "5",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 64,
+     "Title": "خدمة إصدار شهادة الالتزام للمنشآت الــحكـوميـة ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 70,
+     "Icon": "icon-IssuanceEstablishmentCertificate",
+     "IsNewService": true,
+     "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "GoodPaymentCertificateforGovernmentEntitiesCivil",
+     "ShortDescription": "",
+     "TargetedRoleList": [
+      "1"
+     ]
+    }
+   ],
+   "ShortDescription": "الخدمات الخاضعة لنظام التقاعد المدني والعسكري."
+  }
+ ],
+ "Channels": [
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+   "MobileApp": {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق GOSI",
+    "AppGalleryLink": "#",
+    "AppleDownload": "6.5M",
+    "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+    "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+    "GoogleDownload": "3.0M",
+    "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+    "HuaweiDownload": "400K",
+    "Icon": "mobile-animated-victor-mobile-view.svg"
+   }
+  },
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "البوابة الإلكترونية",
+   "MobileApp": {
+    "Created": null,
+    "ID": 0,
+    "Title": null,
+    "AppGalleryLink": null,
+    "AppleDownload": null,
+    "AppleStoreLink": null,
+    "Description": null,
+    "GoogleDownload": null,
+    "GooglePlayLink": null,
+    "HuaweiDownload": null,
+    "Icon": null
+   }
+  },
+  {
+   "Created": null,
+   "ID": 6,
+   "Title": "الرسائل النصية",
+   "MobileApp": {
+    "Created": null,
+    "ID": 0,
+    "Title": null,
+    "AppGalleryLink": null,
+    "AppleDownload": null,
+    "AppleStoreLink": null,
+    "Description": null,
+    "GoogleDownload": null,
+    "GooglePlayLink": null,
+    "HuaweiDownload": null,
+    "Icon": null
+   }
+  },
+  {
+   "Created": null,
+   "ID": 5,
+   "Title": "الزيارة الافتراضية",
+   "MobileApp": {
+    "Created": null,
+    "ID": 0,
+    "Title": null,
+    "AppGalleryLink": null,
+    "AppleDownload": null,
+    "AppleStoreLink": null,
+    "Description": null,
+    "GoogleDownload": null,
+    "GooglePlayLink": null,
+    "HuaweiDownload": null,
+    "Icon": null
+   }
+  },
+  {
+   "Created": null,
+   "ID": 7,
+   "Title": "الخدمات الاستباقية",
+   "MobileApp": {
+    "Created": null,
+    "ID": 0,
+    "Title": null,
+    "AppGalleryLink": null,
+    "AppleDownload": null,
+    "AppleStoreLink": null,
+    "Description": null,
+    "GoogleDownload": null,
+    "GooglePlayLink": null,
+    "HuaweiDownload": null,
+    "Icon": null
+   }
+  }
+ ],
+ "CategoriesDisplayTitle": "خدمات الأعمال",
+ "ServicesDisplayTitle": "الخدمات الخاضعة لأنظمة",
+ "LastPublishedDate": "2026/12/24 06:23:32 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

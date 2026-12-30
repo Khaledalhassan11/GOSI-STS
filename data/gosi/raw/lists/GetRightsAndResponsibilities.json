@@ -1,0 +1,66 @@
+{
+ "RightsAndResponsibilitiesCategoryList": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "حقوق العميل",
+   "RightsAndResponsibilitiesList": [
+    {
+     "Created": null,
+     "ID": 4,
+     "Title": "حقوق وواجبات العملاء",
+     "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/RightsAndResponsibilitiesList/CustomerandEmployerRights.jpg",
+     "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Documents/CustomerandEmployerRights2.pdf"
+    },
+    {
+     "Created": null,
+     "ID": 6,
+     "Title": "حقوق وواجبات العملاء",
+     "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/RightsAndResponsibilitiesList/JointCustomerRights.jpg",
+     "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Documents/JointCustomerRights2.pdf"
+    },
+    {
+     "Created": null,
+     "ID": 7,
+     "Title": "حقوق وواجبات العملاء",
+     "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/RightsAndResponsibilitiesList/1.png",
+     "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Documents/RightsofBeneficiaryCustomers2.pdf"
+    }
+   ]
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "واجبات العميل",
+   "RightsAndResponsibilitiesList": [
+    {
+     "Created": null,
+     "ID": 1,
+     "Title": "حقوق وواجبات العملاء",
+     "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/RightsAndResponsibilitiesList/BeneficiaryCustomers'Duties.jpg",
+     "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Documents/BeneficiaryCustomers'Duties2.pdf"
+    },
+    {
+     "Created": null,
+     "ID": 3,
+     "Title": "حقوق وواجبات العملاء",
+     "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/RightsAndResponsibilitiesList/CommonClientDuties.jpg",
+     "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Documents/CommonClientDuties2.pdf"
+    },
+    {
+     "Created": null,
+     "ID": 5,
+     "Title": "حقوق وواجبات العملاء",
+     "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/RightsAndResponsibilitiesList/Dutiesofclientsemployers.jpg",
+     "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Documents/Dutiesofclientsemployers2.pdf"
+    }
+   ]
+  }
+ ],
+ "LastPublishedDate": null,
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

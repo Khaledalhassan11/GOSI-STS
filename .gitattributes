@@ -1,0 +1,30 @@
+# Line endings are not cosmetic here: this repository is developed on Windows
+# and deployed into a Linux container. A shell script committed with CRLF
+# fails there on its first line, so everything textual is stored and checked
+# out with LF regardless of anyone's core.autocrlf setting.
+* text=auto eol=lf
+
+*.sh   text eol=lf
+*.py   text eol=lf
+*.js   text eol=lf
+*.jsx  text eol=lf
+*.css  text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# Windows-only files keep their native endings.
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# Binary: never touched, never diffed as text.
+*.png  binary
+*.jpg  binary
+*.gif  binary
+*.svg  text eol=lf
+*.pdf  binary
+*.wav  binary
+*.onnx binary
+*.xlsx binary

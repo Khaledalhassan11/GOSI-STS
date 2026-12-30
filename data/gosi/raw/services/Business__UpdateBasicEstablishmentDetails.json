@@ -1,0 +1,111 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 65,
+  "Title": "تعديل بيانات المنشأة الأساسية ",
+  "AgreementUrl": "",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "",
+  "Description": "<p><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، تتيح لأصحاب العمل تحديث بيانات المنشأة الأساسية (مثل اسم المنشأة – نوع النشاط) دون الحاجة لمراجعة الجهة.​<span id=\"ms-rterangepaste-end\"></span></p>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "لا يوجد",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/DwUK9QGlZ4Q?si=lQPm1ImvapENkX3I%22",
+  "FaqURL": "",
+  "GeneralGuideLink": "",
+  "Icon": "icon-backdateTerminationJoiningDate",
+  "IsNewService": true,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "",
+  "ReleatedServices": [],
+  "ResponseTimeName": "فوري",
+  "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "UpdateBasicEstablishmentDetails",
+  "ServiceRequirements": "لايوجد",
+  "ShortDescription": "",
+  "Steps": "<span id=\"ms-rterangepaste-start\"></span><div>المنشآت المسجلة بشكل استباقي&#58;&#160;</div><div>1- الدخول على الخدمة بالضغط على &quot;ابدأ الخدمة&quot;.</div><div>2- اختيار المنشأة.</div><div>3- من ملف المنشأة؛ قسم بيانات المنشأة الأساسية، اضغط على أيقونة (تحديث).</div><div>4.&#160; سيتم تحديث بيانات المنشأة بشكل فوري وفق البيانات الواردة من وزارة التجارة.</div><div><br></div><div>المنشآت المسجلة بشكل غير استباقي&#58;&#160;</div><div>1- الدخول على الخدمة بالضغط على &quot;ابدأ الخدمة&quot;.</div><div>2- اختيار المنشأة.</div><div>3- من ملف المنشأة؛ قسم بيانات المنشأة الأساسية، اضغط على أيقونة (تعديل).</div><div>4.&#160; إدخال البيانات والمستندات المطلوبة.</div><div>5. تقديم الطلب.​<br></div><span id=\"ms-rterangepaste-end\"></span><br>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "أصحاب العمل",
+    "DisplayTitle": "أصحاب العمل - التأمينات",
+    "Icon": "icon-man1"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/EditBasicCompanyInformationAR.pdf"
+ },
+ "LastPublishedDate": "2026/12/24 06:23:32 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

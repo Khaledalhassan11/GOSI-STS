@@ -1,0 +1,136 @@
+{
+ "StatisticLettersList": [
+  {
+   "Created": null,
+   "ID": 44,
+   "Title": "احصائيات الربع الثاني لعام 2024م",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover7.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/2024jul.jpg",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 45,
+   "Title": "احصائيات الربع الأول لعام 2024م",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover6.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/Q12024.jpg",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 46,
+   "Title": "احصائيات النصف الأول من 2023",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover5.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/Half2023.jpg",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 55,
+   "Title": "احصائيات الربع الثالث 2022م",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover12.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/Q3-2022.jpg",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 48,
+   "Title": "احصائيات الربع الثاني 2022م",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover3.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/Q2-2022.pdf",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 49,
+   "Title": "احصائيات الربع الأول 2022م",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover2.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/Q1-2022.pdf",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 50,
+   "Title": "تقرير إحصائيات إصابات العمل لعام 2022",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover1.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/WorkInjuryStatisticsReport.pdf",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 52,
+   "Title": "نظرة على نظام تبادل المنافع-الربع الثاني2021",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover9.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/StatisticLetters4.pdf",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 51,
+   "Title": "التقاعد المبكر - أنطمة التقاعد الربع الأول 2021",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover8.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/StatisticLetters3.pdf",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 53,
+   "Title": "نظرة على التقاعد المبكر- الربع الثالث2020",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover10.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/StatisticLetters1.pdf",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 54,
+   "Title": "المستفيدون - أنظمة التقاعد - الربع الرابع 2020",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/StatisticLettersList/cover11.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/StatisticLetters/Documents/StatisticLetters2.pdf",
+   "ReleaseDate": "9/29/2583 1:28:16 PM",
+   "ShortDescription": ""
+  }
+ ],
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2001,
+   "Title": "البيانات المفتوحة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/StatisticsAndData/OpenedData"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "التقرير الاحصائي السنوي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/StatisticsAndData/AnnualReport"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "النشرات الاحصائية",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/StatisticsAndData/StatisticLetters"
+  }
+ ],
+ "DisplayTitle": "النشرات الاحصائية",
+ "LastPublishedDate": "2026/12/10 06:47:55 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

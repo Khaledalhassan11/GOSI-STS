@@ -1,0 +1,56 @@
+{
+ "DisplayTitle": "FeedbackList",
+ "FeedbackList": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "إحصائيات أداء الخدمة",
+   "Icon": "icon-ransactionInquiries",
+   "RouterLink": "https://gosi.gov.sa/ar/Pages/ServicePerformance.aspx",
+   "ShortDescription": "",
+   "PublishDate": "2026-01-26"
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "إحصائيات أداء البوابة",
+   "Icon": "icon-ransactionInquiries",
+   "RouterLink": "https://www.gosi.gov.sa/ar/CommunityParticipation/Feedback/PortalPerformanceStatistics",
+   "ShortDescription": "",
+   "PublishDate": "2026-01-19"
+  },
+  {
+   "Created": null,
+   "ID": 5,
+   "Title": "المقترحات والشكاوى ",
+   "Icon": "icon-ransactionInquiries",
+   "RouterLink": "https://www.gosi.gov.sa/ar/ContactUs",
+   "ShortDescription": "",
+   "PublishDate": "2025-05-01"
+  },
+  {
+   "Created": null,
+   "ID": 4,
+   "Title": "مؤشرات رضا العملاء",
+   "Icon": "icon-ransactionInquiries",
+   "RouterLink": "ustomerSatisfactionMeasurementReportAR.pdf",
+   "ShortDescription": "",
+   "PublishDate": "2025-10-29"
+  },
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "تقارير صوت المستفيد",
+   "Icon": "icon-ransactionInquiries",
+   "RouterLink": "/CommunityParticipation/Feedback/BeneficiaryVoiceReports",
+   "ShortDescription": "",
+   "PublishDate": "2025-10-08"
+  }
+ ],
+ "LastPublishedDate": "2026/12/24 09:45:18 AM",
+ "SeoMetaDescription": "اكتشف جهود المؤسسة العامة للتأمينات الاجتماعية في تعزيز المشاركة المجتمعية والمسؤولية الاجتماعية من خلال مبادرات متنوعة وبرامج توعوية تسهم في تنمية المجتمع وتحقيق التنمية المستدامة.",
+ "SeoKeywords": "المشاركة المجتمعية المسؤولية الاجتماعية التوعية المجتمعية دعم المجتمع التنمية المستدامة برامج التوعية العمل التطوعي دعم المبادرات,  مشاركة مجتمعية مسؤولية اجتماعية برامج توعية دعم المجتمع تنمية مستدامة عمل تطوعي مبادرات اجتماعية توعية عامة مشاريع خيرية ال",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

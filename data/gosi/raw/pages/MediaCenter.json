@@ -1,0 +1,19 @@
+{
+ "PageContent": "ي<span style=\"font-size&#58;1rem;\">ع</span><span style=\"font-size&#58;1rem;\">نى المركز الإعلامي بنشر أخبار المؤسسة ونشاطاتها واطلاع العملاء على ما تقدمه المؤسسة من خدمات متميزة ومتنوعة للمتقاعدين والمستفيدين، وما تقوم به من مبادرات ومشاريع تهدف إلى تنمية موارد المؤسسة المالية، كما يشتمل المركز الإعلامي على معرضين للصور والفيديو يعرضان أبرز الفعاليات والمناسبات الخاصة بالمؤسسة وفي حال الرغبة لطلب التواصل إلاعلامي اضغط </span><a href=\"https&#58;//www.gosi.gov.sa/ar/ContactUs/MediaCommunication\"><span style=\"font-size&#58;1rem;\">هنا&#160;</span>&#160;</a><br>",
+ "PageTitle": "الصفحة الرئيسية",
+ "CreatedDate": "2022-07-25 11:29:59 AM",
+ "ModifiedDate": "2024-10-04 07:41:55 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [],
+ "LastPublishedDate": "2024/10/04 07:41:55 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "MediaCenter",
+  "pageName": "default"
+ }
+}

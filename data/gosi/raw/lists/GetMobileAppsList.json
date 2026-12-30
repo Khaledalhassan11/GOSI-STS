@@ -1,0 +1,37 @@
+{
+ "Categories": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "التأمينات",
+   "MobileAppsList": [
+    {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   ]
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "التقاعد العسكري والمدني",
+   "MobileAppsList": []
+  }
+ ],
+ "DisplayTitle": "MobileAppsList",
+ "LastPublishedDate": "2026/12/10 06:42:56 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

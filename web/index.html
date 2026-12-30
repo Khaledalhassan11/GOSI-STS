@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>المساعد الصوتي · التأمينات الاجتماعية</title>
+    <meta name="description" content="مساعد صوتي يجيب عن أسئلة عملاء المؤسسة العامة للتأمينات الاجتماعية." />
+    <link rel="icon" href="/app/brand/favicon.svg" />
+    <link rel="preload" href="/app/fonts/plex-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Before the first paint: the theme chosen last time, else the system's.
+      try { var t = localStorage.getItem("gosi.theme"); } catch (e) {}
+      document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

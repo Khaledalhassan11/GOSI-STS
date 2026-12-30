@@ -1,0 +1,89 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 111,
+  "Title": "صرف منافع المستفيدين بالخارج ",
+  "AgreementUrl": "",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [],
+  "CustomerService": "",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية تُتيح للمستفيدين بالخارج من نظام التأمينات الاجتماعية بالتقدم لطلب صرف مستحقاتهم إلكترونيًا أو إضافة/تعديل وريث أو تعديل الحساب البنكي للمستفيد، أو تحديث الإقرار السنوي. كما تتيح للمشتركين غير السعوديين من التقدم لطلب صرف منفعة الدفعة الواحدة، حيث يقومون بإدخال البيانات الأساسية، ويتم التحقق من صحة واستيفاء البيانات المتبقية دون الحاجة لمراجعة الجهة.​<span id=\"ms-rterangepaste-end\"></span><br><br><br>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "<p>​</p><p>⮚&#160;&#160; &#160;متطلبات صرف مستحقات أفراد العائلة</p><ul style=\"list-style-type&#58;disc;\"><li>نموذج طلب صرف مستحقات أفراد العائلة&#160;<a href=\"/sites/en/eServices/Documents/FamilyMembersDisbursementApplicationAR.pdf\">اضغط هنا</a><br></li><li>متطلبات الصرف باللغة العربية&#160;<a href=\"/sites/en/eServices/Documents/RequirementpaymentAR.pdf\">اضغط هنا​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span></a><br></li><li>متطلبات صرف للدول ( اليمن – سوريا – السودان – فلسطين – الصومال )&#160;<a href=\"/sites/en/eServices/Documents/RequirementscountriesYemenAR.pdf\">اضغط هنا</a><br><br><br></li></ul><p>⮚&#160;&#160;&#160; متطلبات إضافة/تعديل حالة وريث</p><div><ul dir=\"\" class=\"\" style=\"\"><li>مستند تعديل حالة الوريث (مستند زواج للأنثى / طلاق للأنثى / إثبات دراسة للذكر / تقرير طبي لحالة العجز للذكر.)</li></ul><p>⮚&#160;&#160;&#160;&#160;متطلبات تعديل بيانات الحساب البنكي بالخارج</p><ul dir=\"\" class=\"\" style=\"\"><li>&#160; &#160;خطاب من البنك مصدق من الجهات الرسمية موضح به بيانات الحساب البنكي.</li></ul><p>⮚&#160;&#160;&#160; متطلبات منفعة دفعة غير السعودي</p><ul dir=\"\" class=\"\" style=\"\"><li>خطاب من البنك مصدق من الجهات الرسمية موضح به بيانات الحساب البنكي.</li><li>&#160;صورة من جواز السفر عند دخول المملكة العربية السعودية.</li></ul><p><br></p><br><br><br></div>",
+  "ExplainerVideoLink": "#",
+  "FaqURL": "",
+  "GeneralGuideLink": "",
+  "Icon": "icon-requestUnemploymentInsuranceBenefits",
+  "IsNewService": true,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "",
+  "ReleatedServices": [],
+  "ResponseTimeName": "14 يوم عمل",
+  "RouterLink": "https://www.gosi.gov.sa/ar/NonSaudiBeneficiary",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "RequstBenefitsForNonSaudi",
+  "ServiceRequirements": "<p>شروط المستفيدين&#58;</p><p>1-أن يكون مقدم الطلب أحد المستفيدين من أفراد العائلة.</p><p>2-&#160;التأكد من إدخال البيانات الأساسية الصحيحة.</p><p>شروط المشتركين غير السعوديين&#58;</p><p>1-&#160;أن يكون المشترك مسجلًا سابقًا في نظام التأمينات الاجتماعية.</p><p>2-&#160;ألا يكون حاصلاٌ على الجنسية السعودية. </p><p>3-&#160;التأكد من إدخال البيانات الأساسية الصحيحة.<br></p><br><br><br>",
+  "ShortDescription": "صرف المستحقات لأفراد العائلة المستفيدين بالخارج المستحقين من المشترك المتوفى ،إضافة/تعديل وريث ، تعديل الحساب البنكي للمستفيد، تحديث الإقرار السنوي",
+  "Steps": "<ol dir=\"\" class=\"\" style=\"\"><li>&#160;&#160;الدخول على الخدمة بالضغط على زر &quot;ابدأ الخدمة&quot; وتسجيل الدخول.</li><li>&#160;اختيار نوع الخدمة المطلوبة.</li><li>&#160;تعبئة النموذج الإلكتروني.</li><li>&#160;التأكيد على الإقرار والضغط على إرسال.<br></li><li>&#160; سيتم إشعارك بحالة الطلب من خلال رسالة عبر البريد الإلكتروني التابع للطلب.​​<br><br></li></ol><br><br><br>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "مشترك",
+    "DisplayTitle": "مشترك - التأمينات",
+    "Icon": "icon-arab"
+   },
+   {
+    "Created": null,
+    "ID": 13,
+    "Title": "وريث",
+    "DisplayTitle": "وريث - التأمينات",
+    "Icon": "icon-familyTree"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/Guide.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

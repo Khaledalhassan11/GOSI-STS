@@ -1,0 +1,100 @@
+{
+ "SystemsAndRegulationsHomeList": [
+  {
+   "Created": null,
+   "ID": 4,
+   "Title": "نظام التأمينات الاجتماعية 1421 ه",
+   "Icon": "icon-SocialSecuritySystem",
+   "RouterLink": "/SystemsAndRegulations/SocialInsurance",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 13,
+   "Title": "نظام التأمينات الاجتماعية 1445ه",
+   "Icon": "icon-SocialSecuritySystem",
+   "RouterLink": "/SystemsAndRegulations/newSystem",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 5,
+   "Title": "نظام التقاعد المدني",
+   "Icon": "icon-CivilRetirementSystem",
+   "RouterLink": "/SystemsAndRegulations/Civil",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 6,
+   "Title": "نظام التقاعد العسكري",
+   "Icon": "icon-MilitaryRetirementSystem",
+   "RouterLink": "/SystemsAndRegulations/Military",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 7,
+   "Title": "نظام تبادل المنافع",
+   "Icon": "icon-BenefitExchangeSystem",
+   "RouterLink": "/SystemsAndRegulations/BenefitExchange",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 8,
+   "Title": "نظام التأمين ضد التعطل عن العمل - ساند",
+   "Icon": "icon-UnemploymentInsuranceSystem",
+   "RouterLink": "SystemsAndRegulations/Saned",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 9,
+   "Title": "النظام الموحد لمد الحماية التأمينية",
+   "Icon": "icon-UnifiedSystemForExtendingInsuranceProtection",
+   "RouterLink": "/SystemsAndRegulations/InsuranceProtection",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 10,
+   "Title": "المستندات المطلوبة",
+   "Icon": "icon-files1",
+   "RouterLink": "/SystemsAndRegulations/RequiredDocuments",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 11,
+   "Title": "المصطلحات",
+   "Icon": "icon-Terms1",
+   "RouterLink": "/SystemsAndRegulations/Terminologies",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 12,
+   "Title": "كتيبات الأنظمة",
+   "Icon": "icon-instructions1",
+   "RouterLink": "/SystemsAndRegulations/Books",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 14,
+   "Title": "الحقوق والواجبات",
+   "Icon": "icon-BenefitExchangeSystem",
+   "RouterLink": "https://www.gosi.gov.sa/ar/SystemsAndRegulations/CustomerRightsAndResponsibilities",
+   "ShortDescription": ""
+  }
+ ],
+ "PageContent": null,
+ "DisplayTitle": "الأنظمة واللوائح",
+ "LastPublishedDate": "2026/12/10 07:13:29 AM",
+ "SeoMetaDescription": " تابع آخر الأخبار والتحديثات من المؤسسة العامة للتأمينات الاجتماعية من خلال المركز الإعلامي، بما في ذلك البيانات الصحفية والموارد الإعلامية.",
+ "SeoKeywords": "مركز الإعلام أخبار التأمينات بيانات صحفية إعلانات التأمينات فعاليات التأمينات أخبار السعودية   أخبار التأمينات الاجتماعية، بيانات صحفية التأمينات الاجتماعية، إعلانات التأمينات الاجتماعية، تحديثات التأمينات الاجتماعية، موارد إعلامية للتأمينات الاجتماعية، ا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

@@ -1,0 +1,60 @@
+{
+ "PageContent": "<div><strong></strong></div><div><div><strong>رتب أمورك المالية وحقق خططك</strong></div><div><br></div><div><br></div><div>يعد مسار تمويل مساهمة من تقدير في تحقيق رغبات المتقاعدين والمتقاعدات التمويلية، وذلك من خلال تقديم حلول تمويلية مختلفة (تمويل السلع، تمويل السيارات، التمويل الشخصي) بهوامش ربحية ملائمة وأقساط ميسرة، عبر الشراكة مع أبرز الجهات التمويلية المختلفة المبادرة بتقديم هذه المزايا للمتقاعدين والمتقاعدات عرفانا وتقديرا لجهودهم في خدمة الوطن.</div><div><br></div><div><strong>أهداف المسار&#58;</strong></div><div><br></div><div>- توفير حلول تمويلية متميزة تلبي كافة تطلعات المتقاعدين والمتقاعدات.</div><div>-فتح المجال أمام البنوك والجهات التمويلية لخدمة مجتمع المتقاعدين والمتقاعدات من خلال تقديم حلول تمويلية وفق شروط ميسرة.</div><div><br></div><div><strong>مزايا المسار&#58;</strong></div><div><br></div><div>-حلول تمويلية مميزة للمتقاعدين والمتقاعدات بهوامش ربــح ملائمة وأقساط ميسرة.</div><div>-توفير عدد مـــــــن البنوك والجهـــات التمويليــــــة ذات الخبرة العريقــــة والخدمة المميزة.</div><div>-عدم المطالبة بكفيل غارم والإعفاء في حالة الوفاة -لا قدّر الله-.</div><div><br></div><div><br><br></div><br></div>",
+ "PageTitle": "التمويل ",
+ "CreatedDate": "2024-10-05 02:22:02 PM",
+ "ModifiedDate": "2024-10-05 05:05:16 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2001,
+   "Title": "مزايا ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/offers"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "التمويل ",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/Taqdeer/Paths/funding"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "خبرة ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/experience"
+  },
+  {
+   "Created": null,
+   "ID": 2004,
+   "Title": "المسؤولية الإجتماعية ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/social-responsibilities"
+  },
+  {
+   "Created": null,
+   "ID": 2005,
+   "Title": "فعاليات ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/event"
+  }
+ ],
+ "LastPublishedDate": "2024/10/05 05:05:16 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "Taqdeer/Paths",
+  "pageName": "funding"
+ }
+}

@@ -1,0 +1,529 @@
+{
+ "ItemsCount": 0,
+ "ByYear": {
+  "DataList": [
+   {
+    "DisplayOrder": 2,
+    "ID": 2,
+    "PagesViewValue": " 51734137 ",
+    "SessionTimeValue": "00:04:17",
+    "Year": "2025"
+   },
+   {
+    "DisplayOrder": 3,
+    "ID": 3,
+    "PagesViewValue": " 46731621 ",
+    "SessionTimeValue": "00:04:10",
+    "Year": "2025"
+   },
+   {
+    "DisplayOrder": 4,
+    "ID": 4,
+    "PagesViewValue": " 45815649 ",
+    "SessionTimeValue": "00:03:23",
+    "Year": "2025"
+   },
+   {
+    "DisplayOrder": 5,
+    "ID": 5,
+    "PagesViewValue": "48413112",
+    "SessionTimeValue": "00:03:34",
+    "Year": "2025"
+   }
+  ],
+  "DisplayTitle": "PortalVisitsByYearList"
+ },
+ "ByCountry": {
+  "DataList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "المملكة العربية السعودية",
+    "DisplayOrder": 1,
+    "Value": "97,03%"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "مصر",
+    "DisplayOrder": 2,
+    "Value": "0.92%"
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "الهند",
+    "DisplayOrder": 3,
+    "Value": "0.18%"
+   },
+   {
+    "Created": null,
+    "ID": 4,
+    "Title": "ألمانيا",
+    "DisplayOrder": 4,
+    "Value": "0.01%"
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الولايات المتحدة US",
+    "DisplayOrder": 5,
+    "Value": "0.93%"
+   },
+   {
+    "Created": null,
+    "ID": 6,
+    "Title": "المملكة المتحدة (UK)",
+    "DisplayOrder": 6,
+    "Value": "0.26%"
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الامارات العربية المتحدة",
+    "DisplayOrder": 7,
+    "Value": "0.28%"
+   },
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "فرنسا",
+    "DisplayOrder": 8,
+    "Value": "0.2%"
+   },
+   {
+    "Created": null,
+    "ID": 10,
+    "Title": "الكويت",
+    "DisplayOrder": 10,
+    "Value": "0.19%"
+   }
+  ],
+  "DisplayTitle": "PortalVisitsByCountryList"
+ },
+ "ByCity": {
+  "DataList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "الرياض",
+    "DisplayOrder": 1,
+    "Value": "39.92%"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "مكة المكرمة",
+    "DisplayOrder": 2,
+    "Value": "3.58%"
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "المدينة المنورة",
+    "DisplayOrder": 3,
+    "Value": "13.15%"
+   },
+   {
+    "Created": null,
+    "ID": 4,
+    "Title": "الدمام",
+    "DisplayOrder": 4,
+    "Value": "15.82%"
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "ابها",
+    "DisplayOrder": 5,
+    "Value": "8,89%"
+   },
+   {
+    "Created": null,
+    "ID": 6,
+    "Title": "جدة",
+    "DisplayOrder": 6,
+    "Value": "34.98%"
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "تبوك",
+    "DisplayOrder": 7,
+    "Value": "1.09%"
+   },
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "الجبيل",
+    "DisplayOrder": 8,
+    "Value": "1.09%"
+   },
+   {
+    "Created": null,
+    "ID": 9,
+    "Title": "الخبر",
+    "DisplayOrder": 9,
+    "Value": "1.01%"
+   }
+  ],
+  "DisplayTitle": "PortalVisitsByCityList"
+ },
+ "ByCommonWords": {
+  "DataList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "تأميناتي أعمال",
+    "DisplayOrder": 1,
+    "Value": "16.02%"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "تأميناتي أفراد",
+    "DisplayOrder": 2,
+    "Value": "14.03%"
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "التحقق من صلاحية الشهادة الإلكترونية",
+    "DisplayOrder": 3,
+    "Value": "3.22%"
+   },
+   {
+    "Created": null,
+    "ID": 4,
+    "Title": "تأميناتي أعمال ",
+    "DisplayOrder": 4,
+    "Value": "16.02%"
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "متابعة الطلبات",
+    "DisplayOrder": 5,
+    "Value": "1.81%"
+   },
+   {
+    "Created": null,
+    "ID": 6,
+    "Title": "تأميناتي أفراد",
+    "DisplayOrder": 6,
+    "Value": "14.03%"
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "تسجيل الدخول",
+    "DisplayOrder": 7,
+    "Value": "1.9%"
+   },
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "إعادة تعيين كلمة المرور",
+    "DisplayOrder": 8,
+    "Value": "1.22%"
+   },
+   {
+    "Created": null,
+    "ID": 9,
+    "Title": "تسجيل حساب جديد",
+    "DisplayOrder": 9,
+    "Value": "0.97%"
+   },
+   {
+    "Created": null,
+    "ID": 10,
+    "Title": "التحقق من صلاحية الشهادة الإلكترونية",
+    "DisplayOrder": 10,
+    "Value": "1.54%"
+   }
+  ],
+  "DisplayTitle": "PortalCommonWordsList"
+ },
+ "ByImportantPages": {
+  "DataList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "تأميناتي أعمال ",
+    "DisplayOrder": 1,
+    "Value": "15.42%",
+    "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "تأميناتي أفراد",
+    "DisplayOrder": 2,
+    "Value": "14.1%",
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA"
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "التحقق من صلاحية الشهادة الإلكترونية",
+    "DisplayOrder": 3,
+    "Value": "2.48%",
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Verify_e-Certificate?locale=ar_SA"
+   },
+   {
+    "Created": null,
+    "ID": 4,
+    "Title": "تأميناتي أعمال",
+    "DisplayOrder": 4,
+    "Value": "1.82%",
+    "RouterLink": "https://www.gosi.gov.sa/en/TaminatyBusinessLogin"
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "متابعة الطلبات ",
+    "DisplayOrder": 5,
+    "Value": "1.61%",
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Track_Requests?locale=ar_SA"
+   },
+   {
+    "Created": null,
+    "ID": 6,
+    "Title": "تأميناتي أفراد",
+    "DisplayOrder": 6,
+    "Value": "1.4%",
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?locale=en_US&userType=individual"
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "تسجيل الدخول",
+    "DisplayOrder": 7,
+    "Value": "1.2%",
+    "RouterLink": "https://www.gosi.gov.sa/en/Login"
+   },
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "إعادة تعيين كلمة المرور",
+    "DisplayOrder": 8,
+    "Value": "1.02%",
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Reset_Password?locale=en_US"
+   },
+   {
+    "Created": null,
+    "ID": 9,
+    "Title": "تسجيل حساب جديد",
+    "DisplayOrder": 9,
+    "Value": "0.87%",
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Establishment_Admin_Access?locale=en_US"
+   },
+   {
+    "Created": null,
+    "ID": 10,
+    "Title": "التحقق من صلاحية الشهادة الإلكترونية",
+    "DisplayOrder": 10,
+    "Value": "0.84%",
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Verify_e-Certificate?locale=en_US"
+   }
+  ],
+  "DisplayTitle": "PortalMostImportantPagesList"
+ },
+ "ByGeneralStatistic": {
+  "DataList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "معدل الارتداد",
+    "DisplayOrder": 1,
+    "Value": "57.45%",
+    "Icon": "icon-table1"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عدد مرات عرض الصفحة",
+    "DisplayOrder": 2,
+    "Value": "192,694,519",
+    "Icon": "icon-table1"
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "الزيارات",
+    "DisplayOrder": 3,
+    "Value": "29,600,324",
+    "Icon": "icon-table1"
+   },
+   {
+    "Created": null,
+    "ID": 4,
+    "Title": "المستخدمين",
+    "DisplayOrder": 4,
+    "Value": "29,600,324",
+    "Icon": "icon-table1"
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "مدة الزيارة",
+    "DisplayOrder": 5,
+    "Value": " 3:34",
+    "Icon": "icon-table1"
+   }
+  ],
+  "DisplayTitle": "PortalStatisticsList"
+ },
+ "ByDevicesTypes": {
+  "DataList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "Mobile",
+    "DisplayOrder": 1,
+    "Value": "84.9%"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "Desktop",
+    "DisplayOrder": 2,
+    "Value": "14.6%"
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "Tablet",
+    "DisplayOrder": 3,
+    "Value": "0.5%"
+   }
+  ],
+  "DisplayTitle": "PortalDevicesTypesList"
+ },
+ "ByMobileDevices": {
+  "DataList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "iphone",
+    "DisplayOrder": 1,
+    "Value": "70.50%"
+   },
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "Samsung ",
+    "DisplayOrder": 8,
+    "Value": "26.16%"
+   },
+   {
+    "Created": null,
+    "ID": 10,
+    "Title": "Other",
+    "DisplayOrder": 10,
+    "Value": "3.35%"
+   }
+  ],
+  "DisplayTitle": "PortalMobileDevicesList"
+ },
+ "ByOperatingSystems": {
+  "DataList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "IOS",
+    "DisplayOrder": 1,
+    "Value": " 16,701,900 "
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "Android",
+    "DisplayOrder": 2,
+    "Value": " 6,721,298 "
+   }
+  ],
+  "DisplayTitle": "PortalOperatingSystemsList"
+ },
+ "ByBrowsers": {
+  "DataList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "Safari",
+    "DisplayOrder": 1,
+    "Value": "12771218"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "Chrome",
+    "DisplayOrder": 2,
+    "Value": "6932132"
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "Edge",
+    "DisplayOrder": 3,
+    "Value": "706112"
+   },
+   {
+    "Created": null,
+    "ID": 4,
+    "Title": "Samsung Internet",
+    "DisplayOrder": 4,
+    "Value": "507889"
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "Firefox",
+    "DisplayOrder": 5,
+    "Value": "301889"
+   },
+   {
+    "Created": null,
+    "ID": 6,
+    "Title": "Android Webview",
+    "DisplayOrder": 6,
+    "Value": "2915122"
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "Safari (In-App)",
+    "DisplayOrder": 7,
+    "Value": "6955007"
+   },
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "Mozilla ",
+    "DisplayOrder": 8,
+    "Value": "42667"
+   },
+   {
+    "Created": null,
+    "ID": 9,
+    "Title": "UC browser ",
+    "DisplayOrder": 9,
+    "Value": "1952"
+   },
+   {
+    "Created": null,
+    "ID": 10,
+    "Title": "Opera",
+    "DisplayOrder": 10,
+    "Value": "21371"
+   }
+  ],
+  "DisplayTitle": "PortalBrowsersTypesList"
+ },
+ "LastPublishedDate": null,
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

@@ -1,0 +1,212 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 25,
+  "Title": "إنهاء نشاط منشأة",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الخدمات الاستباقية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p></p><p></p><p></p><div><div><span id=\"ms-rterangepaste-start\"></span><p style=\"background-color&#58;rgb(255, 255, 255);\">من&#160;داخل&#160;المملكة&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p style=\"background-color&#58;rgb(255, 255, 255);\">&#160;من خارج المملكة&#160;&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"></p><div style=\"background-color&#58;rgb(255, 255, 255);\"><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br><br></div></div><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br><br><br></div></div>",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية حيث تمكّن أصحاب العمل من تقديم طلب إنهاء نشاط المنشأة دون الحاجة لمراجعة الجهة.​​<span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "<span id=\"ms-rterangepaste-start\"></span><ol dir=\"\" class=\"\" style=\"\"><li><span id=\"ms-rterangecursor-start\"></span>إرفاق صورة من شطب السجل التجاري أو الرخصة.&#160;</li><li>في حال تم نقل الملكية يتم إرفاق&#160;صورة من&#160;مستند نقل الملكية.&#160;</li><li>إرفاق رقم الآيبان البنكي ليتم تحويل الرصيد الدائن (إن وجد)​<span id=\"ms-rterangecursor-end\"></span></li></ol><span id=\"ms-rterangepaste-end\"></span><br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/1CtM0ZtC6zE?si=jigEEMRsS-283v0z%22",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/byuser/FAQ11",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/TerminateestablishmentARV2.pdf",
+  "Icon": "icon-TerminationOfTheActivityOfAFacility",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "3/14/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "2/2/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 27,
+    "Title": "تحويل الرصيد الدائن بين فروع المنشأة",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-TransferringCreditBranches",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Transfer_Credit_Between_Branches_",
+    "ShortDescription": "حوّل الرصيد الدائن بين فروع المنشأة.",
+    "TargetedRoleList": [
+     "1",
+     "5"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 26,
+    "Title": "رد رصيد دائن",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-PayUpdate",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Credit_Refund_Request",
+    "ShortDescription": "اطلب استعادة الرصيد الدائن للمنشأة.",
+    "TargetedRoleList": [
+     "1",
+     "5"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 12,
+    "Title": "نقل جميع المشتركين",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-TransferAllContributors",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "TransferAllContributors",
+    "ShortDescription": "انقل جميع المشتركين المسجلين بين فروع المنشأة.",
+    "TargetedRoleList": [
+     "1",
+     "4"
+    ]
+   }
+  ],
+  "ResponseTimeName": "7 أيام عمل",
+  "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Terminate_Establishment_",
+  "ServiceRequirements": "<p></p><div><span style=\"font-size&#58;13px;\"></span></div><span id=\"ms-rterangepaste-start\"></span><div></div><span id=\"ms-rterangepaste-start\"></span><div><span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span><div>1<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span>) المنشآت المسجلة بشكل استباقي ولا يوجد عليها ملاحظات&#58;<br></div><div>• شطب السجل التجاري في وزارة التجارة.</div><div>• إقفال رقم المنشأة في وزارة الموارد البشرية والتنمية الاجتماعية.</div><div>• التحقق من عدم وجود ملاحظات في التأمينات الاجتماعية.</div><div>• يتم إنهاء نشاط المنشأة في التأمينات الاجتماعية بشكل آلي.<br></div><div><br></div><div>2) المنشآت المسجلة بشكل استباقي ويوجد عليها ملاحظات&#58;<br></div><div>• شطب السجل التجاري في وزارة التجارة.</div><div>• إقفال رقم المنشأة في وزارة الموارد البشرية والتنمية الاجتماعية.</div><div>• التحقق من وجود ملاحظات في التأمينات الاجتماعية.</div><div>• في حال وجود ملاحظات، تظهر قائمة بالملاحظات المطلوب معالجتها من صاحب العمل قبل إنهاء النشاط.</div><div>• لا يتم الإنهاء حتى تتم معالجة جميع الملاحظات.</div><div>• بعد المعالجة، يتم إنهاء نشاط المنشأة في التأمينات الاجتماعية بشكل آلي.<br></div><div><br></div><div>3) المنشآت غير المسجلة بشكل استباقي&#58;<br>• يقوم صاحب العمل بإرفاق جميع المستندات المطلوبة لإنهاء النشاط.</div><div>• يتم التدقيق على الطلب ومعالجته في التأمينات الاجتماعية.</div><div>• يتم اعتماد الطلب وإنهاء نشاط المنشأة.​<br></div><span id=\"ms-rterangepaste-end\"></span><span lang=\"AR-SA\" dir=\"RTL\" style=\"font-size&#58;11.0pt;font-family&#58;&quot;calibri&quot;,sans-serif;color&#58;#9c0006;\">\n<br>\n</span>​<span id=\"ms-rterangepaste-end\"></span><br></div>",
+  "ShortDescription": "اطلب إنهاء نشاط المنشأة غير المسجلة استباقيًا.",
+  "Steps": "<span id=\"ms-rterangepaste-start\"></span><div></div><div><span id=\"ms-rterangepaste-start\"></span><div></div><div><p></p><div>خطوات لتقديم على خدمة إنهاء نشاط المنشأة التي لم يتم تسجيلها بشكل استباقي&#58;&#160;<br></div><div>1- الدخول على الخدمة بالضغط على &quot;ابدأ الخدمة&quot;.</div><div>2- اختيار المنشأة.</div><div>3- من ملف المنشأة، الضغط على أيقونة الخيارات (ثلاث نقاط) واختيار إنهاء نشاط المنشأة.<br></div><div>4.&#160; استيفاء البنود التالية&#58;</div><div>لا يوجد مشتركين لدى المنشأة.</div><div>لا يوجد معاملات قيد الإجراء لدى المنشأة.</div><div>​لا يوجد ملاحظات قائمة لدى المنشأة.</div><div>المنشأة لديها (0) مستحقات معلقة.<br></div><div>5. إضافة رقم الحساب البنكي الآيبان ليتم تحويل الرصيد الدائن (إن وجد) ثم اختيار حفظ ومتابعة.</div><div>6. إرفاق المستندات المطلوبة وتقديم الطلب.​​</div><div>ستصلك رسالة نصية تتضمن رقم الطلب، ويمكنك متابعة الطلب من <a href=\"https&#58;//www.gosi.gov.sa/ar/TaminatyBusinessLogin\">هنا​</a>​&#160;</div></div></div>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "أصحاب العمل",
+    "DisplayTitle": "أصحاب العمل - التأمينات",
+    "Icon": "icon-man1"
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "إدارة المنشأة",
+    "DisplayTitle": "إدارة المنشأة",
+    "Icon": "icon-backToWork"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/TerminateestablishmentARV2.pdf"
+ },
+ "LastPublishedDate": "2026/12/24 06:23:32 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

@@ -1,0 +1,39 @@
+# Render → New → Blueprint → choose this repository. Render then asks for the
+# five values marked `sync: false`; nothing else needs setting.
+services:
+  - type: web
+    name: gosi-voice-bot
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    # The smallest plan that stays awake. The free one sleeps after 15 quiet
+    # minutes and has too little CPU for a live call.
+    plan: 0.5c-512mb
+    # The nearest to Saudi Arabia. Render cannot change it after creation.
+    region: frankfurt
+    # Open on purpose: a gated path would answer every probe with 401 and the
+    # service would never be marked healthy. It reports the agent too, so a
+    # container whose agent failed to start is kept out of rotation.
+    healthCheckPath: /healthz
+    # No disk. The knowledge is part of the image, and the running server brings
+    # it up to date from GOSI's API at every start, every three hours, and in
+    # full once a day. Call recordings and the dashboard empty at every restart.
+    envVars:
+      # Secrets: typed into Render, never committed.
+      - key: GROQ_API_KEY
+        sync: false
+      - key: WITTIFY_TTS_API_KEY
+        sync: false
+      # Hearing: nabeh first, Wittify when it fails or is slow, then Groq.
+      - key: NABEH_API_KEY
+        sync: false
+      - key: WITTIFY_ASR_API_KEY
+        sync: false
+      # Login passcode for the app, the dashboard and the realtime socket. The
+      # app does not start on Render without one: anyone with the address could
+      # otherwise listen to the recorded calls and spend the keys' credit.
+      - key: APP_PASSCODE
+        sync: false
+
+      # The agent introduces itself by this voice's name (محمد).
+      - key: TTS_VOICE
+        value: mohammed

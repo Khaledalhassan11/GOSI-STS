@@ -1,0 +1,191 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 75,
+  "Title": "إضافة/تعديل حالة وريث",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span><div></div><div><span id=\"ms-rterangepaste-start\"></span><p style=\"text-align&#58;right;\"></p><p style=\"text-align&#58;justify;\"><span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، بحيث تتيح للمستفيدين من أفراد عائلة المتوفى في نظام التأمينات الإبلاغ عن أي تغيير في الحالة الاجتماعية للمستفيدة (المرأة)، أو الحالة التعليمية للمستفيدين الشباب من الذكور بين سن 21 و 26 عامًا، أو الحالة الصحية للمستفيد العاجز، أو الحالة الوظيفية. يهدف ذلك إلى حماية حقوق المستفيدين وضمان استمرارية صرف الاستحقاق الشهري دون الحاجة لمراجعة الجهة​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br></p></div>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "<span id=\"ms-rterangepaste-start\"></span><div><strong></strong></div><div><div>1. مشهد دراسي أو سجل أكاديمي أو شهادة التخرج أو طي القيد في حال عدم وجود البيانات.</div><div>2. صك طلاق أو عقد نكاح أو إثبات ترمل في حال عدم وجود البيانات.&#160;</div><div>3. شهادة وفاة أو تقرير اللجنة طبية في حال عدم وجود البيانات.&#160;</div><div>4. قرار التعيين أو المباشرة أو ترك العمل في حال عدم وجود البيانات.​<br><br></div><br></div>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/PYM1v5iIdaE?si=PuYEWCqVXeV-Odyn%22",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/ByUser/FAQ9",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/AddModifyheirsstatus.pdf",
+  "Icon": "icon-modifyHeirs",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "2/25/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/21/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 72,
+    "Title": "صرف مستحقات أفراد العائلة",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-requestRetirementPension",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Issues_Dead",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب صرف المستحقات لأفراد العائلة المستحقين من المشترك/المتقاعد المتوفى.",
+    "TargetedRoleList": [
+     "19",
+     "16",
+     "13",
+     "15"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 63,
+    "Title": "تعديل الحساب البنكي للمفوض بالاستلام",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-modifyAuthorizedPerson",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ss/Satellite?c=Page&cid=1449392541948&d=Touch&locale=ar_SA&pagename=GOSIOnline%2FPage%2FGOSIOnlineContactUs_Request_Eform&requestType=2046&userType=2003",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "modifyAuthorizedPerson",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب تعديل الحساب البنكي للشخص المفوض بالاستلام.",
+    "TargetedRoleList": [
+     "14",
+     "10"
+    ]
+   }
+  ],
+  "ResponseTimeName": "7 أيام عمل",
+  "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "التقاعد العسكري والمدني"
+   }
+  ],
+  "ServiceID": "Modify_Heirs",
+  "ServiceRequirements": "<div>عند حدوث أحد التغييرات التالية في حالة الوريث&#58;<br>​<br></div><div style=\"text-align&#58;right;\"><ol dir=\"\" class=\"\" style=\"\"><li>أي تغيير في الحالة الاجتماعية للمستفيدة (المرأة).</li><li>أي تغيير في&#160; الحالة التعليمية للمستفيدين الشباب من الذكور بين سن 21 و 26 عامًا.</li><li>حدوث تغيير في الحالة الوظيفية للمستفيدين.</li><li>في حال وفاة أحد المستفيدين.</li></ol><p></p><p></p><p></p></div><p><br></p><p></p>",
+  "ShortDescription": "أبلِغ عن أي تغيير في الحالة الاجتماعية، أو التعليمية، أو الصحية، أو الوظيفية إذا كنت مستفيدًا من أفراد عائلة المتوفى.",
+  "Steps": "<ol dir=\"\" class=\"\" style=\"text-align&#58;right;\"><li>الدخول على الخدمة بالضغط على &quot;ابدأ الخدمة&quot;.</li><li>اختيار منفعة معاش الورثة.</li><li>النقر على إجراءات ثم إضافة/تعديل حالة وريث.</li><li>النقر على إضافة وريث آخر أو علامة القلم لتعديل حالة وريث والتحقق من الحالة.</li><li>إكمال البيانات المطلوبة ثم الحفظ والمتابعة.</li><li>إرفاق المستندات المطلوبة-&#160; إن وجدت - وتقديم الطلب.</li></ol><p></p><p></p><p></p><span id=\"ms-rterangepaste-start\"></span><span data-teams=\"true\"><span style=\"font-family&#58;-apple-system, blinkmacsystemfont, &quot;segoe ui&quot;, system-ui, &quot;apple color emoji&quot;, &quot;segoe ui emoji&quot;, &quot;segoe ui web&quot;, sans-serif;font-size&#58;14px;\"><p><span style=\"font-size&#58;inherit;\">ستصلك رسالة نصية تتضمن رقم الطلب, ويمكنك متابعة الطلب من </span><a href=\"https&#58;//taminaty.gosi.gov.sa/#/do-login\" rel=\"noreferrer noopener\" title=\"https&#58;//taminaty.gosi.gov.sa/#/do-login\" target=\"_blank\">هنا</a><br></p>&#160;</span></span>​<span id=\"ms-rterangepaste-end\"></span><br>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 13,
+    "Title": "وريث",
+    "DisplayTitle": "وريث - التأمينات",
+    "Icon": "icon-familyTree"
+   },
+   {
+    "Created": null,
+    "ID": 21,
+    "Title": "الشباب",
+    "DisplayTitle": "الشباب - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 19,
+    "Title": "النساء او المرأة",
+    "DisplayTitle": "النساء او المرأة - التأمينات",
+    "Icon": ""
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/AddModifyheirsstatus.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

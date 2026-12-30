@@ -1,0 +1,60 @@
+{
+ "PageContent": "<p></p><div><strong>ليجمعنا بكم، مكان واحد</strong></div><div><br></div><div>بيئة حاضنة يستطيع من خلالها المتقاعد التواصل مع نظرائـه مـــن المتقاعديـــن من خــلال إقامــــة العديــــد مـــن الأنشطــــة والفعاليـــــات الخاصة بالمتقاعدين والمتقاعدات، وتبــــادل الخبــــــرات والمعـــــارف المشتركة فـــي كافــة الــمـــجالات (العملــية، الصحيـــة، المعرفـــية، الاقتصادية)، وكافـة مناطــــق المملكـــة لتضـــمن الوصــــول إلــــى أكبــــر شريحـــة ممكــنة مـــن المتقاعديـــن والمتقاعــدات.</div><div><br></div><div><strong>أهداف المسار&#58;</strong></div><div><br></div><div>-خلـــق بيئــة حاضنــة تفاعلـــية للمتقاعديــن والمتقاعــدات في كافة مناطق المملكة.</div><div>-تبادل الخبرات والمعارف بين المتقاعديـــــن والمتقاعــــدات بعضهم البعض.</div><div>-الاستفادة من الأنشطة والفعاليات التي يقيمها البرنامج والتـــي تكــون خاصة بالمتقاعديـــن والمتقاعــــدات.</div><div><br></div><div><strong>مزايا المسار&#58;</strong></div><div><br></div><div>-فتح آفاق من المعارف والخبرات للمتقاعـدين والمتقاعدات.</div><div>-حضور برامج وأنشطة وفعاليــات خاصة للمتقاعدين والمتقاعدات في كافة المجالات التي يحتاجـون إليـها.</div><div><br></div><div><br><br></div><p><br></p>",
+ "PageTitle": "فعاليات ",
+ "CreatedDate": "2024-10-05 02:24:16 PM",
+ "ModifiedDate": "2024-10-05 05:33:30 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2001,
+   "Title": "مزايا ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/offers"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "التمويل ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/funding"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "خبرة ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/experience"
+  },
+  {
+   "Created": null,
+   "ID": 2004,
+   "Title": "المسؤولية الإجتماعية ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/social-responsibilities"
+  },
+  {
+   "Created": null,
+   "ID": 2005,
+   "Title": "فعاليات ",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/Taqdeer/Paths/event"
+  }
+ ],
+ "LastPublishedDate": "2024/10/05 05:33:30 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "Taqdeer/Paths",
+  "pageName": "event"
+ }
+}

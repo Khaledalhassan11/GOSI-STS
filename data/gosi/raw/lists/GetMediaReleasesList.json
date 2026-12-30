@@ -1,0 +1,40 @@
+{
+ "MediaReleasesList": [
+  {
+   "Created": null,
+   "ID": 20,
+   "Title": "النشرة التوعوية للسلامة والصحة المهنية وإحصاءاتها للربع الأول 2023 ",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/MediaReleases/MediaReleasesList/OccupationalSafety&Health.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/MediaReleases/Documents/OccupationalSafetyandHealthv3.pdf",
+   "ReleaseDate": "9/24/2583 11:21:31 AM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 21,
+   "Title": "التعطل عن العمل (ساند)",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/MediaReleases/MediaReleasesList/Saned.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/MediaReleases/Documents/SANED.pdf",
+   "ReleaseDate": "9/24/2583 11:21:31 AM",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 22,
+   "Title": "برنامج تقدير",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/MediaReleases/MediaReleasesList/Taqdeer-AR.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/MediaReleases/Documents/Taqdeer.pdf",
+   "ReleaseDate": "9/24/2583 11:21:31 AM",
+   "ShortDescription": ""
+  }
+ ],
+ "DisplayTitle": "نشرات إعلامية",
+ "ItemsCount": 14,
+ "ItemsPerPage": 0,
+ "LastPublishedDate": "2026/12/10 06:47:54 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

@@ -1,0 +1,52 @@
+{
+ "MediaCenterHomeList": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": " الأخبار",
+   "Icon": "icon-news1",
+   "RouterLink": "/MediaCenter/News",
+   "ShortDescription": "لعرض كافة أخبار التأمينات."
+  },
+  {
+   "Created": null,
+   "ID": 5,
+   "Title": " الفعاليات والأنشطة",
+   "Icon": "icon-events1",
+   "RouterLink": "/MediaCenter/Events",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 6,
+   "Title": "المبادرات والشراكات",
+   "Icon": "icon-initiative2",
+   "RouterLink": "/MediaCenter/InitiativesAndPartnerships",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "نشرات إعلامية",
+   "Icon": "icon-video",
+   "RouterLink": "/MediaCenter/MediaReleases",
+   "ShortDescription": "لعرض معض الصور."
+  },
+  {
+   "Created": null,
+   "ID": 8,
+   "Title": "المؤتمرات والمعارض",
+   "Icon": "icon-initiative2",
+   "RouterLink": "https://www.gosi.gov.sa/ar/MediaCenter/Conferences",
+   "ShortDescription": ""
+  }
+ ],
+ "PageContent": "ي<span style=\"font-size&#58;1rem;\">ع</span><span style=\"font-size&#58;1rem;\">نى المركز الإعلامي بنشر أخبار المؤسسة ونشاطاتها واطلاع العملاء على ما تقدمه المؤسسة من خدمات متميزة ومتنوعة للمتقاعدين والمستفيدين، وما تقوم به من مبادرات ومشاريع تهدف إلى تنمية موارد المؤسسة المالية، كما يشتمل المركز الإعلامي على معرضين للصور والفيديو يعرضان أبرز الفعاليات والمناسبات الخاصة بالمؤسسة وفي حال الرغبة لطلب التواصل إلاعلامي اضغط </span><a href=\"https&#58;//www.gosi.gov.sa/ar/ContactUs/MediaCommunication\"><span style=\"font-size&#58;1rem;\">هنا&#160;</span>&#160;</a><br>",
+ "DisplayTitle": "المركز الإعلامي",
+ "LastPublishedDate": "2026/12/10 07:18:13 AM",
+ "SeoMetaDescription": " تابع آخر الأخبار والتحديثات من المؤسسة العامة للتأمينات الاجتماعية من خلال المركز الإعلامي، بما في ذلك البيانات الصحفية والموارد الإعلامية.",
+ "SeoKeywords": "مركز الإعلام أخبار التأمينات بيانات صحفية إعلانات التأمينات فعاليات التأمينات أخبار السعودية   أخبار التأمينات الاجتماعية، بيانات صحفية التأمينات الاجتماعية، إعلانات التأمينات الاجتماعية، تحديثات التأمينات الاجتماعية، موارد إعلامية للتأمينات الاجتماعية، ا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

@@ -1,0 +1,158 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 109,
+  "Title": " منفعة تعويض الأمومة",
+  "AgreementUrl": "",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الخدمات الاستباقية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span><div><span id=\"ms-rterangepaste-start\"></span><p>خدمة إلكترونية تقدمها التأمينات الاجتماعية، تتيح صرف تعويض نقدي للمرأة العاملة المشتركة في نظام التأمينات الاجتماعية خلال الفترة المحددة نظامًا ويتم إشعار المشتركة بأهليتها للصرف فور ورود البيانات آليًا من وزارة الصحة، دون الحاجة إلى مراجعة جهة العمل. </p><p>تستحق المشتركة التعويض في أول الشهر الذي حدثت فيه الولادة. كما يمكن أن يُمدد صرف تعويض الأمومة لشهر إضافي إذا أنجبت طفلًا مريضًا أو من ذوي الإعاقة وتتطلب حالته الصحية وجود مرافق مستمر له.​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br><br></p><span id=\"ms-rterangepaste-end\"></span><br></div><div>​<br></div><span id=\"ms-rterangepaste-end\"></span><br><br><br>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "<span id=\"ms-rterangepaste-start\"></span><p><span id=\"ms-rterangepaste-start\"></span><span lang=\"AR-SA\" dir=\"RTL\">لا تتطلب المنفعة تقديم أي مستندات، باستثناء حالة\nالتقديم الذاتي من المشتركة، إذ يلزمها تقديم تقرير يثبت الولادة. أما في حال\nتقدمت بطلب المنفعة قبل الولادة بشهر، فيجب إرفاق تقرير طبي معتمد يوضح التاريخ\nالمتوقع للولادة ومدة الحمل</span><span dir=\"LTR\"></span><span dir=\"LTR\"></span><span dir=\"LTR\"></span><span dir=\"LTR\"></span>.​</p><br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/K-ALEwVnMNk?si=uJ8hb9_trnLRYQUg",
+  "FaqURL": "",
+  "GeneralGuideLink": "",
+  "Icon": "icon-appointment",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "5/1/2025 5:30:00 PM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "7/3/2025 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 64,
+    "Title": "تعديل بيانات الحساب البنكي",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-modifyBankAccount",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Modify_Bank_account",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب إضافة أو تعديل رقم الآيبان البنكي لدى التأمينات الاجتماعية.",
+    "TargetedRoleList": [
+     "12",
+     "11",
+     "10"
+    ]
+   }
+  ],
+  "ResponseTimeName": "يومي عمل",
+  "RouterLink": "https://taminaty.gosi.gov.sa/",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "MaternityCompensationBenefit",
+  "ServiceRequirements": "<p>1-أن تكون المشتركة على رأس العمل عند تبليغ الولادة.</p><p>2-&#160;أن يكون لدى المشتركة مدة اشتراك لا تقل عن 12 شهرًا متصلة في فرع الأخطار المهنية خلال الـ36 شهرًا السابقة لتاريخ الولادة ويتم احتساب الـ12 شهرًا اعتبارًا من تاريخ سريان نظام التأمينات الاجتماعية الجديد في 3 يوليو 2024.</p><div><p>3- أن تكون الولادة بعد انقضاء 6 أشهر على الأقل من تاريخ الحمل.</p><p>4- أن تحدث الولادة اعتبارًا من يوليو 2025م​</p><p><br></p><br></div><br><br><br>",
+  "ShortDescription": "خدمة إلكترونية تقدمها التأمينات الاجتماعية، تتيح صرف تعويض نقدي للمرأة العاملة المشتركة في نظام التأمينات الاجتماعية خلال الفترة المحددة نظامًا ",
+  "Steps": "<ol dir=\"\" class=\"\" style=\"\"><li>​<span style=\"white-space&#58;pre;\">الضغط على &quot;ابدأ الخدمة&quot; وتسجيل الدخول.​<span id=\"ms-rterangepaste-end\"></span></span></li><li>من القائمة الرئيسية اختيار المنافع ثم النقر على &quot;المعاشات&quot;</li><li>اختيار منفعة &quot;تعويض الأمومة&quot; والنقر على تقديم.</li><li>تعبئة البيانات المطلوبة.</li><li>النقر على تقديم.</li></ol><div><br><br></div><br>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "مشترك",
+    "DisplayTitle": "مشترك - التأمينات",
+    "Icon": "icon-arab"
+   },
+   {
+    "Created": null,
+    "ID": 19,
+    "Title": "النساء او المرأة",
+    "DisplayTitle": "النساء او المرأة - التأمينات",
+    "Icon": ""
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/MaternityCompensationBenefitAR.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

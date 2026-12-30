@@ -1,0 +1,238 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 64,
+  "Title": "تعديل بيانات الحساب البنكي",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span><div></div><div><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، بحيث تتيح للمستفيدين تقديم طلب لإضافة أو تعديل رقم الآيبان البنكي لدى التأمينات الاجتماعية، ويتم ذلك من خلال حساب المستفيد على النظام لتسهيل الطلب وتسريع الإجراء دون الحاجة لمراجعة الجهة​<span id=\"ms-rterangepaste-end\"></span><br></div><br>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "لايوجد.<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/zjnnEIP4WTY?si=0dc9ScOCWXv_iuVB%22",
+  "FaqURL": "https://www.gosi.gov.sa/ar/ContactUs/Faq/ByUser",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ModifyBankaccountAR.pdf",
+  "Icon": "icon-modifyBankAccount",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "2/25/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/21/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 31,
+    "Title": "طلب التقاعد",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-requestRetirementPension",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Request_Retirement_Pension",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب صرف مستحقات التقاعد.",
+    "TargetedRoleList": [
+     "19",
+     "10",
+     "8",
+     "15"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 56,
+    "Title": "صرف مستحقات العجز المهني",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-occupationalDisabilityBenefit",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/ContactUs_Request?userType=2001&requestType=2015",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Occupational_Disability_Benefit",
+    "ServiceRating": [],
+    "ShortDescription": "تتيح هذه الخدمة تقديم طلب صرف مستحقات العجز المهني الناتج عن إصابة عمل أو مرض مهني",
+    "TargetedRoleList": [
+     "12",
+     "21",
+     "19",
+     "16",
+     "15",
+     "8",
+     "23"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 54,
+    "Title": "صرف مستحقات العجز غير المهني",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-non-OccupationalDisabilityBenefit",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Non-Occupational_Disability_Benefit",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب صرف مستحقات العجز غير المهني للمشتركين الخاضعين لفرع المعاشات.",
+    "TargetedRoleList": [
+     "12",
+     "16",
+     "15",
+     "8",
+     "21"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 65,
+    "Title": "صرف مستحقات التعطل عن العمل",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-requestUnemploymentInsuranceBenefits",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Request_Unemployment_Insurance_Benefits",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب صرف مستحقات التعطل عن العمل (ساند).",
+    "TargetedRoleList": [
+     "21",
+     "19",
+     "11",
+     "15",
+     "8",
+     "23"
+    ]
+   }
+  ],
+  "ResponseTimeName": "فوري",
+  "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Modify_Bank_account",
+  "ServiceRequirements": "<span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span>أن يكون مقدم الطلب مستفيد مخصص له نصيب من منفعة تقاعد.​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><br>",
+  "ShortDescription": "اطلب إضافة أو تعديل رقم الآيبان البنكي لدى التأمينات الاجتماعية.",
+  "Steps": "<p></p><div><ol><li><span id=\"ms-rterangecursor-start\"></span>النقر على &quot;ابدأ الخدمة&quot; وتسجيل الدخول.</li><li>اختيار المنافع.</li><li>النقر على عرض التفاصيل.</li><li>عبر المدفوعات النقر على تعديل لتعديل الحساب البنكي.</li><li>إدخال رقم الحساب البنكي الجديد أو اختيار رقم حساب بنكي سابق ثم النقر على تقديم.&#160;​<span id=\"ms-rterangecursor-end\"></span></li></ol></div><p><br></p>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 12,
+    "Title": "الأخطار المهنية",
+    "DisplayTitle": "الأخطار المهنية - التأمينات",
+    "Icon": "icon-warning1"
+   },
+   {
+    "Created": null,
+    "ID": 11,
+    "Title": "ساند",
+    "DisplayTitle": "ساند - التأمينات",
+    "Icon": "icon-arab1"
+   },
+   {
+    "Created": null,
+    "ID": 10,
+    "Title": "متقاعد",
+    "DisplayTitle": "متقاعد - الـتأمينات",
+    "Icon": "icon-man1"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ModifyBankaccountAR.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

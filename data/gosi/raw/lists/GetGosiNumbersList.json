@@ -1,0 +1,39 @@
+{
+ "GosiNumbersList": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "متقاعد *",
+   "Icon": "icon-man1",
+   "Value": "+ 600 ألف"
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "مشترك *",
+   "Icon": "icon-arab",
+   "Value": "+13 مليون"
+  },
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "منشأة **",
+   "Icon": "icon-building1",
+   "Value": "+ 1,5 مليون"
+  },
+  {
+   "Created": null,
+   "ID": 4,
+   "Title": "أفراد عائلة *",
+   "Icon": "icon-arab2",
+   "Value": "+500 ألف"
+  }
+ ],
+ "DisplayTitle": "المؤسسة بالأرقام",
+ "LastPublishedDate": "2026/12/10 07:10:49 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

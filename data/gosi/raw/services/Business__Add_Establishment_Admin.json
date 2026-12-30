@@ -1,0 +1,212 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 20,
+  "Title": "إدارة مُشرفي المنشأة",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الخدمات الاستباقية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p></p><p></p><p></p><div><div><span id=\"ms-rterangepaste-start\"></span><p style=\"background-color&#58;rgb(255, 255, 255);\">من&#160;داخل&#160;المملكة&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p style=\"background-color&#58;rgb(255, 255, 255);\">&#160;من خارج المملكة&#160;&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"></p><div style=\"background-color&#58;rgb(255, 255, 255);\"><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></div></div><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br></div></div>",
+  "Description": "<p><span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية تتيح لأصحاب العمل تعيين المشرفين وتحديد إدارة صلاحياتهم دون الحاجة لمراجعة الجهة.​​<span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br></p>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "لا يوجد<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/odu8PA0Wvxo?si=YJ0ljpGcrtr3g5jn%22",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/byuser/FAQ11",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/AddestablishmentadminARV2.pdf",
+  "Icon": "icon-ManagingFacilitySupervisors",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "3/14/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "2/2/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 39,
+    "Title": "تعديل الكيان القانوني للمنشأة",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-AmendingTheLegalEntityOfTheFacility",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Modify_Legal_Entity",
+    "ShortDescription": "عدّل بيانات المنشأة،",
+    "TargetedRoleList": [
+     "1",
+     "3"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 17,
+    "Title": "إصدار شهادة الزكاة والدخل",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-IssuanceZakatAndIncomeCertificate",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Issue_Zakat_Certificate",
+    "ShortDescription": "أصدر شهادة بغرض تقديمها لهيئة الزكاة والضريبة والجمارك.",
+    "TargetedRoleList": [
+     "1",
+     "3"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 21,
+    "Title": "تغيير مدير حساب الفروع",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-ChangeBranchAccountManager",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Change_Establishment_Admin",
+    "ShortDescription": "ستبدل مدير حساب الفروع للمنشأة في تأميناتي أعمال.",
+    "TargetedRoleList": [
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "ResponseTimeName": "فوري",
+  "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Add_Establishment_Admin",
+  "ServiceRequirements": "<p>لا يوجد<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></p>",
+  "ShortDescription": "أضف المشرفين على حساب المنشأة في تأميناتي أعمال.",
+  "Steps": "<span id=\"ms-rterangepaste-start\"></span><div></div><div><span id=\"ms-rterangepaste-start\"></span><div><span style=\"white-space&#58;pre;\"></span></div><div><p></p><span id=\"ms-rterangepaste-start\"></span><div>1- الدخول على الخدمة بالضغط على &quot;ابدأ الخدمة&quot;، وتسجيل الدخول بصلاحية &quot;مدير حساب الفروع&quot; أو <span style=\"color&#58;rgb(255, 0, 0);\">&quot;مشرف المنشأة</span>&quot;.</div><div>2- اختيار المنشأة.</div><div>3- عبر ملف المنشأة الضغط على أيقونة إدارة المشرفين.</div><div>4- الضغط على أيقونة إضافة مشرف.<br></div><div>5- إدخال بيانات المشرف والتحقق من الأهلية، ويمكن تغيير المشرف أو حذفه أو تعديل صلاحياته بالضغط على أيقونة إجراءات.</div><div>6- تقديم الطلب.​</div><div>ستصلك رسالة نصية تتضمن رقم الطلب، ويمكنك متابعة الطلب من&#160;<a href=\"https&#58;//www.gosi.gov.sa/GOSIOnline/Track_Transaction_for_Establishment?locale=ar_SA\" target=\"_blank\">هنا</a><br></div><p><span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></p></div></div><span id=\"ms-rterangepaste-end\" style=\"display&#58;none;\"></span>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "أصحاب العمل",
+    "DisplayTitle": "أصحاب العمل - التأمينات",
+    "Icon": "icon-man1"
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "إدارة المنشأة",
+    "DisplayTitle": "إدارة المنشأة",
+    "Icon": "icon-backToWork"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/AddestablishmentadminARV2.pdf"
+ },
+ "LastPublishedDate": "2026/12/24 06:23:32 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

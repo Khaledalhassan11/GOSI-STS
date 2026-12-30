@@ -1,0 +1,57 @@
+{
+ "GosiCustomerCareServicesList": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "شكوى",
+   "Icon": "icon-complaint1",
+   "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/File_a_Complaint",
+   "RouterLinkTitle": "تقديم",
+   "ShortDescription": "لتقديم شكوى في حالة عدم الرضا عن خدمة مقدمة أو تأخير في معالجة الخدمة"
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "استفسار",
+   "Icon": "icon-Inquiry1",
+   "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/ContactUs_Enquiry",
+   "RouterLinkTitle": "تقديم",
+   "ShortDescription": "لرفع الاستفسارات ومتابعة الطلبات"
+  },
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "اقتراح",
+   "Icon": "icon-Suggestion4",
+   "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Provide_Suggestion",
+   "RouterLinkTitle": "تقديم",
+   "ShortDescription": "نرحب باقتراحاتكم لتحسين خدماتنا المقدمة"
+  },
+  {
+   "Created": null,
+   "ID": 4,
+   "Title": "اعتراض",
+   "Icon": "icon-objection2",
+   "RouterLink": "https://www.gosi.gov.sa/ss/GOSIOnline/File_an_Appeal",
+   "RouterLinkTitle": "تقديم",
+   "ShortDescription": "هو طلب يقدمه العميل للاعتراض على رد المؤسسة الصادر بحقه"
+  },
+  {
+   "Created": null,
+   "ID": 5,
+   "Title": "التماس",
+   "Icon": "icon-appointment",
+   "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/File_a_Plea",
+   "RouterLinkTitle": "تقديم",
+   "ShortDescription": "هو طلب يقدمه العميل على قرار صادر بحقه ويوجه إلى نفس الجهة التي أصدرت القرار"
+  }
+ ],
+ "DisplayTitle": "العناية بالعملاء",
+ "ItemsCount": 5,
+ "LastPublishedDate": "2026/12/13 05:12:29 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

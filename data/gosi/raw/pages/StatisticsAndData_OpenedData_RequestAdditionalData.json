@@ -1,0 +1,19 @@
+{
+ "PageContent": "<div></div><div><div>نسعد باستقبال المراسلات المتصلة بطلب -بيانات مفتوحة إضافية - عبر النموذج المرفق.</div><div><br></div><div>مدة الاستجابة المتوقعة &#58; 30 يوم عمل (أوقات العمل من الأحد إلى الخميس)</div><div>قنوات بديلة للحصول على الخدمة&#58;&#160; (<a href=\"https&#58;//www.gosi.gov.sa/ar/ContactUs\">اتصل بنا</a>)<br></div><br></div>",
+ "PageTitle": "طلب بيانات اضافية",
+ "CreatedDate": "2022-07-25 11:48:01 AM",
+ "ModifiedDate": "2024-09-03 01:45:00 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [],
+ "LastPublishedDate": "2024/09/03 01:45:00 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "StatisticsAndData/OpenedData",
+  "pageName": "RequestAdditionalData"
+ }
+}

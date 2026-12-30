@@ -1,0 +1,19 @@
+{
+ "PageContent": "<p><span style=\"font-size&#58;1rem;\">ت</span><span style=\"font-size&#58;1rem;\">صميم</span><br></p><p><br></p><br>",
+ "PageTitle": "الأنظمة واللوائح",
+ "CreatedDate": "2022-07-25 11:30:12 AM",
+ "ModifiedDate": "2024-11-18 11:46:46 AM",
+ "PublishedDate": "",
+ "SiteNavigationList": [],
+ "LastPublishedDate": "2024/11/18 11:46:46 AM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "SystemsAndRegulations",
+  "pageName": "default"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 110,
+  "Title": "تواصل مع مسؤول",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، تتيح للعملاء تقديم طلب للتواصل مع مسؤول، حيث يتم دراسة الطلب واتخاذ الإجراء المناسب وفقًا للأنظمة والإجراءات المعتمدة، وذلك دون الحاجة إلى مراجعة الجهة.​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><br>​<br>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "لا يوجد",
+  "ExplainerVideoLink": "#",
+  "FaqURL": "",
+  "GeneralGuideLink": "",
+  "Icon": "icon-appointment",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   },
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "لغة الإشارة"
+   }
+  ],
+  "LastUpdateDate": "6/26/2025 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "6/26/2025 12:00:00 AM",
+  "ReleatedServices": [],
+  "ResponseTimeName": "5 أيام عمل",
+  "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login?redirectKey=contactOfficer",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "التقاعد العسكري والمدني"
+   }
+  ],
+  "ServiceID": "ContactAnOfficial",
+  "ServiceRequirements": "لا يوجد",
+  "ShortDescription": "تتيح هذه الخدمة للعملاء تقديم طلب حجز موعد للتواصل مع مسؤول، لدراسة الطلب واتخاذ الإجراء المناسب وفقًا للأنظمة والإجراءات المعتمدة.",
+  "Steps": "<div><ol dir=\"\" class=\"\" style=\"\"><li><span id=\"ms-rterangecursor-start\"></span>الدخول على الخدمة بالنقر على زر &quot;ابدأ الخدمة&quot;</li><li>تعبئة البيانات المطلوبة والنقر على إرسال.​<span id=\"ms-rterangecursor-end\"></span></li></ol></div><br>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الكل",
+    "DisplayTitle": "الكل - التأمينات",
+    "Icon": "icon-more"
+   },
+   {
+    "Created": null,
+    "ID": 6,
+    "Title": "الكل",
+    "DisplayTitle": "الكل - التقاعد العسكري و المدني",
+    "Icon": "icon-more"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/%D8%A8%D8%B7%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9%20-%20%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20%D9%85%D8%B3%D8%A4%D9%88%D9%84%20-%20V02...pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

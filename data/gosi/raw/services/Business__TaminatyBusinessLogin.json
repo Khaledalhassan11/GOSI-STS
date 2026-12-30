@@ -1,0 +1,135 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 57,
+  "Title": "طلب التماس / اعتراض بشأن مخالفة صادرة من المؤسسة ",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p></p><div><div><span id=\"ms-rterangepaste-start\"></span><p style=\"background-color&#58;rgb(255, 255, 255);\">من&#160;داخل&#160;المملكة&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p style=\"background-color&#58;rgb(255, 255, 255);\">&#160;من خارج المملكة&#160;&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"></p><div style=\"background-color&#58;rgb(255, 255, 255);\"><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></div></div><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، بحيث تتيح لأصحاب العمل طلب مراجعة للمخالفة الصادرة بحقهم والمتخذة من قبل التأمينات دون الحاجة لمراجعة الجهة.​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><br>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "<span id=\"ms-rterangepaste-start\"></span>oإرفاق المستندات الداعمة والمؤيدة للمراجعة والاعتراض.​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><br>",
+  "ExplainerVideoLink": "#",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/byuser/FAQ11",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ReviewViolationIssuedbyGOSIAR.pdf",
+  "Icon": "icon-requestsFollowUp",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "5/14/2024 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "5/14/2024 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 47,
+    "Title": "عرض البيانات التاريخية للمخالفات",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-ViewHistoricalDataForViolations",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "ViewHistoricalDateForViolations",
+    "ShortDescription": " استعرض المخالفات المفروضة على المنشأة.",
+    "TargetedRoleList": [
+     "1",
+     "3"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 48,
+    "Title": "متابعة الطلبات",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-requestsFollowUp",
+    "IsNewService": false,
+    "RouterLink": "https://ameen.gosi.gov.sa/establishment-public/#/home/transactions/list/history",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Track_Transaction_for_Establishment",
+    "ShortDescription": "متابعة الطلبات أو المعاملات المقدمة للمؤسسة العامة للتأمينات الاجتماعية",
+    "TargetedRoleList": [
+     "3",
+     "1",
+     "5",
+     "4",
+     "6"
+    ]
+   }
+  ],
+  "ResponseTimeName": "30 يوم عمل",
+  "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "TaminatyBusinessLogin ",
+  "ServiceRequirements": "<span id=\"ms-rterangepaste-start\"></span><div>oوجود مخالفة سابقة تم إصدارها من قبل المؤسسة .</div><div>oتقديم الطلب خلال 30 يومًا من إصدار المخالفة.​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></div><span id=\"ms-rterangepaste-end\"></span><br>",
+  "ShortDescription": "مراجعة المخالفة الصادرة بحق صاحب العمل",
+  "Steps": "<span id=\"ms-rterangepaste-start\"></span><div><div>1.النقر على &quot;ابدأ الخدمة&quot; وتسجيل الدخول</div><div>2.اختيار المنشأة&#160;</div><div>3.اختيار أيقونة المخالفات واستعراض المخالفة وفي حال تحقق وتوفر الشروط المبدئية تظهر أيقونة (طلب مراجعة/اعتراض)</div><div>4.الموافقة على الإقرار ثم النقر على موافق.</div><div>5.تعبئة تفاصيل الاعتراض بتحديد المشتركين.</div><div>6.إرفاق المستندات المطلوبة لكل مشترك وتقديم الطلب.</div><div>ستصلك رسالة نصية تتضمن رقم الطلب، ويمكنك متابعة الطلب من <a href=\"https&#58;//gositest.gosi.ins/GOSIOnline/Track_Requests?locale=ar_SA\">هنا​</a>​<br><br></div></div>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "أصحاب العمل",
+    "DisplayTitle": "أصحاب العمل - التأمينات",
+    "Icon": "icon-man1"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ReviewViolationIssuedbyGOSIAR.pdf"
+ },
+ "LastPublishedDate": "2026/12/24 06:23:32 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

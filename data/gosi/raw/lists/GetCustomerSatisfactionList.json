@@ -1,0 +1,51 @@
+{
+ "DisplayTitle": "CustomerSatisfactionList",
+ "CustomerSatisfactionList": [
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/CustomerSatisfactionList/-2عرض+قياس+رضا+العملاء_Page_01.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/Documents/تقرير%20رضا%20العملاء.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 4,
+   "Title": "احصائيات النصف الأول من 2023",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/CustomerSatisfactionList/2023AR.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/Documents/002023AR.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 5,
+   "Title": "احصائيات الربع الثاني لعام 2024م",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/CustomerSatisfactionList/2024AR.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/Documents/002024AR.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 6,
+   "Title": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/CustomerSatisfactionList/2025.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/Documents/CustomerSatisfaction1.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 9,
+   "Title": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/CustomerSatisfactionList/2026..png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/Documents/CustomerSatisfactionMeasurementReportAR.pdf",
+   "ShortDescription": ""
+  }
+ ],
+ "LastPublishedDate": "2026/12/24 10:52:14 AM",
+ "SeoMetaDescription": "اكتشف جهود المؤسسة العامة للتأمينات الاجتماعية في تعزيز المشاركة المجتمعية والمسؤولية الاجتماعية من خلال مبادرات متنوعة وبرامج توعوية تسهم في تنمية المجتمع وتحقيق التنمية المستدامة.",
+ "SeoKeywords": "المشاركة المجتمعية المسؤولية الاجتماعية التوعية المجتمعية دعم المجتمع التنمية المستدامة برامج التوعية العمل التطوعي دعم المبادرات,  مشاركة مجتمعية مسؤولية اجتماعية برامج توعية دعم المجتمع تنمية مستدامة عمل تطوعي مبادرات اجتماعية توعية عامة مشاريع خيرية ال",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

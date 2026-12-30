@@ -1,0 +1,28 @@
+{
+ "PageContent": "<p></p><div><div><strong>عن تـــقـــديـــر&#160;</strong></div><div><br></div><div>برنامج تقدير هو مبادرة وطنية مقدمة من المؤسسة العامة للتأمينات الاجتماعية تقديرًا للمتقاعدين والمتقاعدات على ما بذلوه من عطاء في خدمة الوطن، يقوم برنامج تقدير على عقد شراكات مهمة مع العديد من شركاء النجاح لتقديم خدمات متنوعة للمتقاعدين والمتقاعدات والمستفيدين ضمن مسارات البرنامج وأهدافه.</div><div><br></div><div><strong>الرؤيــــــة&#160;</strong></div><div>الريادة والتميز في تقدير عملائنا.</div><div><br></div><div><strong>الرســـالة&#160;</strong></div><div>تقديم خدمات وعروض مميزة لجميع عملاء البرنامج من خلال بناء علاقة موثوقة مع شركاء استراتيجيين في المملكة، بإدارة فعالة وكوادر بشرية محترفة من خلال منصة إلكترونية حديثة لبرنامج تقدير.</div><div><br></div><div><strong>قيم تقدير&#160;</strong></div><div>(الثقة - التميز - المسؤولية - الاحترام - الكرم).<br></div><br></div>",
+ "PageTitle": "نبذة عامة ",
+ "CreatedDate": "2024-07-22 01:11:00 PM",
+ "ModifiedDate": "2024-10-05 05:51:47 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2001,
+   "Title": "أعضاء تقدير ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/AboutUs/Members"
+  }
+ ],
+ "LastPublishedDate": "2024/10/05 05:51:47 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "Taqdeer/AboutUs",
+  "pageName": "default"
+ }
+}

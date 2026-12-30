@@ -1,0 +1,164 @@
+{
+ "PageContent": "<p><strong style=\"color&#58;green;font-size&#58;13pt;\">الأكاديمية المالية</strong></p><p></p><p></p><div>شراكة مع الأكاديمية المالية لتطوير أعمال في مجال اختصاصها المالي.&#160;</div><div>تصفح&#160;<a href=\"https&#58;//fa.gov.sa/ar/Pages/default.aspx\">الموقع الإلكتروني</a>&#160;للجهة<br></div><p></p><p>اطلع على باقي شركاء القطاع الخاص عبر <a href=\"https&#58;//www.tqr.sa/\">منصة تقدير</a>.<br></p><div><br></div>",
+ "PageTitle": "شركاء القطاع الخاص",
+ "CreatedDate": "2023-03-13 12:08:47 PM",
+ "ModifiedDate": "2024-09-04 08:13:14 AM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2006,
+   "Title": "نبذه عامة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Overview"
+  },
+  {
+   "Created": null,
+   "ID": 2007,
+   "Title": "تاريخ المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/GosiHistory"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "مجلس الإدارة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/BoardOfDirectors"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "الهيكل التنظيمي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/OrganizationalChart"
+  },
+  {
+   "Created": null,
+   "ID": 2008,
+   "Title": "الإدارة التنفيذية",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/ExecutiveManagement"
+  },
+  {
+   "Created": null,
+   "ID": 2009,
+   "Title": "المشاركة الإلكترونية ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/eparticipation"
+  },
+  {
+   "Created": null,
+   "ID": 2010,
+   "Title": "البرامج والمبادرات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/initiatives"
+  },
+  {
+   "Created": null,
+   "ID": 2011,
+   "Title": "الأخبار والفعاليات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/NewsandEvents"
+  },
+  {
+   "Created": null,
+   "ID": 2012,
+   "Title": "السياسات والاستراتيجيات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Policiesandstrategies"
+  },
+  {
+   "Created": null,
+   "ID": 2013,
+   "Title": "سياسات المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Policies"
+  },
+  {
+   "Created": null,
+   "ID": 2014,
+   "Title": "استراتيجية المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 2015,
+   "Title": "الميزانية والمصروفات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/budget"
+  },
+  {
+   "Created": null,
+   "ID": 2016,
+   "Title": "المنافسات والمشتريات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/purchases"
+  },
+  {
+   "Created": null,
+   "ID": 2017,
+   "Title": "شركاء المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/partners"
+  },
+  {
+   "Created": null,
+   "ID": 2018,
+   "Title": "التنمية المستدامة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/SustainableDevelopment"
+  },
+  {
+   "Created": null,
+   "ID": 2019,
+   "Title": "شركاء القطاع الحكومي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Governmentsector"
+  },
+  {
+   "Created": null,
+   "ID": 2020,
+   "Title": "القطاع غير الربحي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Nonprofitsector"
+  },
+  {
+   "Created": null,
+   "ID": 2021,
+   "Title": "شركاء القطاع الخاص",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/AboutGOSI/Privatesector"
+  }
+ ],
+ "LastPublishedDate": "2024/09/04 08:13:14 AM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "AboutGOSI",
+  "pageName": "Privatesector.aspx"
+ }
+}

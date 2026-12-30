@@ -1,0 +1,19 @@
+{
+ "PageContent": "<p><strong></strong><span style=\"font-size&#58;1rem;\"><strong>سياسة أمن المنصة&#58;</strong></span></p><div>تعتبر منصة &quot;موقع التأمينات الاجتماعية&quot; سرية معلومات مستخدميها وزوارها أولوية، حيث تعمل الفرق المختصة بتطبيق المعايير الأمنية، كما أن من أهداف إدارة الأمن السيبراني لتعزيز سرية وأمن المعلومات&#58;</div><div>•<span style=\"white-space&#58;pre;\">\t</span>الاستعانة ببرامج حماية متطورة مع تحديثها بانتظام.</div><div>•<span style=\"white-space&#58;pre;\">\t</span>اتخاذ إجراءات أمنية، للوقاية من الاحتيال والدخول غير المصرح به.</div><div>•<span style=\"white-space&#58;pre;\">\t</span>التحديث الدوري للإجراءات والضوابط لتلبية المعايير القياسية.</div><div>•<span style=\"white-space&#58;pre;\">\t</span>رفع وعي المستخدمين والزوار حول الخصوصية وسرية البيانات. (للاطلاع اضغط <a href=\"https&#58;//www.gosi.gov.sa/ar/Pages/PrivacyPolicy\">هنا</a>)</div><div>&#160;</div><div><strong>التشريعات المرتبطة&#58;</strong></div><div>•<span style=\"white-space&#58;pre;\">\t</span><a href=\"https&#58;//nca.gov.sa/ar/regulatory-documents/\">ضوابط الهيئة الوطنية للأمن السيبراني</a></div><div>•<span style=\"white-space&#58;pre;\">\t</span><a href=\"https&#58;//sdaia.gov.sa/ndmo/Files/PoliciesAr.pdf\">سياسات حوكمة البيانات الوطنية</a></div><div><br><br></div><div><br></div><div><span style=\"font-size&#58;14.6667px;\">تاريخ آخر تحديث&#58; 20</span><span style=\"font-size&#58;14.6667px;\">26/06/07&#160;</span><br></div><p><br></p>",
+ "PageTitle": "سياسة أمن المنصة",
+ "CreatedDate": "2024-10-21 11:52:01 AM",
+ "ModifiedDate": "2026-06-07 12:23:57 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [],
+ "LastPublishedDate": "2026/06/07 12:23:57 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "Pages",
+  "pageName": "PlatformSecurityPolicy"
+ }
+}

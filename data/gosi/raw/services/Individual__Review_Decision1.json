@@ -1,0 +1,180 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 100,
+  "Title": "طلب التماس / اعتراض بشأن قرار متخذ من المؤسسة ",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<div></div><span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، بحيث تتيح للمستفيدين طلب إعادة النظر ومراجعة القرارات الصادر بحقهم من قبل التأمينات​ دون الحاجة لمراجعة الجهة.​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><br>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "oإرفاق المستندات الداعمة والمؤيدة للمراجعة والاعتراض<br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/xVOYstRdrLw?si=60hw7XVPY7lPTk8g%22",
+  "FaqURL": "https://www.gosi.gov.sa/ar/ContactUs/Faq/ByUser",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ReviewDecisionIssuedbyGOSI%20.pdf",
+  "Icon": "icon-Objection-tSubscriptionData",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [],
+  "LastUpdateDate": "5/29/2024 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "5/29/2024 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "الزيارة الافتراضية",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-virtualVisit",
+    "IsNewService": true,
+    "RouterLink": "https://visit1.gosi.gov.sa",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "VirtualVisit",
+    "ServiceRating": [],
+    "ShortDescription": "تواصل مع ممثل خدمة العملاء مباشرة عبر الاتصال المرئي.",
+    "TargetedRoleList": [
+     "5",
+     "11",
+     "14",
+     "3",
+     "15",
+     "10",
+     "1",
+     "2",
+     "8",
+     "4",
+     "9",
+     "13",
+     "16",
+     "12"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 13,
+    "Title": "متابعة الطلبات",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-requestsFollowUp",
+    "IsNewService": false,
+    "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login?redirectKey=inbox",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "FollowRequests",
+    "ServiceRating": [],
+    "ShortDescription": "تابع طلباتك ومعاملاتك المقدمة التأمينات الاجتماعية.",
+    "TargetedRoleList": [
+     "5",
+     "3",
+     "1",
+     "2",
+     "4"
+    ]
+   }
+  ],
+  "ResponseTimeName": "30 يوم عمل",
+  "RouterLink": "https://taminaty.gosi.gov.sa/",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Review_Decision1",
+  "ServiceRequirements": "<div>oوجود معاملة/طلب سبق وأن تم اتخاذ قرار من قبل المؤسسة بشأنهم.</div><div>oتقديم الطلب خلال 30 يوم من اعتماد المعاملة​<br><br></div>",
+  "ShortDescription": "طلب إعادة النظر ومراجعة القرارات الصادرة بحق العملاء",
+  "Steps": "<div>1-النقر على ابدأ الخدمة وتسجيل الدخول</div><div>2-اختيار البريد الوارد– المعاملات واستعراض المعاملة وفي حال الأهلية واستيفاء الشروط المبدئية يتم النقر على (طلب مراجعة/اعتراض)&#160;&#160;</div><div>3-تعبئة تفاصيل الاعتراض.</div><div>4-إرفاق المستندات المطلوبة وتقديم الطلب.</div><div><span id=\"ms-rterangepaste-start\"></span>​​<span id=\"ms-rterangepaste-end\"></span>سيتم إشعارك بالرسائل النصية لهذه الخدمة وذلك عند استلام الطلب وإنجازه وأي تحديثات تتم عليه. كما يمكنك متابعة الطلب من <a href=\"https&#58;//www.gosi.gov.sa/GOSIOnline/Track_Requests?locale=ar_SA\" target=\"_blank\">هنا​</a></div><div><br></div><br>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "مشترك",
+    "DisplayTitle": "مشترك - التأمينات",
+    "Icon": "icon-arab"
+   },
+   {
+    "Created": null,
+    "ID": 10,
+    "Title": "متقاعد",
+    "DisplayTitle": "متقاعد - الـتأمينات",
+    "Icon": "icon-man1"
+   },
+   {
+    "Created": null,
+    "ID": 9,
+    "Title": "مشترك اختياري",
+    "DisplayTitle": "مشترك اختياري - التأمينات",
+    "Icon": "icon-male"
+   },
+   {
+    "Created": null,
+    "ID": 11,
+    "Title": "ساند",
+    "DisplayTitle": "ساند - التأمينات",
+    "Icon": "icon-arab1"
+   },
+   {
+    "Created": null,
+    "ID": 12,
+    "Title": "الأخطار المهنية",
+    "DisplayTitle": "الأخطار المهنية - التأمينات",
+    "Icon": "icon-warning1"
+   },
+   {
+    "Created": null,
+    "ID": 13,
+    "Title": "وريث",
+    "DisplayTitle": "وريث - التأمينات",
+    "Icon": "icon-familyTree"
+   },
+   {
+    "Created": null,
+    "ID": 14,
+    "Title": "عائلة سجين",
+    "DisplayTitle": "عائلة سجين - التأمينات",
+    "Icon": "icon-network3"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ReviewDecisionIssuedbyGOSI%20.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

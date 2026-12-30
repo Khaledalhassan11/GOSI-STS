@@ -1,0 +1,243 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 65,
+  "Title": "صرف مستحقات التعطل عن العمل",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الخدمات الاستباقية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   },
+   {
+    "Created": null,
+    "ID": 6,
+    "Title": "الرسائل النصية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<p></p><span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<p><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، تتيح للمشتركين المستحقين لمنفعة التعطل عن العمل (ساند) استكمال إجراءات الحصول على المنفعة إلكترونيًا، دون الحاجة لمراجعة الجهة​<span id=\"ms-rterangepaste-end\"></span></p>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "لا يوجد<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/wOnuZ7GA8bE?si=Fs5F3x-UnsnrUqv_",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/bysubject/FAQ4 ",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/RequestUnemploymentInsuranceBenefitsAR.pdf",
+  "Icon": "icon-requestUnemploymentInsuranceBenefits",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "3/18/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/21/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 66,
+    "Title": "استئناف صرف مستحقات التعطل عن العمل ",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-resumptionOfUnemploymentCompensationPayments",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Resumption_of_unemployment_compensation_payments",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب الاستئناف لصرف التعطل عن العمل (ساند).",
+    "TargetedRoleList": [
+     "21",
+     "11",
+     "15",
+     "19"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 79,
+    "Title": "طلب الاستثناء من المهلة النظامية للتقديم على منفعة ساند",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-aggregationRequest",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "RequestExcemption",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب الاستثناء من المهلة النظامية للتقديم على منفعة التعطل عن العمل (ساند).",
+    "TargetedRoleList": [
+     "8",
+     "11"
+    ]
+   }
+  ],
+  "ResponseTimeName": "4 أيام عمل",
+  "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Request_Unemployment_Insurance_Benefits",
+  "ServiceRequirements": "<span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span><ol><li>أن يكون سعودي الجنسية.</li><li>توفر مدد الاشتراك المؤهلة للاستحقاق.</li><li>ألا يكون مفصولاً من العمل بسبب راجع إليه.</li><li>ألا يكون له دخل من عمل أو نشاط خاص.</li><li>ألا يكون ترك العمل بمحض إرادته.</li><li>أن يكون قادراً على العمل.</li><li>ألا يكون قد بلغ سن الستين.</li><li>تقديم الطلب&#160;خلال 90 يوم من تاريخ ترك المشترك للعمل.<br></li><li>البحث بنشاط وجدية عن العمل.</li><li>الالتزام بالتدريب وفق ما يحدده صندوق الموارد البشرية.<br></li><li>التقيد بالتعليمات والتوجيهات الصادرة من صندوق الموارد البشرية.​​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></li></ol><span id=\"ms-rterangepaste-end\"></span><br>",
+  "ShortDescription": "اطلب صرف مستحقات التعطل عن العمل (ساند).",
+  "Steps": "<p></p><p></p><div>1- الدخول على الخدمة بالضغط على &quot;ابدأ الخدمة&quot;.</div><div><div>2- من قائمة المنافع النقر على أيقونة التعطل عن العمل (ساند) ثم تقديم.</div><div>(أيقونة التقديم تظهر في حال كنت مؤهل لاستحقاق المنفعة)</div><div>3- إضافة الآيبان البنكي والموافقة على الإقرار ثم النقر على تقديم.<br></div><div><br></div><div></div><span data-teams=\"true\"><span class=\"fui-ChatMyMessage__body r1wkpnb0 ___18jnj66 f10pi13n ftqa4ok f2hkw1w f8hki3x ffh67wi f1bjia2o f1d2448m f1j6vpng f1ffjurs f987i1v f1pniga2 f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd fs1por5 f480a47 f4stah7 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 fzqqayd f1ozlkrg f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fo7qwa0 ffyari3 f16xkysk fxowb0n f11ghf3q f13aoclr flypziy f10kwr27 fquw1qa fftr39l f13lathq f15hsm81 f2ss68y ffb60jq f8nuap2 f13nk4fk f7jacry fq08z5q fd9af6s fr74w9q fcl9uv6 f1ml9s4u f1u6qqly f16wpxbl faim3u9 f6cs3qo f1ffqseq fd39nx6 f10gn8j9 fy3vz03 f1w9ws4k f1ddxkqj f1vkimdl fvuz61 f1nbc6gw\"><span dir=\"auto\" aria-label=\"ستصلك رسالة نصية تتضمن رقم الطلب, ويمكنك متابعة الطلب من  ارتباط هنا\" class=\"fui-Primitive ___13n0iud f1oy3dpc fqtknz5 fyvcxda\"><p><span style=\"font-size&#58;inherit;\">ستصلك رسالة نصية تتضمن رقم الطلب, ويمكنك متابعة الطلب من </span><a aria-label=\"ارتباط هنا\" href=\"https&#58;//taminaty.gosi.gov.sa/#/do-login\" rel=\"noreferrer noopener\" target=\"_blank\" class=\"fui-Link ___pwnw9b0 f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 fes3tcz f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn\" title=\"https&#58;//taminaty.gosi.gov.sa/#/do-login\">هنا</a><br></p></span></span><em></em></span>​<br></div>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 21,
+    "Title": "الشباب",
+    "DisplayTitle": "الشباب - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 19,
+    "Title": "النساء او المرأة",
+    "DisplayTitle": "النساء او المرأة - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 11,
+    "Title": "ساند",
+    "DisplayTitle": "ساند - التأمينات",
+    "Icon": "icon-arab1"
+   },
+   {
+    "Created": null,
+    "ID": 15,
+    "Title": "كبار السن",
+    "DisplayTitle": "كبار السن - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "مشترك",
+    "DisplayTitle": "مشترك - التأمينات",
+    "Icon": "icon-arab"
+   },
+   {
+    "Created": null,
+    "ID": 23,
+    "Title": "الأشخاص ذوي الدخل المحدود",
+    "DisplayTitle": "الأشخاص ذوي الدخل- المحدود التأمينات",
+    "Icon": ""
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/RequestUnemploymentInsuranceBenefitsAR.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

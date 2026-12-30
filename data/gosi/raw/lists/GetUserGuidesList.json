@@ -1,0 +1,142 @@
+{
+ "DisplayTitle": "أدلة الاستخدام",
+ "PageContent": "<p></p>",
+ "UserGuidesList": [
+  {
+   "Created": null,
+   "ID": 16,
+   "Title": "دليل الخدمات العامة",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover0.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/PublicService.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 23,
+   "Title": "دليل حقوق وواجبات ومسؤوليات عملاء اللجان الطبية بالتأمينات الاجتماعية",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover15.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/GuideRightsResponsibilitiesCommitteeClients.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 29,
+   "Title": "الدليل الشامل لعملاء المؤسسة العامة للتأمينات الاجتماعية",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover30.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/DirectoryOfRetireesV2.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 17,
+   "Title": "دليل المستخدم لموقع المؤسسة العامة للتأمينات الاجتماعية",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover2.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/Portaluserguide.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 18,
+   "Title": "دليل خدمات الأفراد  - القطاع العام",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover3.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/ES-Individual%20Services(Civil%20%26%20Military%20Pension).pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 19,
+   "Title": "دليل خدمات الأفراد - القطاع الخاص",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover4.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/ES-Individual%20Services(Social%20Insurance).pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 20,
+   "Title": "دليل خدمات الأعمال - القطاع الخاص",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover8.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/ES-Business%20Services(Social%20Insurance)02.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 21,
+   "Title": "دليل المستخدم لمنصة ميثاق",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover9.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/Mithaq.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 6,
+   "Title": "دليل قواعد فرض الغرامات عن المخالفات",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover7.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/Imposingfinesforviolations1.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 22,
+   "Title": "دليل المخالفات الجسيمة و غير الجسيمة",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover10.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/GuidSeriousAndNonseriousViolationsAR03.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 27,
+   "Title": "دﻟـﻴـــﻞ ﺣـﻘــــﻮق وواﺟـﺒــــﺎت وﻣﺴــﺆوﻟﻴـﺎت ﻋﻤـﻼء اﻟﻠﺠﺎن اﻟﻄﺒﻴﺔ ﺑﺎﻟﺘﺄﻣﻴﻨﺎت اﻻﺟﺘﻤﺎﻋﻴﺔ إدارة اﻟﺘﻘﻴﻴﻤﺎت اﻟﻄﺒﻴﺔ",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover133.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/document57.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 24,
+   "Title": "حقوق المصاب في نظام التأمينات الاجتماعية",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover24.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/RightsoftheInjuredSaudi.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 26,
+   "Title": "دليل منافع الأخطار المهنية",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover26.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/document5.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 28,
+   "Title": "حقوق المصاب في نظام التأمينات لغير السعودي",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/UsersGuidesList/UserGuidCover13.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/ContactUs/UsersGuides/Documents/RightsoftheInjuredNonSaudi.pdf",
+   "ShortDescription": ""
+  }
+ ],
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "أدلة الاستخدام",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/ContactUs/UsersGuides"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "الأسئلة الشائعة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/ContactUs/Faq"
+  }
+ ],
+ "LastPublishedDate": "2026/12/10 06:47:56 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

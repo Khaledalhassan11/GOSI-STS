@@ -1,0 +1,19 @@
+{
+ "PageContent": "<p>\r\n   <span style=\"color&#58;#1a5632;font-family&#58;&quot;segoe ui light&quot;, &quot;segoe ui&quot;, tahoma, &quot;microsoft sans serif&quot;, sans-serif;font-size&#58;1.3rem;font-weight&#58;600;\">ال</span><span style=\"color&#58;#1a5632;font-family&#58;&quot;segoe ui light&quot;, &quot;segoe ui&quot;, tahoma, &quot;microsoft sans serif&quot;, sans-serif;font-size&#58;1.3rem;font-weight&#58;600;\">هوية البصرية&#58;</span><br></p><div>\r\n   <span class=\"ms-rteFontSize-4\">تجسد الهوية جوهر التأمينات الاجتماعية وشخصيتها التي تتواصل بها مع منسوبيها وعملائها، ويمثل الدليل الإرشادي وثيقة ملزمة ومرجعاً هاماً في استخدام شعارها وهويتها البصرية والذي يجب مراعاة قواعده وتعليماته&#160; بدقة دون أي تغيير أو تعديل لضمان الاتساق في الظهور وتعزيز علامة التأمينات الاجتماعية.</span><br></div><div>\r\n   <br><br><img src=\"https://cmsgosi.gosi.gov.sa/MediaCenter/PublishingImages/gosi.png\" alt=\"\" style=\"margin&#58;5px;\"><br></div>\r\n<div class=\"row centerBoxIdinity\">\r\n   <div class=\"col l6 s12 center-align\"> \r\n      <a href=\"https://cmsgosi.gosi.gov.sa///MediaCenter/Documents/gosi.zip\">\r\n         <img src=\"https://cmsgosi.gosi.gov.sa/MediaCenter/PublishingImages/Artboard1-1.png\" alt=\"\" style=\"width&#58;780px;\"></a>&#160;&#160;<br></div><br></div><br> ",
+ "PageTitle": "الهوية البصرية",
+ "CreatedDate": "2022-07-25 11:41:34 AM",
+ "ModifiedDate": "2026-07-02 10:40:11 AM",
+ "PublishedDate": "",
+ "SiteNavigationList": [],
+ "LastPublishedDate": "2026/07/02 10:40:11 AM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "MediaCenter",
+  "pageName": "GosiIdentity"
+ }
+}

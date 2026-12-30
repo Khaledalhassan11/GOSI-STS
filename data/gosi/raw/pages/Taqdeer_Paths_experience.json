@@ -1,0 +1,60 @@
+{
+ "PageContent": "<p></p><div><strong>العمل ينبوع يتدفق بلا انقطاع</strong></div><div><br></div><div>يستند مسار خبرة على ما يمتلكه المتقاعدون من خبرات متعددة اكتسبوها في مجالات عملهم طيلة فترة خدمتهم، فهم بما لديهم من خبرات يمثلون طاقةً من طاقات الوطن، ومكتسبا أصيلا من أنفس المكتسبـات، ولذا كان مــسار خبــرة كـــي يوجــــِد لتلك الخبرات الأصيلةِ الميادين التي تستطيع من خلالها تطوير مهاراتها وتجويد خبراتها، ويعقد مع المتقاعديــن شراكــــاتٍ ناجحة فيــــها مـــــن تبـــــادلِ المنفعــــــــةِ مــــا يسهــــم فــــــي تحقيــــق الجــــودة والكـــــفاءة والاستدامــــــــة</div><div><br></div><div><strong>أهداف المسار&#58;</strong></div><div><br></div><div>-مد جسر للتواصل بين المتقاعدين من جهة والجهات الراغبة في استثمار خبراتهــم مــن جــــهة أخـــــرى.</div><div>-تطويــــــر مـــــهارات وخبــــــرات المتقاعديـــــــــن مـــــن خـــــــلال استثمارها مع شركاء النجاح المساهمين فـــي البرنامــــج.</div><div>-إشــــــــــــــراك المتقاعديــــــــــن والمتقاعدات فــي البرامـــج التطوّعية التي تتناسب مع مهاراتهـــــــم ورغباتهــــــــــــم.</div><div><br></div><div><strong>مزايا المسار&#58;</strong></div><div><br></div><div>-تسهيل إيجاد فرص العمل للمتقاعدين من خلال التسجــيل فـــــي الموقـــــــع والاستفـــادة منــه.</div><div>-إتاحــــة خيــــارات متعــددة يمكـــن للمتقــــاعد مــــن خلالها البحث عما يــتلاءم مــع مـــا لديه مـن خبــرات.</div><div>-منــــــح المتقاعديـــن والمتقاعدات الفرصة في خدمة المجتــمع مـــن خــلال توظيـــف مهاراتهم وخبراتهم المتعددة.</div><div>-متابعة الفعاليات التــــي يطرحـــها البرنامـــج والتــي تكـــون مخصـــصة لهــــذا المســــار.</div><div><br><br></div><p><br><br></p>",
+ "PageTitle": "خبرة ",
+ "CreatedDate": "2024-10-05 02:22:46 PM",
+ "ModifiedDate": "2024-10-05 05:26:51 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2001,
+   "Title": "مزايا ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/offers"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "التمويل ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/funding"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "خبرة ",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/Taqdeer/Paths/experience"
+  },
+  {
+   "Created": null,
+   "ID": 2004,
+   "Title": "المسؤولية الإجتماعية ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/social-responsibilities"
+  },
+  {
+   "Created": null,
+   "ID": 2005,
+   "Title": "فعاليات ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/event"
+  }
+ ],
+ "LastPublishedDate": "2024/10/05 05:26:51 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "Taqdeer/Paths",
+  "pageName": "experience"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "DisplayTitle": "BeneficiaryVoiceList",
+ "BeneficiaryVoiceList": [
+  {
+   "Created": null,
+   "ID": 8,
+   "Title": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/BeneficiaryVoiceList/2025VU.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/Documents/AR%202025.pdf",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 7,
+   "Title": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/BeneficiaryVoiceList/2024VU.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/CommunityParticipation/Documents/2024AR.pdf",
+   "ShortDescription": ""
+  }
+ ],
+ "LastPublishedDate": "2026/12/10 07:11:48 AM",
+ "SeoMetaDescription": "اكتشف جهود المؤسسة العامة للتأمينات الاجتماعية في تعزيز المشاركة المجتمعية والمسؤولية الاجتماعية من خلال مبادرات متنوعة وبرامج توعوية تسهم في تنمية المجتمع وتحقيق التنمية المستدامة.",
+ "SeoKeywords": "المشاركة المجتمعية المسؤولية الاجتماعية التوعية المجتمعية دعم المجتمع التنمية المستدامة برامج التوعية العمل التطوعي دعم المبادرات,  مشاركة مجتمعية مسؤولية اجتماعية برامج توعية دعم المجتمع تنمية مستدامة عمل تطوعي مبادرات اجتماعية توعية عامة مشاريع خيرية ال",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

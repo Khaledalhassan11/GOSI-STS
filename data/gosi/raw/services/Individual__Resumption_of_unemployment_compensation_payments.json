@@ -1,0 +1,234 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 66,
+  "Title": "استئناف صرف مستحقات التعطل عن العمل ",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الخدمات الاستباقية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<p><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، تتيح للمستفيدين الذين توقفت مستحقاتهم لأسباب معينة استئناف صرف منفعة التعطل عن العمل (ساند) دون الحاجة لمراجعة الجهة.​​<span id=\"ms-rterangepaste-end\"></span></p>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "لا يوجد<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/wHPpdCo_YJY?si=6e1bXVxK_AW3GxEP",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/bysubject/FAQ4 ",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ResumptionofUnemploymentCompensationPaymentsA.pdf",
+  "Icon": "icon-resumptionOfUnemploymentCompensationPayments",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "2/25/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/21/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 65,
+    "Title": "صرف مستحقات التعطل عن العمل",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-requestUnemploymentInsuranceBenefits",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Request_Unemployment_Insurance_Benefits",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب صرف مستحقات التعطل عن العمل (ساند).",
+    "TargetedRoleList": [
+     "21",
+     "19",
+     "11",
+     "15",
+     "8",
+     "23"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 64,
+    "Title": "تعديل بيانات الحساب البنكي",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-modifyBankAccount",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Modify_Bank_account",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب إضافة أو تعديل رقم الآيبان البنكي لدى التأمينات الاجتماعية.",
+    "TargetedRoleList": [
+     "12",
+     "11",
+     "10"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 79,
+    "Title": "طلب الاستثناء من المهلة النظامية للتقديم على منفعة ساند",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-aggregationRequest",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "RequestExcemption",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب الاستثناء من المهلة النظامية للتقديم على منفعة التعطل عن العمل (ساند).",
+    "TargetedRoleList": [
+     "8",
+     "11"
+    ]
+   }
+  ],
+  "ResponseTimeName": "فوري",
+  "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Resumption_of_unemployment_compensation_payments",
+  "ServiceRequirements": "<span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangecursor-start\"></span>​أن يتم الاستئناف خلال المدة المقررة نظاماً وهي خلال (24)&#160;شهراً&#160;من تاريخ أول صرف،&#160;على أن يتم التقدم بطلب الاستئناف&#160;خلال (90) يومًا من تاريخ ترك&#160;العمل،&#160;بالإضافة إلى شروط الاستحقاق الأخرى المؤهلة لطلب التعطل عن العمل (ساند)​​​،&#160;​<span id=\"ms-rterangecursor-end\"></span><br><br>",
+  "ShortDescription": "اطلب الاستئناف لصرف التعطل عن العمل (ساند).",
+  "Steps": "<p></p><span id=\"ms-rterangepaste-start\"></span><div>1- النقر على &quot;ابدأ الخدمة&quot;وتسجيل الدخول.</div><div>2- اختيار المنافع.</div><div>3- اختيار التعطل عن العمل (ساند) والنقر على استئناف الصرف.</div><div>4- استعراض تفاصيل المنفعة والتأكد من بيانات الدفع، ثم الموافقة على الإقرار وتقديم الطلب.<br>​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br><br></div><span id=\"ms-rterangepaste-end\"></span>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 21,
+    "Title": "الشباب",
+    "DisplayTitle": "الشباب - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 11,
+    "Title": "ساند",
+    "DisplayTitle": "ساند - التأمينات",
+    "Icon": "icon-arab1"
+   },
+   {
+    "Created": null,
+    "ID": 15,
+    "Title": "كبار السن",
+    "DisplayTitle": "كبار السن - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 19,
+    "Title": "النساء او المرأة",
+    "DisplayTitle": "النساء او المرأة - التأمينات",
+    "Icon": ""
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ResumptionofUnemploymentCompensationPaymentsA.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

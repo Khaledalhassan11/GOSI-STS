@@ -1,0 +1,132 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 78,
+  "Title": "صرف مستحقات عائلة السجين",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span><span style=\"font-size&#58;13px;\"></span><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها المؤسسة تتيح لأفراد عائلة المشترك السجين إمكانية التقديم على مستحقات منفعة السجين لضمان توفير حياة كريمة لأفراد العائلة خلال فترة سجن المشترك، دون الحاجة لمراجعة الجهة.​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "<span id=\"ms-rterangepaste-start\"></span><div>​1. مستند صك الحكم الشرعي أو أمر صاحب الصلاحية أو مذكرة التوقيف من الجهات ذات العلاقة موضحًا بها بداية التوقيف ونهايته.</div><div>2. وكالة شرعية سارية المفعول (تفويض من المشترك السجين) في حال أن الوكالة مصدرها ليس وزارة العدل.&#160;</div><div>3. مستند هوية مقيم للمعال الزوج غير السعودي أو الزوجة غير السعودية في حال عدم إضافتهم في سجل الاسرة.</div><div>4. مشهد دراسي أو سجل أكاديمي أو مستند يثبت استمرار الدراسة للمعالين الذكور لمن بلغ سن 21 حتى بلوغه سن 26&#160; من الجهات التعليمية المختلفة.</div><div>5. نموذج إثبات الإعالة للمعالين الوالدين والجدين والأخوة والأخوات وأبناء وبنات الأبن.​<br></div><span id=\"ms-rterangepaste-end\"></span><br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/4xgwVdL2y3o?si=ETSg_zy1D-gWQNfn%22",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/ByUser/FAQ9",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/RequestFamilyMembersOfTheImprisonedBenefits.pdf",
+  "Icon": "icon-requestRetirementPension",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "2/25/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/21/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 63,
+    "Title": "تعديل الحساب البنكي للمفوض بالاستلام",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-modifyAuthorizedPerson",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/ss/Satellite?c=Page&cid=1449392541948&d=Touch&locale=ar_SA&pagename=GOSIOnline%2FPage%2FGOSIOnlineContactUs_Request_Eform&requestType=2046&userType=2003",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "modifyAuthorizedPerson",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب تعديل الحساب البنكي للشخص المفوض بالاستلام.",
+    "TargetedRoleList": [
+     "14",
+     "10"
+    ]
+   }
+  ],
+  "ResponseTimeName": "4 أيام عمل",
+  "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Request_family_members_of_the_imprisoned_Benefits",
+  "ServiceRequirements": "<span id=\"ms-rterangepaste-start\"></span><div><strong></strong></div><div><div><p><div>​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span>1.<span style=\"white-space&#58;pre;\">\t</span>توقف المشترك عن ممارسة أي عمل خاضع للنظام.</div><div>2.<span style=\"white-space&#58;pre;\">\t</span>توافر مدد اشتراك لا تقل عن 120 شهرًا وصدر بحق المشترك حكم أو أمر من صاحب الصلاحية يقضي بسجنه مدة لا تقل عن ثلاثة أشهر أو بقاء المشترك في السجن هذه المدة.</div><div>3.<span style=\"white-space&#58;pre;\">\t</span>إذا قلت مدة الاشتراك عـن 120 شهـرًا وصدر بحق المشترك حكم أو أمر من صاحب الصلاحية يقضي بسجنه مدة خمس سنوات فأكثر فيتم صرف دفعـة (تعويض مقطـوع) لأفراد عائلـة المشترك.</div><div>4.<span style=\"white-space&#58;pre;\">\t</span>وجود أفراد عائلة مستحقين للصرف وفقًا للفقرة 8 من المادة الثانية من النظام.</div><div>5.<span style=\"white-space&#58;pre;\">\t</span>ألا يكون المشترك قد بلغ سـن التقاعد.</div><div><br><br></div></p><br></div></div><span id=\"ms-rterangepaste-end\"></span><br>",
+  "ShortDescription": "تتيح هذه الخدمة صرف مستحقات عائلة السجين",
+  "Steps": "<span id=\"ms-rterangepaste-start\"></span><div><p></p><div><div>1.<span style=\"white-space&#58;pre;\">\t</span>النقر على ابدأ الخدمة وتسجيل الدخول عن طريق الوكيل.</div><div>2.<span style=\"white-space&#58;pre;\">\t</span>من الصفحة الرئيسية اختيار المنافع ثم منفعة عائلة السجين والنقر على تقديم.</div><div>3.<span style=\"white-space&#58;pre;\">\t</span>تعبئة البيانات المطلوبة (تفاصيل السجين، تفاصيل وصلاحية المفوض، وبيانات الاتصال والعنوان) ثم النقر على حفظ ومتابعة.</div><div>4.<span style=\"white-space&#58;pre;\">\t</span>النقر على إضافة معال وتعبئة بيانات المعالين.</div><div>5.<span style=\"white-space&#58;pre;\">\t</span>تعبئة تفاصيل السجن وتقديم المستندات المطلوبة والنقر على حفظ ومتابعة.</div><div>6.<span style=\"white-space&#58;pre;\">\t</span>تعبئة بيانات الدفع والموافقة على الإقرار ثم النقر على حفظ ومتابعة.</div><div><br>​</div></div></div><br>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 14,
+    "Title": "عائلة سجين",
+    "DisplayTitle": "عائلة سجين - التأمينات",
+    "Icon": "icon-network3"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/RequestFamilyMembersOfTheImprisonedBenefits.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

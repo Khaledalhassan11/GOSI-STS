@@ -1,0 +1,30 @@
+{
+ "DisplayTitle": "مجلة التأمينات",
+ "GosiMagazineList": [
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "العدد التاسع والخمسون",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/GosiMagazine/GosiMagazineList/cover59.jpg",
+   "MagazineVersion": "59",
+   "MagazineYear": "2020",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/GosiMagazine/Documents/59.pdf",
+   "ReleaseDate": "",
+   "ShortDescription": "وصف هنا"
+  }
+ ],
+ "VersionList": [
+  "59"
+ ],
+ "YearList": [
+  "2020"
+ ],
+ "ItemsCount": 1,
+ "ItemsPerPage": 0,
+ "LastPublishedDate": "2026/12/10 06:47:54 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

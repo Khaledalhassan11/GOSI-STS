@@ -1,0 +1,187 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 26,
+  "Title": "استفسار عن معاملة",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p></p><span id=\"ms-rterangepaste-start\"></span><p></p><p></p><div><p></p><div><div><span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></div></div><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span></div></div></div>",
+  "Description": "<span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، بحيث تتيح للعملاء متابعة الطلبات أو المعاملات المقدمة للتأمينات الاجتماعية عبر مراكز الخدمة، أو الموقع الالكتروني، أو تطبيق GOSI دون الحاجة لمراجعة الجهة.​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><br>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "لا يوجد.<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br>",
+  "ExplainerVideoLink": "#",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/byuser/FAQ10",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/InquiryaboutatransactionAR.pdf",
+  "Icon": "icon-ransactionInquiries",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "2/25/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/21/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 12,
+    "Title": "إدارة الحساب البنكي",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-bankAccount",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "UpdateIBAN",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب إضافة أو تعديل رقم الآيبان البنكي لدى التأمينات الاجتماعية.",
+    "TargetedRoleList": [
+     "1"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 20,
+    "Title": "طلب عدول عن ضم خدمة وفق نظام تبادل المنافع",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-benefitsExchangeStop",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "CancelBenefitsExchange",
+    "ServiceRating": [],
+    "ShortDescription": "لغِ قرارك بضم مدد اشتراكك الخاضعة لنظام التأمينات الاجتماعية بناءً على طلبك.",
+    "TargetedRoleList": [
+     "4"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 21,
+    "Title": "طلب عدول عن ضم حكومي",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-governmentJoinStop",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "CancelGovernmentServiceCombine",
+    "ServiceRating": [],
+    "ShortDescription": "قدّم طلب للعدول عن ضم خدمة حكومية تمت الموافقة عليها سابقًا.",
+    "TargetedRoleList": [
+     "4"
+    ]
+   }
+  ],
+  "ResponseTimeName": "فوري",
+  "RouterLink": "/RequestInquiry",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "التقاعد العسكري والمدني"
+   }
+  ],
+  "ServiceID": "RequestInquiry",
+  "ServiceRequirements": "<p>لا يوجد.<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></p>",
+  "ShortDescription": "متابعة الطلبات أو المعاملات المقدمة التأمينات الاجتماعية",
+  "Steps": "<div><ol><li>الدخول على الخدمة بالنقر على زر &quot;ابدأ الخدمة&quot;</li><li>تعبئة البيانات المطلوبة وإرسال الطلب.<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></li></ol></div>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "زائر",
+    "DisplayTitle": "زائر - التقاعد العسكري والمدني",
+    "Icon": "icon-tagged"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/InquiryaboutatransactionAR.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

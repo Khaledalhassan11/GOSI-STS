@@ -1,0 +1,29 @@
+tmp
+cache
+.venv
+.git
+.mypy_cache
+.pytest_cache
+.ruff_cache
+__pycache__
+**/__pycache__
+*.py[cod]
+*.egg-info
+dist
+build
+Dockerfile
+docker-compose.yml
+.dockerignore
+.gitignore
+.claude
+recordings
+tests
+.github
+.logs
+web/node_modules
+demo/app
+.env
+# GOSI's saved pages do ship: the update compares each page with its saved version.
+# Events are not used for answers.
+data/gosi/raw/events
+data/gosi/raw/coverage.json

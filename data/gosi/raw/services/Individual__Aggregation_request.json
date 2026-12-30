@@ -1,0 +1,230 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 49,
+  "Title": "ضم خدمة مشترك من التأمينات إلى التقاعد",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p></p><span id=\"ms-rterangepaste-start\"></span><p></p><span id=\"ms-rterangepaste-start\"></span><p></p><div><p></p><div><div><span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></div></div><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span></div></div><br></div><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br>",
+  "Description": "<p><span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، بحيث تتيح للمستفيدين ضم مدد الاشتراك الخاضعة لنظام التأمينات إلى نظامي التقاعد المدني والعسكري بهدف تسهيل الإجراءات للمشتركين وتحسين تجربتهم في الحصول على حقوقهم التقاعدية بكل سهولة دون الحاجة لمراجعة الجهة​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><br></p>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "<p>​لا يوجد.<br><br></p>",
+  "ExplainerVideoLink": "#",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/BySubject/FAQ1",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/RequestperiodAggregationfromGOSILawtoPPALawAR.pdf",
+  "Icon": "icon-aggregationRequest",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "2/25/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/21/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 39,
+    "Title": "خدمة الغاء مدة اشتراك اختياري",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-cancelVoluntaryIndividualContributor",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Cancel__Voluntary_individual_contributor",
+    "ServiceRating": [],
+    "ShortDescription": "ألغِ مدة الاشتراك الاختيارية سواءً نشطة أو غير نشطة.",
+    "TargetedRoleList": [
+     "9"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 28,
+    "Title": "التحقق من الحالة الوظيفية",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-subscriberInquiry",
+    "IsNewService": false,
+    "RouterLink": "/CheckEmploymentStatus",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "CheckEmploymentStatus",
+    "ServiceRating": [],
+    "ShortDescription": "تحقق من الحالة الوظيفية للمشترك لدى التأمينات الاجتماعية.",
+    "TargetedRoleList": [
+     "12",
+     "5",
+     "11",
+     "10",
+     "8",
+     "4",
+     "9",
+     "20",
+     "19"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 20,
+    "Title": "طلب عدول عن ضم خدمة وفق نظام تبادل المنافع",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-benefitsExchangeStop",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "CancelBenefitsExchange",
+    "ServiceRating": [],
+    "ShortDescription": "لغِ قرارك بضم مدد اشتراكك الخاضعة لنظام التأمينات الاجتماعية بناءً على طلبك.",
+    "TargetedRoleList": [
+     "4"
+    ]
+   }
+  ],
+  "ResponseTimeName": "5 أيام عمل",
+  "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Aggregation_request_",
+  "ServiceRequirements": "<div><ol><li>&#160;ألا يكون المشترك قد تسلم مكافأة أو معاشاً طبقاً للنظام الأول عن مدة الخدمة المراد ضمها.</li><li>&#160;ألا تقل مدة الاشتراك في النظام الأول المطلوب ضمها عن سنة.</li><li>ألا يزيد عمر المشترك عن 59 عاماً&#160; عند تقديم طلب الضم​.​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></li></ol></div>",
+  "ShortDescription": "اطلب ضم مدد الاشتراك الخاضعة لنظام التأمينات إلى نظامي التقاعد المدني والعسكري",
+  "Steps": "<ol dir=\"\" class=\"\" style=\"\"><li><span style=\"white-space&#58;pre;\">​</span>النقر على &quot;ابدأ الخدمة “وتسجيل الدخول.</li><li>اختيار الاشتراكات.</li><li><span id=\"ms-rterangepaste-start\"></span>​​النقر على الخيارات – الثلاث نقاط ثم اختيار &quot;ضم مدد الاشتراك من نظام التأمينات إلى أنظمة التقاعد&quot; ثم الضغط على متابعة.<br></li><li>الموافقة على الإقرار ثم النقر على حفظ ومتابعة.</li><li>​إدخال رمز التحقق المرسل على الجوال ثم النقر على تقديم.<br></li><li><span id=\"ms-rterangepaste-start\"></span>​​التأكد من ملخص الطلب ثم النقر على نعم.<br></li></ol><p>ستصلك رسالة نصية تتضمن رقم الطلب ويمكنك متابعة الطلب من&#160;<a href=\"https&#58;//www.gosi.gov.sa/GOSIOnline/Track_Requests\" target=\"_blank\">ه<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span>نا​</a>​​<br><br></p>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 21,
+    "Title": "الشباب",
+    "DisplayTitle": "الشباب - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 19,
+    "Title": "النساء او المرأة",
+    "DisplayTitle": "النساء او المرأة - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 16,
+    "Title": "ذوي الإعاقة",
+    "DisplayTitle": "ذوي الإعاقة - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 15,
+    "Title": "كبار السن",
+    "DisplayTitle": "كبار السن - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 8,
+    "Title": "مشترك",
+    "DisplayTitle": "مشترك - التأمينات",
+    "Icon": "icon-arab"
+   },
+   {
+    "Created": null,
+    "ID": 23,
+    "Title": "الأشخاص ذوي الدخل المحدود",
+    "DisplayTitle": "الأشخاص ذوي الدخل- المحدود التأمينات",
+    "Icon": ""
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/RequestperiodAggregationfromGOSILawtoPPALawAR.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

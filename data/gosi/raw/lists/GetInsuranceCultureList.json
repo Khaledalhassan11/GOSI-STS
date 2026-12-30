@@ -1,0 +1,109 @@
+{
+ "InsuranceCultureList": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "ثقافة تقاعدية عامة",
+   "PhotosList": [
+    {
+     "ID": 5,
+     "ImageUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/InsuranceCulture/InsuranceCulturePhotosList/cover59.jpg"
+    },
+    {
+     "ID": 4,
+     "ImageUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/InsuranceCulture/InsuranceCulturePhotosList/Banner_gosi.jpg"
+    }
+   ],
+   "ReleaseDate": "9/25/2583 10:32:00 AM",
+   "SelectedCustomerTypesList": [
+    {
+     "Created": null,
+     "ID": 3,
+     "Title": "قائم بالصرف"
+    },
+    {
+     "Created": null,
+     "ID": 1,
+     "Title": "متقاعدين"
+    }
+   ],
+   "ShortDescription": "ثقافة تقاعدية عامة"
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "نظام التقاعد المدني",
+   "PhotosList": [],
+   "ReleaseDate": "9/25/2583 10:32:00 AM",
+   "SelectedCustomerTypesList": [
+    {
+     "Created": null,
+     "ID": 1,
+     "Title": "متقاعدين"
+    }
+   ],
+   "ShortDescription": "نظام التقاعد المدني"
+  },
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "نظام التقاعد العسكري",
+   "PhotosList": [
+    {
+     "ID": 6,
+     "ImageUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/InsuranceCulture/InsuranceCulturePhotosList/Eid2022-Mobile.jpg"
+    }
+   ],
+   "ReleaseDate": "9/25/2583 10:32:00 AM",
+   "SelectedCustomerTypesList": [
+    {
+     "Created": null,
+     "ID": 4,
+     "Title": "مشترك"
+    },
+    {
+     "Created": null,
+     "ID": 2,
+     "Title": "مستفيدين"
+    },
+    {
+     "Created": null,
+     "ID": 1,
+     "Title": "متقاعدين"
+    }
+   ],
+   "ShortDescription": "نظام التقاعد العسكري"
+  }
+ ],
+ "CustomerTypesList": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "متقاعدين"
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "مستفيدين"
+  },
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "قائم بالصرف"
+  },
+  {
+   "Created": null,
+   "ID": 4,
+   "Title": "مشترك"
+  }
+ ],
+ "DisplayTitle": "ثقافة تأمينية",
+ "ItemsCount": 3,
+ "ItemsPerPage": 0,
+ "LastPublishedDate": "2026/12/10 06:47:54 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

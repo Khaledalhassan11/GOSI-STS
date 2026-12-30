@@ -1,0 +1,164 @@
+{
+ "PageContent": "<p><br><br></p><table cellspacing=\"0\" width=\"100%\" class=\"ms-rteTable-1 \"><tbody><tr class=\"ms-rteTableEvenRow-1\"><td class=\"ms-rteTableEvenCol-1\" style=\"width&#58;33.3333%;\"><a href=\"https&#58;//gosi.gov.sa/ar/AboutGOSI/Pages/strategy.aspx\"><img src=\"https://cmsgosi.gosi.gov.sa/AboutGOSI/PublishingImages/Pages/Policiesandstrategies/Strategies1.jpg\" alt=\"أيقونات الموقع-02.png\" class=\"ms-rtePosition-3\" style=\"margin&#58;5px;width&#58;150px;height&#58;93px;\"></a><br><br></td><td class=\"ms-rteTableOddCol-1\" style=\"width&#58;33.3333%;\"><a href=\"https&#58;//gosi.gov.sa/AboutGOSI/Pages/Policies.aspx\"><img src=\"https://cmsgosi.gosi.gov.sa/AboutGOSI/PublishingImages/Pages/Policiesandstrategies/Policies.jpg\" alt=\"أيقونات الموقع-01.png\" class=\"ms-rtePosition-3\" style=\"margin&#58;5px;width&#58;150px;height&#58;93px;\"></a><br><br></td><td class=\"ms-rteTableEvenCol-1\" style=\"width&#58;33.3333%;\"><a href=\"https&#58;//gosi.gov.sa/ar/SystemsAndRegulations\"><img src=\"https://cmsgosi.gosi.gov.sa/AboutGOSI/PublishingImages/Pages/Policiesandstrategies/SystemsRegulations.jpg\" alt=\"أيقونات الموقع-03.png\" class=\"ms-rtePosition-3\" style=\"margin&#58;5px;width&#58;150px;height&#58;93px;\"></a><br></td><td class=\"ms-rteTableEvenCol-1\" style=\"width&#58;33.3333%;\">&#160;&#160;&#160;</td></tr></tbody></table><p>\r\n   <br><br><br><br></p><p></p>",
+ "PageTitle": "السياسات والاستراتيجيات",
+ "CreatedDate": "2022-12-21 10:34:45 AM",
+ "ModifiedDate": "2024-11-04 12:38:19 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2006,
+   "Title": "نبذه عامة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Overview"
+  },
+  {
+   "Created": null,
+   "ID": 2007,
+   "Title": "تاريخ المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/GosiHistory"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "مجلس الإدارة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/BoardOfDirectors"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "الهيكل التنظيمي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/OrganizationalChart"
+  },
+  {
+   "Created": null,
+   "ID": 2008,
+   "Title": "الإدارة التنفيذية",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/ExecutiveManagement"
+  },
+  {
+   "Created": null,
+   "ID": 2009,
+   "Title": "المشاركة الإلكترونية ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/eparticipation"
+  },
+  {
+   "Created": null,
+   "ID": 2010,
+   "Title": "البرامج والمبادرات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/initiatives"
+  },
+  {
+   "Created": null,
+   "ID": 2011,
+   "Title": "الأخبار والفعاليات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/NewsandEvents"
+  },
+  {
+   "Created": null,
+   "ID": 2012,
+   "Title": "السياسات والاستراتيجيات",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/AboutGOSI/Policiesandstrategies"
+  },
+  {
+   "Created": null,
+   "ID": 2013,
+   "Title": "سياسات المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Policies"
+  },
+  {
+   "Created": null,
+   "ID": 2014,
+   "Title": "استراتيجية المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 2015,
+   "Title": "الميزانية والمصروفات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/budget"
+  },
+  {
+   "Created": null,
+   "ID": 2016,
+   "Title": "المنافسات والمشتريات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/purchases"
+  },
+  {
+   "Created": null,
+   "ID": 2017,
+   "Title": "شركاء المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/partners"
+  },
+  {
+   "Created": null,
+   "ID": 2018,
+   "Title": "التنمية المستدامة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/SustainableDevelopment"
+  },
+  {
+   "Created": null,
+   "ID": 2019,
+   "Title": "شركاء القطاع الحكومي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Governmentsector"
+  },
+  {
+   "Created": null,
+   "ID": 2020,
+   "Title": "القطاع غير الربحي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Nonprofitsector"
+  },
+  {
+   "Created": null,
+   "ID": 2021,
+   "Title": "شركاء القطاع الخاص",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Privatesector"
+  }
+ ],
+ "LastPublishedDate": "2024/11/04 12:38:19 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "AboutGOSI",
+  "pageName": "Policiesandstrategies.aspx"
+ }
+}

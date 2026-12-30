@@ -1,0 +1,66 @@
+# On every push: the tests, then the container built and started within the limits
+# of Render's smallest plan (512 MB, half a CPU). No keys are needed or used.
+name: check
+on: [push]
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements-gosi.txt -r demo/requirements.txt pytest==9.2.0 pytest-asyncio==1.5.0
+      - run: python -m pytest -q
+
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -q -t gosi .
+      - name: It does not start on Render without a passcode
+        run: |
+          if docker run --rm -e RENDER=true gosi; then exit 1; fi
+      - name: Start it as Render does
+        run: |
+          docker run -d --name gosi --memory 512m --memory-swap 512m --cpus 0.5 -p 10000:10000 \
+            -e PORT=10000 -e RENDER=true -e RENDER_EXTERNAL_URL=https://check.onrender.com -e APP_PASSCODE=only-for-this-check gosi
+          for _ in $(seq 1 90); do curl -sf -m 5 localhost:10000/healthz -o health.json && break; sleep 2; done
+          jq -e '.status == "ok" and .agent.knowledge > 1500' health.json
+      - name: The page is behind the passcode, and opens with it
+        run: |
+          test "$(curl -s -o /dev/null -w '%{http_code}' localhost:10000/)" = 401
+          curl -sf -c jar -H 'Content-Type: application/json' -d '{"passcode":"only-for-this-check"}' localhost:10000/api/login
+          token=$(awk '$6 == "gosi_session" {print $7}' jar)
+          curl -sf -H "Cookie: gosi_session=$token" localhost:10000/ | grep -q '/app/assets/'
+          curl -sf -H "Cookie: gosi_session=$token" -H 'X-Forwarded-Proto: https' -H 'Host: check.onrender.com' localhost:10000/api/config \
+            | jq -e '.s2sUrl == "wss://check.onrender.com/v1/realtime"'
+      - name: It reads GOSI's site, stays up meanwhile, and fits in memory
+        run: |
+          # GOSI may refuse an address abroad: that is reported, not a failure, since the saved knowledge answers.
+          read_line=""
+          for _ in $(seq 1 60); do
+            curl -sf -m 5 localhost:10000/healthz >/dev/null || echo "::warning::a health check went unanswered"
+            read_line=$(docker logs gosi 2>&1 | grep -E 'read of gosi.gov.sa in|Update skipped' | tail -1) && [ -n "$read_line" ] && break
+            sleep 5
+          done
+          echo "::notice::GOSI's site: ${read_line:-no answer within five minutes}"
+          peak=$(docker exec gosi sh -c 'cat /sys/fs/cgroup/memory.peak 2>/dev/null || echo 0')
+          echo "::notice::Memory peak (with file cache): $((peak / 1048576)) MB; now: $(docker stats --no-stream --format '{{.MemUsage}}' gosi)"
+          test "$(docker inspect -f '{{.State.Running}} {{.State.OOMKilled}}' gosi)" = "true false"
+          docker exec gosi sh -c "grep -E 'oom|max' /sys/fs/cgroup/memory.events" || true
+      - name: If the agent stops, the container stops too
+        run: |
+          docker exec gosi python -c "
+          import os, signal
+          for p in filter(str.isdigit, os.listdir('/proc')):
+              try: line = open(f'/proc/{p}/cmdline').read()
+              except OSError: continue
+              if 'gosi.server' in line: os.kill(int(p), signal.SIGKILL)"
+          timeout 40 docker wait gosi
+      - if: always()
+        run: docker logs gosi 2>&1 | tail -80

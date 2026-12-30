@@ -1,0 +1,60 @@
+{
+ "PageContent": "<p style=\"font-family&#58;&quot;segoe ui&quot;, tahoma, &quot;microsoft sans serif&quot;, sans-serif;font-size&#58;13px;\"><strong></strong></p><div><strong>منك العطاء ومنّا التقدير</strong></div><div><br></div><div>يسعى برنامج تقدير من خلال مسار مزايا إلى تحقيق تطلعات المتقاعدين والمتقاعدات من خــلال تقديمـــه للمزايـــا والعـــــروض التي هي جزء يسير مما يستحقه المتقاعدون والمتقاعدات نظير ما قدموه من خدمات جليـلة للوطــن، ويقــــدم مســــار مزايـــــا العديد من العروض المميزة والحصرية للمتقاعدين والمتقاعدات وذويهم في شتى المجالات (الطب، التعليم، الترفيه، السفر، السياحة) وغيرها من المجالات وذلك عن طريق شراكات متعددة مع أفضل الجهات التـي تتميــز بالجــودة والمهنيـــة والكفــــاءة.</div><div><br></div><div><strong>أهداف المسار&#58;</strong></div><div>-تحقيـق مـــــا يتطلع إليه المتقاعدون والمتقاعدات من تقدير وعرفان على ما قدموه.</div><div>-نشر ثقافة التقدير للمتقاعدين والمتقاعدات داخل المجتــمع وفـــي الجهات الخدمية مـــــن شركات ومؤسســــات وغيرها.</div><div>-تحفيز الشركات والمؤسسات علــــى المبادرة فـــي تقديم عروض ومزايا للمتقاعدين والمتقاعدات تقديراً لهم.</div><div><br></div><div><strong>مزايا المسار&#58;</strong></div><div>تقديم عروض ومزايا حصرية للمتقاعدين والمتقاعدات وذويهم في مجالات متعددة.<br></div><p><br></p>",
+ "PageTitle": "مزايا ",
+ "CreatedDate": "2024-10-05 02:21:23 PM",
+ "ModifiedDate": "2024-10-05 05:04:11 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2001,
+   "Title": "مزايا ",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/Taqdeer/Paths/offers"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "التمويل ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/funding"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "خبرة ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/experience"
+  },
+  {
+   "Created": null,
+   "ID": 2004,
+   "Title": "المسؤولية الإجتماعية ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/social-responsibilities"
+  },
+  {
+   "Created": null,
+   "ID": 2005,
+   "Title": "فعاليات ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/event"
+  }
+ ],
+ "LastPublishedDate": "2024/10/05 05:04:11 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "Taqdeer/Paths",
+  "pageName": "offers"
+ }
+}

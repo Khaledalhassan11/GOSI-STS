@@ -1,0 +1,2944 @@
+{
+ "Categories": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "التأمينات",
+   "Icon": "icon-gosi",
+   "Roles": [
+    {
+     "Created": null,
+     "ID": 7,
+     "Title": "الكل",
+     "DisplayTitle": "الكل - التأمينات",
+     "Icon": "icon-more",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 8,
+     "Title": "مشترك",
+     "DisplayTitle": "مشترك - التأمينات",
+     "Icon": "icon-arab",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 9,
+     "Title": "مشترك اختياري",
+     "DisplayTitle": "مشترك اختياري - التأمينات",
+     "Icon": "icon-male",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 10,
+     "Title": "متقاعد",
+     "DisplayTitle": "متقاعد - الـتأمينات",
+     "Icon": "icon-man1",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 11,
+     "Title": "ساند",
+     "DisplayTitle": "ساند - التأمينات",
+     "Icon": "icon-arab1",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 12,
+     "Title": "الأخطار المهنية",
+     "DisplayTitle": "الأخطار المهنية - التأمينات",
+     "Icon": "icon-warning1",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 13,
+     "Title": "وريث",
+     "DisplayTitle": "وريث - التأمينات",
+     "Icon": "icon-familyTree",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 14,
+     "Title": "عائلة سجين",
+     "DisplayTitle": "عائلة سجين - التأمينات",
+     "Icon": "icon-network3",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 15,
+     "Title": "كبار السن",
+     "DisplayTitle": "كبار السن - التأمينات",
+     "Icon": "",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 16,
+     "Title": "ذوي الإعاقة",
+     "DisplayTitle": "ذوي الإعاقة - التأمينات",
+     "Icon": "",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 19,
+     "Title": "النساء او المرأة",
+     "DisplayTitle": "النساء او المرأة - التأمينات",
+     "Icon": "",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 21,
+     "Title": "الشباب",
+     "DisplayTitle": "الشباب - التأمينات",
+     "Icon": "",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 23,
+     "Title": "الأشخاص ذوي الدخل المحدود",
+     "DisplayTitle": "الأشخاص ذوي الدخل- المحدود التأمينات",
+     "Icon": "",
+     "ShortDescription": ""
+    }
+   ],
+   "Services": [
+    {
+     "Created": null,
+     "ID": 84,
+     "Title": "اسأل أمين",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1,
+     "Icon": "icon-virtualVisit\n",
+     "IsNewService": true,
+     "RouterLink": "https://gosi-labeeb.masdr.sa/",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "AskAmeen",
+     "ServiceRating": [],
+     "ShortDescription": "تواصل مع أمين (الإنسان الرقمي) للإجابة على استفساراتك.",
+     "TargetedRoleList": [
+      "12",
+      "21",
+      "19",
+      "16",
+      "5",
+      "11",
+      "14",
+      "3",
+      "15",
+      "10",
+      "1",
+      "2",
+      "8",
+      "4",
+      "9",
+      "13",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 1,
+     "Title": "الزيارة الافتراضية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 2,
+     "Icon": "icon-virtualVisit",
+     "IsNewService": true,
+     "RouterLink": "https://visit1.gosi.gov.sa",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "VirtualVisit",
+     "ServiceRating": [],
+     "ShortDescription": "تواصل مع ممثل خدمة العملاء مباشرة عبر الاتصال المرئي.",
+     "TargetedRoleList": [
+      "5",
+      "11",
+      "14",
+      "3",
+      "15",
+      "10",
+      "1",
+      "2",
+      "8",
+      "4",
+      "9",
+      "13",
+      "16",
+      "12"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 2,
+     "Title": "حجز موعد",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 3,
+     "Icon": "icon-appointment",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/Appointments/PersonalInformation",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Appointments",
+     "ServiceRating": [],
+     "ShortDescription": "احجز موعد مسبق للتواصل مع ممثل خدمة العملاء.",
+     "TargetedRoleList": [
+      "12",
+      "5",
+      "11",
+      "14",
+      "3",
+      "10",
+      "1",
+      "2",
+      "8",
+      "4",
+      "9",
+      "13",
+      "7",
+      "6"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 28,
+     "Title": "التحقق من الحالة الوظيفية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 5,
+     "Icon": "icon-subscriberInquiry",
+     "IsNewService": false,
+     "RouterLink": "/CheckEmploymentStatus",
+     "SelectedCategory": [
+      "2",
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "CheckEmploymentStatus",
+     "ServiceRating": [],
+     "ShortDescription": "تحقق من الحالة الوظيفية للمشترك لدى التأمينات الاجتماعية.",
+     "TargetedRoleList": [
+      "12",
+      "5",
+      "11",
+      "10",
+      "8",
+      "4",
+      "9",
+      "20",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 83,
+     "Title": "إدارة الملف الشخصي للمشترك",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 7,
+     "Icon": "icon-updateContributorDetails",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "UpdateSubscriberData",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب تحديث بيانات التواصل كمشترك.",
+     "TargetedRoleList": [
+      "8"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 52,
+     "Title": "إصدار شهادة الأجور",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 8,
+     "Icon": "icon-issueCertificate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "issueCertificate",
+     "ServiceRating": [],
+     "ShortDescription": "أصدر شهادة إلكترونية موضح بها بيان بمدد وأجور المشترك للسعودي وغير السعودي.",
+     "TargetedRoleList": [
+      "8",
+      "21",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 53,
+     "Title": "إصدار شهادة الاشتراك",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 9,
+     "Icon": "icon-issueCertificate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "issueSubsribe",
+     "ServiceRating": [],
+     "ShortDescription": "أصدر شهادة إلكترونية توضح أجر المشترك السعودي الخاضع للاشتراك.",
+     "TargetedRoleList": [
+      "21",
+      "19",
+      "8",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 43,
+     "Title": "تعديل مدة الاشتراك ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 10,
+     "Icon": "icon-backdateTerminationJoiningDate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Backdate_termination_joining_date",
+     "ServiceRating": [],
+     "ShortDescription": "عدل تاريخ الالتحاق أو الاستبعاد المسجل تسجيلًا غير صحيحا أو اطلب الاستبعاد من المنشأة من خلال حسابك كمشترك.",
+     "TargetedRoleList": [
+      "8"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 42,
+     "Title": "إضافة مدة اشتراك بأثر رجعي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 11,
+     "Icon": "icon-addingBackdateEngagement",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "adding_backdate_Engagement",
+     "ServiceRating": [],
+     "ShortDescription": "أضف مدة الاشتراك بأثر رجعي للمشترك.",
+     "TargetedRoleList": [
+      "8"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 49,
+     "Title": "ضم خدمة مشترك من التأمينات إلى التقاعد",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 17,
+     "Icon": "icon-aggregationRequest",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Aggregation_request_",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب ضم مدد الاشتراك الخاضعة لنظام التأمينات إلى نظامي التقاعد المدني والعسكري",
+     "TargetedRoleList": [
+      "21",
+      "19",
+      "16",
+      "15",
+      "8",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 48,
+     "Title": "العدول عن طلب ضم",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 18,
+     "Icon": "icon-aggregationRequestCancellation",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Aggregation_request_cancellation",
+     "ServiceRating": [],
+     "ShortDescription": "ارفع طلب عدول عن ضم مدد الاشتراك الخاضعة لنظامي التقاعد المدني والعسكري",
+     "TargetedRoleList": [
+      "8"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 85,
+     "Title": "التحقق من أهلية ساند",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 21,
+     "Icon": "icon-virtualVisit\n",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Check_eligibility_for_Snad",
+     "ServiceRating": [],
+     "ShortDescription": "تحقق من أهليتك لنظام ساند. ",
+     "TargetedRoleList": [
+      "21",
+      "19",
+      "16",
+      "11",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 79,
+     "Title": "طلب الاستثناء من المهلة النظامية للتقديم على منفعة ساند",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 22,
+     "Icon": "icon-aggregationRequest",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "RequestExcemption",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب الاستثناء من المهلة النظامية للتقديم على منفعة التعطل عن العمل (ساند).",
+     "TargetedRoleList": [
+      "8",
+      "11"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 65,
+     "Title": "صرف مستحقات التعطل عن العمل",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 23,
+     "Icon": "icon-requestUnemploymentInsuranceBenefits",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "7",
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "ServiceID": "Request_Unemployment_Insurance_Benefits",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب صرف مستحقات التعطل عن العمل (ساند).",
+     "TargetedRoleList": [
+      "21",
+      "19",
+      "11",
+      "15",
+      "8",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 66,
+     "Title": "استئناف صرف مستحقات التعطل عن العمل ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 24,
+     "Icon": "icon-resumptionOfUnemploymentCompensationPayments",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Resumption_of_unemployment_compensation_payments",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب الاستئناف لصرف التعطل عن العمل (ساند).",
+     "TargetedRoleList": [
+      "21",
+      "11",
+      "15",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 35,
+     "Title": "تسجيل مشترك اختياري ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 25,
+     "Icon": "icon-registerViceng",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "registerviceng",
+     "ServiceRating": [],
+     "ShortDescription": "سجل كمشترك اختياري في فرع المعاشات للسعوديين ",
+     "TargetedRoleList": [
+      "9"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 36,
+     "Title": "تعديل شريحة الدخل للمشترك الاختياري",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 26,
+     "Icon": "icon-updateVoluntaryIndividualContributorWage",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Update_Voluntary_individual_contributor_Wage",
+     "ServiceRating": [],
+     "ShortDescription": "عدل شريحة دخلك كمشترك اختياري.",
+     "TargetedRoleList": [
+      "9",
+      "21",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 37,
+     "Title": "إنهاء مدة اشتراك اختياري (خدمة إيقاف مدة اشتراك اختياري)",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 27,
+     "Icon": "icon-terminateVoluntaryEngagement",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Terminate_Voluntary_Engagement",
+     "ServiceRating": [],
+     "ShortDescription": "قم بإنهاء مدة اشتراكك الاختياري النشطة",
+     "TargetedRoleList": [
+      "9"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 38,
+     "Title": "رد الرصيد الدائن للمشترك الاختياري",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 28,
+     "Icon": "icon-voluntaryIndividualContributorCreditRefund",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Voluntary_individual_contributor_credit_refund_",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب رد الرصيد الدائن المتعلق بمدد الاشتراك الاختيارية.",
+     "TargetedRoleList": [
+      "9"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 39,
+     "Title": "خدمة الغاء مدة اشتراك اختياري",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 29,
+     "Icon": "icon-cancelVoluntaryIndividualContributor",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Cancel__Voluntary_individual_contributor",
+     "ServiceRating": [],
+     "ShortDescription": "ألغِ مدة الاشتراك الاختيارية سواءً نشطة أو غير نشطة.",
+     "TargetedRoleList": [
+      "9"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 109,
+     "Title": " منفعة تعويض الأمومة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 30,
+     "Icon": "icon-appointment",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "3",
+      "7"
+     ],
+     "ServiceID": "MaternityCompensationBenefit",
+     "ServiceRating": [],
+     "ShortDescription": "خدمة إلكترونية تقدمها التأمينات الاجتماعية، تتيح صرف تعويض نقدي للمرأة العاملة المشتركة في نظام التأمينات الاجتماعية خلال الفترة المحددة نظامًا ",
+     "TargetedRoleList": [
+      "8",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 110,
+     "Title": "تواصل مع مسؤول",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 30,
+     "Icon": "icon-appointment",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login?redirectKey=contactOfficer",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "ContactAnOfficial",
+     "ServiceRating": [],
+     "ShortDescription": "تتيح هذه الخدمة للعملاء تقديم طلب حجز موعد للتواصل مع مسؤول، لدراسة الطلب واتخاذ الإجراء المناسب وفقًا للأنظمة والإجراءات المعتمدة.",
+     "TargetedRoleList": [
+      "7",
+      "6"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 71,
+     "Title": "صرف بدلات الأخطار المهنية (إضافة الآيبان البنكي)",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 31,
+     "Icon": "icon-occupationalHazardAllowance",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Occupational_Hazard_Allowance",
+     "ServiceRating": [],
+     "ShortDescription": "اصرف مستحقات البدلات اليومية للمشتركين عن الأخطار المهنية.",
+     "TargetedRoleList": [
+      "16",
+      "8",
+      "12",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 58,
+     "Title": "صرف بدل حضور المشترك لجلسة اللجنة الطبية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 32,
+     "Icon": "icon-paymentofMedicalCommitteeTravelAllowance",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/ContactUs_Request?userType=2001&requestType=2021",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Payment_of_Medical_Committee_Travel_Allowance",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب صرف بدل حضور لجلسة اللجنة الطبية.",
+     "TargetedRoleList": [
+      "8"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 60,
+     "Title": "استئناف قرار العجز ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 33,
+     "Icon": "icon-appealTheDisabilityDecision",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Appeal_The_Disability_Decision_",
+     "ServiceRating": [],
+     "ShortDescription": "قدّم اعتراضك في اللجنة الاستئنافية للاعتراض على قرار العجز الصادر من اللجان الطبية الابتدائية.",
+     "TargetedRoleList": [
+      "10",
+      "8",
+      "13"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 56,
+     "Title": "صرف مستحقات العجز المهني",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 34,
+     "Icon": "icon-occupationalDisabilityBenefit",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/ContactUs_Request?userType=2001&requestType=2015",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "3",
+      "7"
+     ],
+     "ServiceID": "Occupational_Disability_Benefit",
+     "ServiceRating": [],
+     "ShortDescription": "تتيح هذه الخدمة تقديم طلب صرف مستحقات العجز المهني الناتج عن إصابة عمل أو مرض مهني",
+     "TargetedRoleList": [
+      "12",
+      "21",
+      "19",
+      "16",
+      "15",
+      "8",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 54,
+     "Title": "صرف مستحقات العجز غير المهني",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 35,
+     "Icon": "icon-non-OccupationalDisabilityBenefit",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "3"
+     ],
+     "ServiceID": "Non-Occupational_Disability_Benefit",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب صرف مستحقات العجز غير المهني للمشتركين الخاضعين لفرع المعاشات.",
+     "TargetedRoleList": [
+      "12",
+      "16",
+      "15",
+      "8",
+      "21"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 67,
+     "Title": "صرف مستحقات الدفعة الواحدة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 36,
+     "Icon": "icon-lumpsumBbenefitsPayment",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "ServiceID": "LumpsumBbenefits_Payment",
+     "ServiceRating": [],
+     "ShortDescription": " طلب صرف مستحقات الدفعة الواحدة للمشترك/أفراد العائلة ",
+     "TargetedRoleList": [
+      "10",
+      "8",
+      "21",
+      "19",
+      "16",
+      "15"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 31,
+     "Title": "طلب التقاعد",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 39,
+     "Icon": "icon-requestRetirementPension",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "7",
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "ServiceID": "Request_Retirement_Pension",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب صرف مستحقات التقاعد.",
+     "TargetedRoleList": [
+      "19",
+      "10",
+      "8",
+      "15"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 61,
+     "Title": "إصدار بطاقة مستفيد",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 40,
+     "Icon": "icon-requestBeneficiaryCard",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Request_Beneficiary_Card_",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب بطاقة مستفيد واستخرجها من تطبيق برنامج (تقدير).",
+     "TargetedRoleList": [
+      "10",
+      "2",
+      "13",
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 69,
+     "Title": " إصدار شهادة مقدار المنافع",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 40,
+     "Icon": "icon-pensionBenefitAmountCertificate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "_Benefits_Amount_Certificate",
+     "ServiceRating": [],
+     "ShortDescription": "إصدار واستعراض شهادة بمقدار المعاش التأميني المستحق.",
+     "TargetedRoleList": [
+      "11",
+      "10",
+      "1",
+      "2",
+      "13"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 59,
+     "Title": "إضافة/تعديل حالة معال",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 42,
+     "Icon": "icon-modifyDependentDetails",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Modify_Dependent_Details",
+     "ServiceRating": [],
+     "ShortDescription": "قدّم طلب لتعديل حالة المعال.",
+     "TargetedRoleList": [
+      "12",
+      "16",
+      "14",
+      "15",
+      "10",
+      "21",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 64,
+     "Title": "تعديل بيانات الحساب البنكي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 43,
+     "Icon": "icon-modifyBankAccount",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Modify_Bank_account",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب إضافة أو تعديل رقم الآيبان البنكي لدى التأمينات الاجتماعية.",
+     "TargetedRoleList": [
+      "12",
+      "11",
+      "10"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 68,
+     "Title": "طلب التزام بنكي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 44,
+     "Icon": "icon-requestBankHoldCertificateIssue",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Request_Bank_Hold_issue_certificate",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب التزام بنكي على معاش التقاعد من خلال حساب المستفيد.",
+     "TargetedRoleList": [
+      "10"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 70,
+     "Title": "إصدار شهادة التزام ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 45,
+     "Icon": "icon-issueCertificate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "_issue_certificate",
+     "ServiceRating": [],
+     "ShortDescription": "تتيح هذه الخدمة إصدار شهادة تفيد بالتزام تحويل المستحقات",
+     "TargetedRoleList": [
+      "10"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 62,
+     "Title": "إلغاء الالتزام البنكي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 46,
+     "Icon": "icon-removeBankHold",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Remove_Bank_Hold",
+     "ServiceRating": [],
+     "ShortDescription": "تتيح هذه الخدمة طلب فك الالتزام البنكي",
+     "TargetedRoleList": [
+      "10"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 78,
+     "Title": "صرف مستحقات عائلة السجين",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 47,
+     "Icon": "icon-requestRetirementPension",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5"
+     ],
+     "ServiceID": "Request_family_members_of_the_imprisoned_Benefits",
+     "ServiceRating": [],
+     "ShortDescription": "تتيح هذه الخدمة صرف مستحقات عائلة السجين",
+     "TargetedRoleList": [
+      "14"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 72,
+     "Title": "صرف مستحقات أفراد العائلة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 48,
+     "Icon": "icon-requestRetirementPension",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Issues_Dead",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب صرف المستحقات لأفراد العائلة المستحقين من المشترك/المتقاعد المتوفى.",
+     "TargetedRoleList": [
+      "19",
+      "16",
+      "13",
+      "15"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 75,
+     "Title": "إضافة/تعديل حالة وريث",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 51,
+     "Icon": "icon-modifyHeirs",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Modify_Heirs",
+     "ServiceRating": [],
+     "ShortDescription": "أبلِغ عن أي تغيير في الحالة الاجتماعية، أو التعليمية، أو الصحية، أو الوظيفية إذا كنت مستفيدًا من أفراد عائلة المتوفى.",
+     "TargetedRoleList": [
+      "13",
+      "21",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 63,
+     "Title": "تعديل الحساب البنكي للمفوض بالاستلام",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 52,
+     "Icon": "icon-modifyAuthorizedPerson",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ss/Satellite?c=Page&cid=1449392541948&d=Touch&locale=ar_SA&pagename=GOSIOnline%2FPage%2FGOSIOnlineContactUs_Request_Eform&requestType=2046&userType=2003",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "modifyAuthorizedPerson",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب تعديل الحساب البنكي للشخص المفوض بالاستلام.",
+     "TargetedRoleList": [
+      "14",
+      "10"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 74,
+     "Title": "سداد المبالغ المدينة ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 53,
+     "Icon": "icon-returnUnlawfullyPaidBenefits",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Debits_Repayment",
+     "ServiceRating": [],
+     "ShortDescription": "إعادة المبالغ المصروفة بغير وجه حق والمبالغ المدينة إلى حساب المؤسسة العامة للتأمينات الاجتماعية",
+     "TargetedRoleList": [
+      "12",
+      "11",
+      "14",
+      "10",
+      "8",
+      "13"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 80,
+     "Title": "متابعة الطلبات",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 54,
+     "Icon": "icon-requestsFollowUp",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login?redirectKey=inbox",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "RequestsFollowUp",
+     "ServiceRating": [],
+     "ShortDescription": "متابعة الطلبات أو المعاملات المقدمة للمؤسسة العامة للتأمينات الاجتماعية",
+     "TargetedRoleList": [
+      "12",
+      "11",
+      "14",
+      "10",
+      "8",
+      "9",
+      "13"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 111,
+     "Title": "صرف منافع المستفيدين بالخارج ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 55,
+     "Icon": "icon-requestUnemploymentInsuranceBenefits",
+     "IsNewService": true,
+     "RouterLink": "https://www.gosi.gov.sa/ar/NonSaudiBeneficiary",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "RequstBenefitsForNonSaudi",
+     "ServiceRating": [],
+     "ShortDescription": "صرف المستحقات لأفراد العائلة المستفيدين بالخارج المستحقين من المشترك المتوفى ،إضافة/تعديل وريث ، تعديل الحساب البنكي للمستفيد، تحديث الإقرار السنوي",
+     "TargetedRoleList": [
+      "8",
+      "13"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 88,
+     "Title": "إعادة مبلغ المنفعة التأمينية المقطوعة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-virtualVisit",
+     "IsNewService": true,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Return_Lumpsum_Benefit",
+     "ServiceRating": [],
+     "ShortDescription": "أعِد مبلغ المنفعة التأمينية المقطوعة التي سبق صرفها للمستفيدين.",
+     "TargetedRoleList": [
+      "8"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 89,
+     "Title": "تقديم استفسار",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-updateVoluntaryIndividualContributorWage",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login",
+     "SelectedCategory": [
+      "2",
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Submit-an-inquiry",
+     "ServiceRating": [],
+     "ShortDescription": "قدّم استفسارك عن معاملة أو طلب سابق.",
+     "TargetedRoleList": [
+      "5",
+      "3",
+      "10",
+      "2",
+      "8",
+      "11",
+      "14",
+      "12",
+      "1",
+      "4",
+      "13",
+      "9"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 91,
+     "Title": "تقديم شكوى",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-Objection-tSubscriptionData",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login",
+     "SelectedCategory": [
+      "2",
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Make-a-complaint",
+     "ServiceRating": [],
+     "ShortDescription": " قدّم شكوى إذا كنت غير راضيًا عن الخدمة أو تأخر معالجتها.",
+     "TargetedRoleList": [
+      "5",
+      "3",
+      "10",
+      "2",
+      "8",
+      "11",
+      "14",
+      "12",
+      "1",
+      "4",
+      "9",
+      "13"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 93,
+     "Title": "تقديم اقتراح",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-customerCare",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Provide_Suggestion?locale=ar_SA",
+     "SelectedCategory": [
+      "2",
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Proposal-submission-service",
+     "ServiceRating": [],
+     "ShortDescription": "تقديم اقتراح لتحسين وتطوير الخدمات.",
+     "TargetedRoleList": [
+      "5",
+      "3",
+      "10",
+      "2",
+      "8",
+      "14",
+      "11",
+      "12",
+      "1",
+      "4",
+      "9",
+      "13"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 97,
+     "Title": "الإبلاغ عن إصابة عمل – أفراد",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-InquireOrReportAWorkInjury",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Report_Injury",
+     "ServiceRating": [],
+     "ShortDescription": "أبلغ عن إصابة عمل.",
+     "TargetedRoleList": [
+      "8"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 100,
+     "Title": "طلب التماس / اعتراض بشأن قرار متخذ من المؤسسة ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-Objection-tSubscriptionData",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "Review_Decision1",
+     "ServiceRating": [],
+     "ShortDescription": "طلب إعادة النظر ومراجعة القرارات الصادرة بحق العملاء",
+     "TargetedRoleList": [
+      "8",
+      "10",
+      "9",
+      "11",
+      "12",
+      "13",
+      "14"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 101,
+     "Title": "الإبلاغ عن انتكاسة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-InquireOrReportAWorkInjury",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Report_Complication",
+     "ServiceRating": [],
+     "ShortDescription": "الإبلاغ عن انتكاسة بسبب إصابة عمل وقعت للمشترك.",
+     "TargetedRoleList": [
+      "21",
+      "19",
+      "16",
+      "15",
+      "8",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 102,
+     "Title": "تعديل الحساب البنكي للوريث",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-modifyBankAccount",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Heir_BankAccount_Info",
+     "ServiceRating": [],
+     "ShortDescription": "عدّل أو أضِف البيانات البنكية للورثة",
+     "TargetedRoleList": [
+      "2",
+      "13",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 103,
+     "Title": "حاسبة المعاش التقاعدي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-calc",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Pension_Calculator",
+     "ServiceRating": [],
+     "ShortDescription": "استعرض قيمة المعاش التقاعدي التقريبي - بعد التقاعد - بناءً على بعض البيانات المدخلة.",
+     "TargetedRoleList": [
+      "21",
+      "19",
+      "16",
+      "15",
+      "8",
+      "4",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 105,
+     "Title": "إلغاء مدة اشتراك",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-cancelUnlawfulEngagement",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "2",
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Cancel_engagement_",
+     "ServiceRating": [],
+     "ShortDescription": " إلغاء المدد المسجلة (غير النظامية – الخاطئة... الخ) وذلك من خلال حساب المشترك الشخصي في تأميناتي أفراد.",
+     "TargetedRoleList": [
+      "4",
+      "8"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 108,
+     "Title": "إدارة الاشتراكات",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "\nicon-updateContributorDetails",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "Manage_Contribution",
+     "ServiceRating": [],
+     "ShortDescription": "الاطلاع على بيانات الإشتراك لكل مشترك لدى المؤسسة بناءً على تفاصيل المنشاة وحالة وتاريخ بداية ونهاية الاشتراك وتفاصيل الأجر ",
+     "TargetedRoleList": [
+      "8"
+     ]
+    }
+   ],
+   "ShortDescription": "الخدمات الخاضعة لأنظمة التأمينات الإجتماعية."
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "التقاعد العسكري والمدني",
+   "Icon": "icon-ppa",
+   "Roles": [
+    {
+     "Created": null,
+     "ID": 6,
+     "Title": "الكل",
+     "DisplayTitle": "الكل - التقاعد العسكري و المدني",
+     "Icon": "icon-more",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 4,
+     "Title": "مشترك",
+     "DisplayTitle": "مشترك - التقاعد العسكري والمدني",
+     "Icon": "icon-arab",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 1,
+     "Title": "متقاعد",
+     "DisplayTitle": "متقاعد - التقاعد العسكري والمدني",
+     "Icon": "icon-man1",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 2,
+     "Title": "مستفيد",
+     "DisplayTitle": "مستفيد - التقاعد العسكري والمدني",
+     "Icon": "icon-arab2",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 3,
+     "Title": "قائم بالصرف",
+     "DisplayTitle": "قائم بالصرف - التقاعد العسكري والمدني",
+     "Icon": "icon-arab3",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 5,
+     "Title": "زائر",
+     "DisplayTitle": "زائر - التقاعد العسكري والمدني",
+     "Icon": "icon-tagged",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 17,
+     "Title": "كبار السن",
+     "DisplayTitle": "كبار السن - التقاعد العسكري و المدني",
+     "Icon": "",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 18,
+     "Title": "ذوي الإعاقة",
+     "DisplayTitle": "ذوي الإعاقة - التقاعد العسكري و المدني",
+     "Icon": "",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 20,
+     "Title": "النساء او المرأة",
+     "DisplayTitle": "النساء او المرأة - التقاعد العسكري و المدني",
+     "Icon": "",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 22,
+     "Title": "الشباب",
+     "DisplayTitle": "الشباب - التقاعد العسكري و المدني",
+     "Icon": "",
+     "ShortDescription": ""
+    },
+    {
+     "Created": null,
+     "ID": 24,
+     "Title": "الأشخاص ذوي الدخل المحدود",
+     "DisplayTitle": "الأشخاص ذوي الدخل المحدود - التقاعد العسكري و المدني",
+     "Icon": "",
+     "ShortDescription": ""
+    }
+   ],
+   "Services": [
+    {
+     "Created": null,
+     "ID": 84,
+     "Title": "اسأل أمين",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1,
+     "Icon": "icon-virtualVisit\n",
+     "IsNewService": true,
+     "RouterLink": "https://gosi-labeeb.masdr.sa/",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "AskAmeen",
+     "ServiceRating": [],
+     "ShortDescription": "تواصل مع أمين (الإنسان الرقمي) للإجابة على استفساراتك.",
+     "TargetedRoleList": [
+      "12",
+      "21",
+      "19",
+      "16",
+      "5",
+      "11",
+      "14",
+      "3",
+      "15",
+      "10",
+      "1",
+      "2",
+      "8",
+      "4",
+      "9",
+      "13",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 1,
+     "Title": "الزيارة الافتراضية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 2,
+     "Icon": "icon-virtualVisit",
+     "IsNewService": true,
+     "RouterLink": "https://visit1.gosi.gov.sa",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "VirtualVisit",
+     "ServiceRating": [],
+     "ShortDescription": "تواصل مع ممثل خدمة العملاء مباشرة عبر الاتصال المرئي.",
+     "TargetedRoleList": [
+      "5",
+      "11",
+      "14",
+      "3",
+      "15",
+      "10",
+      "1",
+      "2",
+      "8",
+      "4",
+      "9",
+      "13",
+      "16",
+      "12"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 2,
+     "Title": "حجز موعد",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 3,
+     "Icon": "icon-appointment",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/ar/Appointments/PersonalInformation",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Appointments",
+     "ServiceRating": [],
+     "ShortDescription": "احجز موعد مسبق للتواصل مع ممثل خدمة العملاء.",
+     "TargetedRoleList": [
+      "12",
+      "5",
+      "11",
+      "14",
+      "3",
+      "10",
+      "1",
+      "2",
+      "8",
+      "4",
+      "9",
+      "13",
+      "7",
+      "6"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 28,
+     "Title": "التحقق من الحالة الوظيفية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 5,
+     "Icon": "icon-subscriberInquiry",
+     "IsNewService": false,
+     "RouterLink": "/CheckEmploymentStatus",
+     "SelectedCategory": [
+      "2",
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "CheckEmploymentStatus",
+     "ServiceRating": [],
+     "ShortDescription": "تحقق من الحالة الوظيفية للمشترك لدى التأمينات الاجتماعية.",
+     "TargetedRoleList": [
+      "12",
+      "5",
+      "11",
+      "10",
+      "8",
+      "4",
+      "9",
+      "20",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 3,
+     "Title": "اعتراض على بيانات إشتراك",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 6,
+     "Icon": "icon-Objection-tSubscriptionData",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Objection",
+     "ServiceRating": [],
+     "ShortDescription": "قدّم طلب اعتراض على بيانات اشتراكك من هنا.",
+     "TargetedRoleList": [
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 24,
+     "Title": "إثبات بعدم وجود معاش تقاعدي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 7,
+     "Icon": "icon-noSalaryLetter",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "NoLetters",
+     "ServiceRating": [],
+     "ShortDescription": "أصدر إثبات عدم وجود معاش تقاعدي من هنا.",
+     "TargetedRoleList": [
+      "5"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 19,
+     "Title": "احتساب إجازة دراسية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 8,
+     "Icon": "icon-studyLeave",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "StudyLeaveRequests",
+     "ServiceRating": [],
+     "ShortDescription": "استعرض الإجازات الدراسية المقدمة من جهة العمل وقدّم اعتراضك على بيانات الإجازة إذا كنت غير راضيًا.",
+     "TargetedRoleList": [
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 22,
+     "Title": "احتساب مدة إعارة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 9,
+     "Icon": "icon-employeeLoan",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "SecondmentRequests",
+     "ServiceRating": [],
+     "ShortDescription": "استعرض طلبات الإعارة المقدمة من جهة العمل مع إمكانية الاعتراض عليها.",
+     "TargetedRoleList": [
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 29,
+     "Title": "ضم خدمة إلى التأمينات الاجتماعية - تبادل منافع",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 10,
+     "Icon": "icon-aggregationRequest",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "BenefitExchange",
+     "ServiceRating": [],
+     "ShortDescription": "ضُم مدد الاشتراك الخاضعة لنظامي التقاعد المدني والعسكري إلى نظام التأمينات الاجتماعية من هنا.",
+     "TargetedRoleList": [
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 20,
+     "Title": "طلب عدول عن ضم خدمة وفق نظام تبادل المنافع",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 11,
+     "Icon": "icon-benefitsExchangeStop",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "CancelBenefitsExchange",
+     "ServiceRating": [],
+     "ShortDescription": "لغِ قرارك بضم مدد اشتراكك الخاضعة لنظام التأمينات الاجتماعية بناءً على طلبك.",
+     "TargetedRoleList": [
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 25,
+     "Title": "إعادة مبلغ المنفعة التأمينية المقطوعة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 12,
+     "Icon": "icon-governmentJoin",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "5",
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "ServiceID": "GovernmentServiceCombine",
+     "ServiceRating": [],
+     "ShortDescription": "طلب إعادة احتساب خدمة المشترك السابقة الخاضعة لنظامي التقاعد المدني والعسكري",
+     "TargetedRoleList": [
+      "5"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 21,
+     "Title": "طلب عدول عن ضم حكومي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 13,
+     "Icon": "icon-governmentJoinStop",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "CancelGovernmentServiceCombine",
+     "ServiceRating": [],
+     "ShortDescription": "قدّم طلب للعدول عن ضم خدمة حكومية تمت الموافقة عليها سابقًا.",
+     "TargetedRoleList": [
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 16,
+     "Title": "بيانات الخدمة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 15,
+     "Icon": "icon-experienceData",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "ServiceData",
+     "ServiceRating": [],
+     "ShortDescription": "استعرِض تفاصيل الخدمة المخصصة التي تم تحديدها لنظام المعاش التقاعدي.",
+     "TargetedRoleList": [
+      "3",
+      "1",
+      "2"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 14,
+     "Title": "إصدار  شهادات المشتركين ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 16,
+     "Icon": "icon-salaryLetter",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Letters",
+     "ServiceRating": [],
+     "ShortDescription": "استعرِض وأصدر الشهادات على الفور.",
+     "TargetedRoleList": [
+      "5",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 11,
+     "Title": "البيانات المالية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 19,
+     "Icon": "icon-financialData",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?locale=ar_SA&userType=individual",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "FinancialData",
+     "ServiceRating": [],
+     "ShortDescription": "استعرض البيانات المالية للحساب التقاعدي واحصل على كشف حساب مفصل.",
+     "TargetedRoleList": [
+      "3",
+      "1",
+      "2"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 12,
+     "Title": "إدارة الحساب البنكي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 20,
+     "Icon": "icon-bankAccount",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "UpdateIBAN",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب إضافة أو تعديل رقم الآيبان البنكي لدى التأمينات الاجتماعية.",
+     "TargetedRoleList": [
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 18,
+     "Title": "بيانات المستفيدين",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 24,
+     "Icon": "icon-beneficiaries-Data",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "BeneficiariesInfo",
+     "ServiceRating": [],
+     "ShortDescription": "استعرض بيانات المستفيد وبيانات القائم بالصرف عن مستفيد.",
+     "TargetedRoleList": [
+      "3",
+      "2",
+      "22",
+      "20",
+      "18",
+      "17"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 7,
+     "Title": "القوائم البريدية",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 27,
+     "Icon": "icon-newsletter",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "ServiceID": "Newsletter",
+     "ServiceRating": [],
+     "ShortDescription": "اشترك أو ألغِ الاشتراك في قائمة الوثائق البريدية.",
+     "TargetedRoleList": [
+      "5",
+      "2"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 26,
+     "Title": "استفسار عن معاملة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 28,
+     "Icon": "icon-ransactionInquiries",
+     "IsNewService": false,
+     "RouterLink": "/RequestInquiry",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "RequestInquiry",
+     "ServiceRating": [],
+     "ShortDescription": "متابعة الطلبات أو المعاملات المقدمة التأمينات الاجتماعية",
+     "TargetedRoleList": [
+      "5"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 110,
+     "Title": "تواصل مع مسؤول",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 30,
+     "Icon": "icon-appointment",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login?redirectKey=contactOfficer",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "ContactAnOfficial",
+     "ServiceRating": [],
+     "ShortDescription": "تتيح هذه الخدمة للعملاء تقديم طلب حجز موعد للتواصل مع مسؤول، لدراسة الطلب واتخاذ الإجراء المناسب وفقًا للأنظمة والإجراءات المعتمدة.",
+     "TargetedRoleList": [
+      "7",
+      "6"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 61,
+     "Title": "إصدار بطاقة مستفيد",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 40,
+     "Icon": "icon-requestBeneficiaryCard",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "ServiceID": "Request_Beneficiary_Card_",
+     "ServiceRating": [],
+     "ShortDescription": "اطلب بطاقة مستفيد واستخرجها من تطبيق برنامج (تقدير).",
+     "TargetedRoleList": [
+      "10",
+      "2",
+      "13",
+      "1"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 69,
+     "Title": " إصدار شهادة مقدار المنافع",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 40,
+     "Icon": "icon-pensionBenefitAmountCertificate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "_Benefits_Amount_Certificate",
+     "ServiceRating": [],
+     "ShortDescription": "إصدار واستعراض شهادة بمقدار المعاش التأميني المستحق.",
+     "TargetedRoleList": [
+      "11",
+      "10",
+      "1",
+      "2",
+      "13"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 75,
+     "Title": "إضافة/تعديل حالة وريث",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 51,
+     "Icon": "icon-modifyHeirs",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Modify_Heirs",
+     "ServiceRating": [],
+     "ShortDescription": "أبلِغ عن أي تغيير في الحالة الاجتماعية، أو التعليمية، أو الصحية، أو الوظيفية إذا كنت مستفيدًا من أفراد عائلة المتوفى.",
+     "TargetedRoleList": [
+      "13",
+      "21",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 13,
+     "Title": "متابعة الطلبات",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 54,
+     "Icon": "icon-requestsFollowUp",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login?redirectKey=inbox",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "FollowRequests",
+     "ServiceRating": [],
+     "ShortDescription": "تابع طلباتك ومعاملاتك المقدمة التأمينات الاجتماعية.",
+     "TargetedRoleList": [
+      "5",
+      "3",
+      "1",
+      "2",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 104,
+     "Title": "إضافة مدة اشتراك بأثر رجعي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 111,
+     "Icon": "icon-addingBackdateEngagement",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "adding_Engagement",
+     "ServiceRating": [],
+     "ShortDescription": "طلب إضافة مدة اشتراك غير مسجلة من قبل صاحب العمل",
+     "TargetedRoleList": [
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 89,
+     "Title": "تقديم استفسار",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-updateVoluntaryIndividualContributorWage",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login",
+     "SelectedCategory": [
+      "2",
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Submit-an-inquiry",
+     "ServiceRating": [],
+     "ShortDescription": "قدّم استفسارك عن معاملة أو طلب سابق.",
+     "TargetedRoleList": [
+      "5",
+      "3",
+      "10",
+      "2",
+      "8",
+      "11",
+      "14",
+      "12",
+      "1",
+      "4",
+      "13",
+      "9"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 91,
+     "Title": "تقديم شكوى",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-Objection-tSubscriptionData",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/#/do-login",
+     "SelectedCategory": [
+      "2",
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Make-a-complaint",
+     "ServiceRating": [],
+     "ShortDescription": " قدّم شكوى إذا كنت غير راضيًا عن الخدمة أو تأخر معالجتها.",
+     "TargetedRoleList": [
+      "5",
+      "3",
+      "10",
+      "2",
+      "8",
+      "11",
+      "14",
+      "12",
+      "1",
+      "4",
+      "9",
+      "13"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 93,
+     "Title": "تقديم اقتراح",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-customerCare",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Provide_Suggestion?locale=ar_SA",
+     "SelectedCategory": [
+      "2",
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "ServiceID": "Proposal-submission-service",
+     "ServiceRating": [],
+     "ShortDescription": "تقديم اقتراح لتحسين وتطوير الخدمات.",
+     "TargetedRoleList": [
+      "5",
+      "3",
+      "10",
+      "2",
+      "8",
+      "14",
+      "11",
+      "12",
+      "1",
+      "4",
+      "9",
+      "13"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 99,
+     "Title": "طلب التماس / اعتراض بشأن قرار متخذ من المؤسسة ",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-Objection-tSubscriptionData",
+     "IsNewService": false,
+     "RouterLink": "https://taminaty.gosi.gov.sa/",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "Review_Decision",
+     "ServiceRating": [],
+     "ShortDescription": "طلب إعادة النظر ومراجعة القرارات الصادرة بحق العملاء",
+     "TargetedRoleList": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 102,
+     "Title": "تعديل الحساب البنكي للوريث",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-modifyBankAccount",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Heir_BankAccount_Info",
+     "ServiceRating": [],
+     "ShortDescription": "عدّل أو أضِف البيانات البنكية للورثة",
+     "TargetedRoleList": [
+      "2",
+      "13",
+      "19"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 103,
+     "Title": "حاسبة المعاش التقاعدي",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-calc",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Pension_Calculator",
+     "ServiceRating": [],
+     "ShortDescription": "استعرض قيمة المعاش التقاعدي التقريبي - بعد التقاعد - بناءً على بعض البيانات المدخلة.",
+     "TargetedRoleList": [
+      "21",
+      "19",
+      "16",
+      "15",
+      "8",
+      "4",
+      "23"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 105,
+     "Title": "إلغاء مدة اشتراك",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-cancelUnlawfulEngagement",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "2",
+      "1"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Cancel_engagement_",
+     "ServiceRating": [],
+     "ShortDescription": " إلغاء المدد المسجلة (غير النظامية – الخاطئة... الخ) وذلك من خلال حساب المشترك الشخصي في تأميناتي أفراد.",
+     "TargetedRoleList": [
+      "4",
+      "8"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 106,
+     "Title": "تعديل بيانات اشتراك",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-backdateTerminationJoiningDate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Backdate_terminationjoiningdate",
+     "ServiceRating": [],
+     "ShortDescription": "تعديل تاريخ الالتحاق/الاستبعاد أو سبب الاستبعاد أو تفاصيل الأجر المسجلة بشكل غير صحيح وذلك من خلال حساب المشترك الشخصي في تأميناتي أفراد.",
+     "TargetedRoleList": [
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 107,
+     "Title": "طلب استبعاد من منشأة",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "icon-backdateTerminationJoiningDate",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual",
+     "SelectedCategory": [
+      "2"
+     ],
+     "SelectedChannel": [
+      "1",
+      "5",
+      "3"
+     ],
+     "ServiceID": "Termination_engagement",
+     "ServiceRating": [],
+     "ShortDescription": "طلب الاستبعاد من المنشأة وذلك من خلال حساب المشترك الشخصي في تأميناتي أفراد.",
+     "TargetedRoleList": [
+      "4"
+     ]
+    },
+    {
+     "Created": null,
+     "ID": 108,
+     "Title": "إدارة الاشتراكات",
+     "AttentionMessage": "",
+     "DisplayAttention": false,
+     "DisplayOrder": 1000,
+     "Icon": "\nicon-updateContributorDetails",
+     "IsNewService": false,
+     "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+     "SelectedCategory": [
+      "1",
+      "2"
+     ],
+     "SelectedChannel": [
+      "1"
+     ],
+     "ServiceID": "Manage_Contribution",
+     "ServiceRating": [],
+     "ShortDescription": "الاطلاع على بيانات الإشتراك لكل مشترك لدى المؤسسة بناءً على تفاصيل المنشاة وحالة وتاريخ بداية ونهاية الاشتراك وتفاصيل الأجر ",
+     "TargetedRoleList": [
+      "8"
+     ]
+    }
+   ],
+   "ShortDescription": "الخدمات الخاضعة لنظام التقاعد المدني والعسكري."
+  }
+ ],
+ "Channels": [
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+   "MobileApp": {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق GOSI",
+    "AppGalleryLink": "#",
+    "AppleDownload": "6.5M",
+    "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+    "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+    "GoogleDownload": "3.0M",
+    "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+    "HuaweiDownload": "400K",
+    "Icon": "mobile-animated-victor-mobile-view.svg"
+   }
+  },
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "البوابة الإلكترونية",
+   "MobileApp": {
+    "Created": null,
+    "ID": 0,
+    "Title": null,
+    "AppGalleryLink": null,
+    "AppleDownload": null,
+    "AppleStoreLink": null,
+    "Description": null,
+    "GoogleDownload": null,
+    "GooglePlayLink": null,
+    "HuaweiDownload": null,
+    "Icon": null
+   }
+  },
+  {
+   "Created": null,
+   "ID": 6,
+   "Title": "الرسائل النصية",
+   "MobileApp": {
+    "Created": null,
+    "ID": 0,
+    "Title": null,
+    "AppGalleryLink": null,
+    "AppleDownload": null,
+    "AppleStoreLink": null,
+    "Description": null,
+    "GoogleDownload": null,
+    "GooglePlayLink": null,
+    "HuaweiDownload": null,
+    "Icon": null
+   }
+  },
+  {
+   "Created": null,
+   "ID": 5,
+   "Title": "الزيارة الافتراضية",
+   "MobileApp": {
+    "Created": null,
+    "ID": 0,
+    "Title": null,
+    "AppGalleryLink": null,
+    "AppleDownload": null,
+    "AppleStoreLink": null,
+    "Description": null,
+    "GoogleDownload": null,
+    "GooglePlayLink": null,
+    "HuaweiDownload": null,
+    "Icon": null
+   }
+  },
+  {
+   "Created": null,
+   "ID": 7,
+   "Title": "الخدمات الاستباقية",
+   "MobileApp": {
+    "Created": null,
+    "ID": 0,
+    "Title": null,
+    "AppGalleryLink": null,
+    "AppleDownload": null,
+    "AppleStoreLink": null,
+    "Description": null,
+    "GoogleDownload": null,
+    "GooglePlayLink": null,
+    "HuaweiDownload": null,
+    "Icon": null
+   }
+  }
+ ],
+ "CategoriesDisplayTitle": "خدمات الأفراد",
+ "ServicesDisplayTitle": "الخدمات الخاضعة لأنظمة",
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

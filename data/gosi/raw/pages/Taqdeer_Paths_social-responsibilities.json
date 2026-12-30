@@ -1,0 +1,60 @@
+{
+ "PageContent": "<p></p><div><strong>لذة العطاء تفوق لذة الأخذ&#160;</strong></div><div><br></div><div>يحقق التطوع لصاحبه الرضا النفسي من خلال قيامه بالبذلِ والعطاءِ ورؤية السعادة على وجوهِ الآخرين، ومن هذا المنطـــلق يأتـــي مسار المسؤولية الاجتماعية من خلال طرح مبادرات خدمية متنوعة وذلك بالشراكة مع عدد من القطاعات غير الربحية وأفراد المجتمع، حيث يتاح للمتقاعدين والمتقاعدات الراغبين في خدمة المجتمعِ تطوعاً الفرص الملائــمة والـــتي تتناســـب مـــع مـــا يمتلكونه من خبرات ومهارات متنوعة يمكن الاستفادة منها لتعزيز مستهدفات المسؤولية الاجتماعية.</div><div><br></div><div><strong>أهداف المسار&#58;</strong></div><div><br></div><div>-إشراك المتقاعدين والمتقاعدات فـــي البرامــج التطوعية التي تتناسب مع مهاراتهم ورغباتهم.</div><div>-تعزيــــــــز جانـــــــب المسؤوليــــــــة الاجتماعية لدى شركاء تقدير، مـن خـــلال تقديــــم مبــــــــادرات خدميـــّة تمــــــيّز المتقاعديـــــــن.</div><div>-تعزيــــــــز مفهــــــوم الخدمــــة الاجتماعية عند المتقاعدين والمتقاعدات.</div><div><br></div><div><strong>مزايا المسار&#58;</strong></div><div>-منح المتقاعدين والمتقاعدات فرصة الحصول علــــى خدمات مخصّصة تقديراً لهـــم.</div><div>-منح الجهات والشركات فرصة خدمة المتقاعدين والمتقاعدات من خــلال تعزيــــز روح المسؤوليـــة الاجتماعـــية</div><div><br><br></div><p><br><br></p>",
+ "PageTitle": "المسؤولية الإجتماعية ",
+ "CreatedDate": "2024-10-05 02:23:28 PM",
+ "ModifiedDate": "2024-10-05 05:32:52 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2001,
+   "Title": "مزايا ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/offers"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "التمويل ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/funding"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "خبرة ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/experience"
+  },
+  {
+   "Created": null,
+   "ID": 2004,
+   "Title": "المسؤولية الإجتماعية ",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/Taqdeer/Paths/social-responsibilities"
+  },
+  {
+   "Created": null,
+   "ID": 2005,
+   "Title": "فعاليات ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/Taqdeer/Paths/event"
+  }
+ ],
+ "LastPublishedDate": "2024/10/05 05:32:52 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "Taqdeer/Paths",
+  "pageName": "social-responsibilities"
+ }
+}

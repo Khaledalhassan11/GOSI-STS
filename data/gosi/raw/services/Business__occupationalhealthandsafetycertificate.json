@@ -1,0 +1,152 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 52,
+  "Title": "إصدار شهادة السلامة والصحة المهنية",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<p></p><p></p><div><div><span id=\"ms-rterangepaste-start\"></span><p style=\"background-color&#58;rgb(255, 255, 255);\">من&#160;داخل&#160;المملكة&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p style=\"background-color&#58;rgb(255, 255, 255);\">&#160;من خارج المملكة&#160;&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"></p><div style=\"background-color&#58;rgb(255, 255, 255);\"><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></div></div><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br></div></div>",
+  "Description": "<div><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، بحيث تتيح لأصحاب العمل إصدار شهادة السلامة والصحة المهنية، والتي تعكس الالتزام بمعايير السلامة والصحة في المنشأة. بالإضافة إلى ذلك، تقدم الشهادة تفاصيل محددة تتعلق بسجلات المنشأة من حيث عدد الإصابات ونتيجة كل إصابة، سواء كانت النتيجة شفاء بدون عجز، أو شفاء بعجز، أو حتى الوفاة المهنية، مما يعكس التزام المنشأة بتوفير بيئة عمل آمنة وصحية للعمال دون الحاجة لمراجعة الجهة.​<span id=\"ms-rterangepaste-end\"></span><br><br></div>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "لايوجد<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br>",
+  "ExplainerVideoLink": "#",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/byuser/FAQ11",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/IssuinganoccupationalhealthandsafetycertificateARV2.pdf",
+  "Icon": "icon-IssuanceEstablishmentCertificate",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "8/13/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/13/2023 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 48,
+    "Title": "متابعة الطلبات",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-requestsFollowUp",
+    "IsNewService": false,
+    "RouterLink": "https://ameen.gosi.gov.sa/establishment-public/#/home/transactions/list/history",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Track_Transaction_for_Establishment",
+    "ShortDescription": "متابعة الطلبات أو المعاملات المقدمة للمؤسسة العامة للتأمينات الاجتماعية",
+    "TargetedRoleList": [
+     "3",
+     "1",
+     "5",
+     "4",
+     "6"
+    ]
+   }
+  ],
+  "ResponseTimeName": "فوري",
+  "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "occupationalhealthandsafetycertificate",
+  "ServiceRequirements": "لايوجد<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br>",
+  "ShortDescription": "أصدر شهادة السلامة والصحة المهنية  لصاحب العمل.",
+  "Steps": "<p></p><p><div>1- الضغط على &quot;ابدأ الخدمة&quot; وتسجيل الدخول.</div><div>2- اختيار المنشأة.&#160;</div><div>3- من القائمة الرئيسية النقر على أيقونة الشهادات.</div><div>4- اختيار نوع&#160; شهادة السلامة والصحة المهنية.</div><div><p>​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span>5-&#160; إصدار الشهادة.​</p><br></div></p>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "أصحاب العمل",
+    "DisplayTitle": "أصحاب العمل - التأمينات",
+    "Icon": "icon-man1"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/IssuinganoccupationalhealthandsafetycertificateARV2.pdf"
+ },
+ "LastPublishedDate": "2026/12/24 06:23:32 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

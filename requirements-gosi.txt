@@ -1,0 +1,10 @@
+# GOSI customer-service voice agent backend.
+# No torch: turn detection runs on onnxruntime; STT, LLM and TTS are hosted APIs.
+# Exact versions, the ones the tests ran on: a rebuild months from now gets the same app.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+httpx==0.28.1
+websockets==17.4
+numpy==2.6.0
+scipy==1.18.1
+onnxruntime==1.32.0

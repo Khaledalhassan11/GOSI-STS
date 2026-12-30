@@ -1,0 +1,126 @@
+{
+ "AnnualReportList": [
+  {
+   "Created": null,
+   "ID": 45,
+   "Title": "التقرير السنوي الإحصائي 2024",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/AnnualReportList/2024.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/Documents/AnnualReport2024.pdf",
+   "ReleaseDate": "",
+   "ReportYear": "2024",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 44,
+   "Title": "التقرير السنوي الإحصائي 2023",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/AnnualReportList/Board2023V2.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/Documents/2023.pdf",
+   "ReleaseDate": "9/29/2583 12:21:25 PM",
+   "ReportYear": "2023",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 40,
+   "Title": "التقرير السنوي الإحصائي 2022",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/AnnualReportList/board2022.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/Documents/GOSI2022StatisticsReport2022.pdf",
+   "ReleaseDate": "9/29/2583 12:21:25 PM",
+   "ReportYear": "2022",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 37,
+   "Title": "التقرير السنوي الإحصائي 2021",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/AnnualReportList/board2021.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/Documents/FINANCIALREPORT2022ARInteractive.pdf",
+   "ReleaseDate": "9/29/2583 12:21:25 PM",
+   "ReportYear": "2021",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 39,
+   "Title": "التقرير السنوي الإحصائي 2020",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/AnnualReportList/board2020.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/Documents/AnnualReport2020.pdf",
+   "ReleaseDate": "9/29/2583 12:21:25 PM",
+   "ReportYear": "2020",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 38,
+   "Title": "التقرير السنوي الاحصائي 2019",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/AnnualReportList/board2019.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/Documents/AnnualReport2019.pdf",
+   "ReleaseDate": "9/29/2583 12:21:25 PM",
+   "ReportYear": "2019",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 36,
+   "Title": "التقرير السنوي الاحصائي 2018",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/AnnualReportList/board2018.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/Documents/AnnualReport2018.pdf",
+   "ReleaseDate": "9/29/2583 12:21:25 PM",
+   "ReportYear": "2018",
+   "ShortDescription": ""
+  },
+  {
+   "Created": null,
+   "ID": 43,
+   "Title": "التقرير الاحصائي 2018",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/AnnualReportList/Artboard.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/StatisticsAndData/AnnualReport/Documents/ReportFinal12.pdf",
+   "ReleaseDate": "9/29/2583 12:21:25 PM",
+   "ReportYear": "2018",
+   "ShortDescription": ""
+  }
+ ],
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2001,
+   "Title": "البيانات المفتوحة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/StatisticsAndData/OpenedData"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "التقرير الاحصائي السنوي",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/StatisticsAndData/AnnualReport"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "النشرات الاحصائية",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/StatisticsAndData/StatisticLetters"
+  }
+ ],
+ "YearList": [
+  "2024",
+  "2023",
+  "2022",
+  "2021",
+  "2020",
+  "2019",
+  "2018"
+ ],
+ "DisplayTitle": "التقرير الإحصائي السنوي",
+ "LastPublishedDate": "2026/12/10 06:47:54 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

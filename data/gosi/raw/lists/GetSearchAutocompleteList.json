@@ -1,0 +1,526 @@
+{
+ "AutocompleteList": [
+  {
+   "Created": null,
+   "ID": 46,
+   "Title": "عن المؤسسة"
+  },
+  {
+   "Created": null,
+   "ID": 47,
+   "Title": "نبذة عامة"
+  },
+  {
+   "Created": null,
+   "ID": 48,
+   "Title": "تاريخ المؤسسة"
+  },
+  {
+   "Created": null,
+   "ID": 49,
+   "Title": "مجلس الإدارة"
+  },
+  {
+   "Created": null,
+   "ID": 50,
+   "Title": "الهيكل التنظيمي"
+  },
+  {
+   "Created": null,
+   "ID": 51,
+   "Title": "الإدارة التنفيذية"
+  },
+  {
+   "Created": null,
+   "ID": 52,
+   "Title": "الأنظمة واللوائح"
+  },
+  {
+   "Created": null,
+   "ID": 53,
+   "Title": "نظام التأمينات الاجتماعية"
+  },
+  {
+   "Created": null,
+   "ID": 54,
+   "Title": "نظام التقاعد المدني"
+  },
+  {
+   "Created": null,
+   "ID": 55,
+   "Title": "نظام التقاعد العسكري"
+  },
+  {
+   "Created": null,
+   "ID": 56,
+   "Title": "نظام تبادل المنافع"
+  },
+  {
+   "Created": null,
+   "ID": 57,
+   "Title": "نظام التأمين ضد التعطل عن العمل ساند"
+  },
+  {
+   "Created": null,
+   "ID": 58,
+   "Title": "النظام الموحد لمد الحماية التأمينية"
+  },
+  {
+   "Created": null,
+   "ID": 59,
+   "Title": "المستندات المطلوبة"
+  },
+  {
+   "Created": null,
+   "ID": 60,
+   "Title": "المصطلحات"
+  },
+  {
+   "Created": null,
+   "ID": 61,
+   "Title": "كتيبات الأنظمة"
+  },
+  {
+   "Created": null,
+   "ID": 62,
+   "Title": "الخدمات"
+  },
+  {
+   "Created": null,
+   "ID": 63,
+   "Title": "خدمات الأفراد"
+  },
+  {
+   "Created": null,
+   "ID": 64,
+   "Title": "خدمات الأعمال"
+  },
+  {
+   "Created": null,
+   "ID": 65,
+   "Title": "التحقق السريع"
+  },
+  {
+   "Created": null,
+   "ID": 66,
+   "Title": "المركز الإعلامي"
+  },
+  {
+   "Created": null,
+   "ID": 67,
+   "Title": "الأخبار"
+  },
+  {
+   "Created": null,
+   "ID": 68,
+   "Title": "الفعاليات والأنشطة"
+  },
+  {
+   "Created": null,
+   "ID": 69,
+   "Title": "المبادرات والشراكات"
+  },
+  {
+   "Created": null,
+   "ID": 70,
+   "Title": "إحصاءات وبيانات"
+  },
+  {
+   "Created": null,
+   "ID": 71,
+   "Title": "التقرير الإحصائي السنوي"
+  },
+  {
+   "Created": null,
+   "ID": 72,
+   "Title": "النشرات الإحصائية"
+  },
+  {
+   "Created": null,
+   "ID": 73,
+   "Title": "الزيارة الافتراضية"
+  },
+  {
+   "Created": null,
+   "ID": 74,
+   "Title": "حجز موعد"
+  },
+  {
+   "Created": null,
+   "ID": 75,
+   "Title": "العناية بالعملاء"
+  },
+  {
+   "Created": null,
+   "ID": 76,
+   "Title": "متابعة الطلبات"
+  },
+  {
+   "Created": null,
+   "ID": 77,
+   "Title": "صرف مستحقات الدفعة الواحدة"
+  },
+  {
+   "Created": null,
+   "ID": 78,
+   "Title": "خدمة تظلم"
+  },
+  {
+   "Created": null,
+   "ID": 79,
+   "Title": "إخطار العودة للعمل"
+  },
+  {
+   "Created": null,
+   "ID": 80,
+   "Title": "القوائم البريدية"
+  },
+  {
+   "Created": null,
+   "ID": 81,
+   "Title": "إعادة مبلغ تعويض الدفعة"
+  },
+  {
+   "Created": null,
+   "ID": 82,
+   "Title": "التعريف بالمعاش الفوري"
+  },
+  {
+   "Created": null,
+   "ID": 83,
+   "Title": "إصدار شهادة بمقدار المعاش"
+  },
+  {
+   "Created": null,
+   "ID": 84,
+   "Title": "صرف مستحقات الدفعة الواحدة"
+  },
+  {
+   "Created": null,
+   "ID": 85,
+   "Title": "حاسبة المعاش التقاعدي"
+  },
+  {
+   "Created": null,
+   "ID": 86,
+   "Title": "تسجيل مشترك اختياري"
+  },
+  {
+   "Created": null,
+   "ID": 87,
+   "Title": "البيانات المالية"
+  },
+  {
+   "Created": null,
+   "ID": 88,
+   "Title": "تعديل شريحة الدخل للمشترك الاختياري"
+  },
+  {
+   "Created": null,
+   "ID": 89,
+   "Title": "إدارة الحساب البنكي"
+  },
+  {
+   "Created": null,
+   "ID": 90,
+   "Title": "إنهاء مدة اشتراك اختياري"
+  },
+  {
+   "Created": null,
+   "ID": 91,
+   "Title": "رد الرصيد الدائن للمشترك الاختياري"
+  },
+  {
+   "Created": null,
+   "ID": 92,
+   "Title": "التعريف بالمعاش"
+  },
+  {
+   "Created": null,
+   "ID": 93,
+   "Title": "إلغاء مدة اشتراك اختياري"
+  },
+  {
+   "Created": null,
+   "ID": 94,
+   "Title": "تعديل أجر مشترك بأثر رجعي"
+  },
+  {
+   "Created": null,
+   "ID": 95,
+   "Title": "بيانات الخدمة"
+  },
+  {
+   "Created": null,
+   "ID": 96,
+   "Title": "إضافة مدة اشتراك بأثر رجعي"
+  },
+  {
+   "Created": null,
+   "ID": 97,
+   "Title": "تغيير حالة مستفيد"
+  },
+  {
+   "Created": null,
+   "ID": 98,
+   "Title": "تعديل مدة الاشتراك"
+  },
+  {
+   "Created": null,
+   "ID": 99,
+   "Title": "بيانات المستفيدين"
+  },
+  {
+   "Created": null,
+   "ID": 100,
+   "Title": "تعديل المسمى الوظيفي"
+  },
+  {
+   "Created": null,
+   "ID": 101,
+   "Title": "إعتراض على بيانات إشتراك"
+  },
+  {
+   "Created": null,
+   "ID": 102,
+   "Title": "تعديل مهنة المشترك"
+  },
+  {
+   "Created": null,
+   "ID": 103,
+   "Title": "احتساب إجازة دراسية"
+  },
+  {
+   "Created": null,
+   "ID": 104,
+   "Title": "تعديل جنسية مشترك"
+  },
+  {
+   "Created": null,
+   "ID": 105,
+   "Title": "طلب عدول عن ضم خدمة وفق نظام تبادل المنافع"
+  },
+  {
+   "Created": null,
+   "ID": 106,
+   "Title": "تعديل بيانات مشترك"
+  },
+  {
+   "Created": null,
+   "ID": 107,
+   "Title": "طلب عدول عن ضم حكومي"
+  },
+  {
+   "Created": null,
+   "ID": 108,
+   "Title": "العدول عن طلب ضم"
+  },
+  {
+   "Created": null,
+   "ID": 109,
+   "Title": "احتساب مدة إعارة"
+  },
+  {
+   "Created": null,
+   "ID": 110,
+   "Title": "ضم خدمة مشترك من التأمينات إلى التقاعد"
+  },
+  {
+   "Created": null,
+   "ID": 111,
+   "Title": "بيانات الاشتراك"
+  },
+  {
+   "Created": null,
+   "ID": 112,
+   "Title": "تعديل سبب الاستبعاد"
+  },
+  {
+   "Created": null,
+   "ID": 113,
+   "Title": "اثبات بعدم وجود معاش تقاعدي"
+  },
+  {
+   "Created": null,
+   "ID": 114,
+   "Title": "إلغاء مدة غير نظامية"
+  },
+  {
+   "Created": null,
+   "ID": 115,
+   "Title": "ضم خدمة حكومي"
+  },
+  {
+   "Created": null,
+   "ID": 116,
+   "Title": "إصدار شهادة الأجور"
+  },
+  {
+   "Created": null,
+   "ID": 117,
+   "Title": "استفسار عن معاملة"
+  },
+  {
+   "Created": null,
+   "ID": 118,
+   "Title": "إصدار شهادة الاشتراك"
+  },
+  {
+   "Created": null,
+   "ID": 119,
+   "Title": "تخصيص المستفيدين"
+  },
+  {
+   "Created": null,
+   "ID": 120,
+   "Title": "صرف مستحقات العجز غير المهني"
+  },
+  {
+   "Created": null,
+   "ID": 121,
+   "Title": "التحقق من الحالة الوظيفية"
+  },
+  {
+   "Created": null,
+   "ID": 122,
+   "Title": "ضم خدمة الى التأمينات الاجتماعية - تبادل منافع"
+  },
+  {
+   "Created": null,
+   "ID": 123,
+   "Title": "صرف مستحقات العجز المهني"
+  },
+  {
+   "Created": null,
+   "ID": 124,
+   "Title": "الإبلاغ عن وفاة متقاعد"
+  },
+  {
+   "Created": null,
+   "ID": 125,
+   "Title": "صرف مستحقات الدفعة لغير السعوديين"
+  },
+  {
+   "Created": null,
+   "ID": 126,
+   "Title": "صرف بدل حضور المشترك لجلسة اللجنة الطبية"
+  },
+  {
+   "Created": null,
+   "ID": 127,
+   "Title": "تعديل بيانات معال"
+  },
+  {
+   "Created": null,
+   "ID": 128,
+   "Title": "استئناف قرار العجز"
+  },
+  {
+   "Created": null,
+   "ID": 129,
+   "Title": "إصدار بطاقة مستفيد"
+  },
+  {
+   "Created": null,
+   "ID": 130,
+   "Title": "إلغاء الالتزام البنكي"
+  },
+  {
+   "Created": null,
+   "ID": 131,
+   "Title": "تعديل بيانات القائم بالصرف"
+  },
+  {
+   "Created": null,
+   "ID": 132,
+   "Title": "تعديل بيانات الحساب البنكي"
+  },
+  {
+   "Created": null,
+   "ID": 133,
+   "Title": "صرف مستحقات التعطل عن العمل"
+  },
+  {
+   "Created": null,
+   "ID": 134,
+   "Title": "استئناف صرف مستحقات التعطل عن العمل"
+  },
+  {
+   "Created": null,
+   "ID": 135,
+   "Title": "طلب التزام بنكي"
+  },
+  {
+   "Created": null,
+   "ID": 136,
+   "Title": "إصدار شهادةبمقدار المعاش"
+  },
+  {
+   "Created": null,
+   "ID": 137,
+   "Title": "إصدار شهادة التزام"
+  },
+  {
+   "Created": null,
+   "ID": 138,
+   "Title": "صرف بدلات الأخطار المهنية"
+  },
+  {
+   "Created": null,
+   "ID": 139,
+   "Title": "صرف التعويضات المتعلقة بوفاة مشترك"
+  },
+  {
+   "Created": null,
+   "ID": 140,
+   "Title": "إضافة وريث"
+  },
+  {
+   "Created": null,
+   "ID": 141,
+   "Title": "رد المبالغ المستلمة بغير وجه حق"
+  },
+  {
+   "Created": null,
+   "ID": 142,
+   "Title": "تعديل بيانات وريث"
+  },
+  {
+   "Created": null,
+   "ID": 143,
+   "Title": "إصدار شهادة بمقدار المعاش للورثة"
+  },
+  {
+   "Created": null,
+   "ID": 144,
+   "Title": "صرف مستحقات عائلة السجين"
+  },
+  {
+   "Created": null,
+   "ID": 145,
+   "Title": "طلب الاستثناء من المهلة النظامية للتقديم على منفعة ساند"
+  },
+  {
+   "Created": null,
+   "ID": 146,
+   "Title": "صرف مستحقات التقاعد"
+  },
+  {
+   "Created": null,
+   "ID": 147,
+   "Title": "صرف تكاليف نقل/إقامة مشترك عاجز"
+  },
+  {
+   "Created": null,
+   "ID": 148,
+   "Title": "توثيق عقود المشتركين"
+  }
+ ],
+ "ItemsCount": 103,
+ "LastPublishedDate": null,
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

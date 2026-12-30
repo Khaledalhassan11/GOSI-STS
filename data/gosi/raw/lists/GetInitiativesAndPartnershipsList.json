@@ -1,0 +1,29 @@
+{
+ "InitiativesAndPartnershipsList": [
+  {
+   "Created": null,
+   "ID": 7,
+   "Title": "برنامج التقدير",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/InitiativesAndPartnerships/InitiativesAndPartnershipsList/taqdeerGosiLogoo.png",
+   "RouterLink": "/Taqdeer/AboutUs",
+   "ShortDescription": "مبادرة وطنية مقدمة من المؤسسة تقديرًا للمتقاعدين والمستفيدين من القطاعين العام والخاص على ما بذلوه من عطاء فى خدمة الوطن،\n يقوم البرنامج على عقد شراكات مهمة مع العديد من شركاء النجاح لتقديم خدمات متنوعة ضمن مسارات البرنامج وأهدافه\n"
+  },
+  {
+   "Created": null,
+   "ID": 8,
+   "Title": "وفرة",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/MediaCenter/InitiativesAndPartnerships/InitiativesAndPartnershipsList/Wafarh.png",
+   "RouterLink": "https://www.gosi.gov.sa/ar/Wafrah ",
+   "ShortDescription": "مبادرة إستراتيجية أطلقتها التأمينات الاجتماعية لبناء مجتمع واعٍ ماليًا، من خلال محتوى تعليمي ومبادرات وأنشطة تهدف إلى رفع مستوى الثقافة المالية لدى الأفراد، وتعزيز سلوكياتهم الإيجابية تجاه المال، بما يسهم في دعم استقرارهم المالي بعد التقاعد."
+  }
+ ],
+ "DisplayTitle": "المبادرات والشراكات",
+ "ItemsCount": 4,
+ "ItemsPerPage": 0,
+ "LastPublishedDate": "2026/12/10 06:47:53 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

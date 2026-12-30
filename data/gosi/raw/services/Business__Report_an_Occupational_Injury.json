@@ -1,0 +1,159 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 32,
+  "Title": " الإبلاغ عن إصابة عمل – أعمال",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p></p><span id=\"ms-rterangepaste-start\"></span><p></p><p></p><div><div><span id=\"ms-rterangepaste-start\"></span><p style=\"background-color&#58;rgb(255, 255, 255);\">من&#160;داخل&#160;المملكة&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p style=\"background-color&#58;rgb(255, 255, 255);\">&#160;من خارج المملكة&#160;&#58;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p style=\"background-color&#58;rgb(255, 255, 255);\"></p><div style=\"background-color&#58;rgb(255, 255, 255);\"><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></div></div><span id=\"ms-rterangepaste-end\"></span><span id=\"ms-rterangepaste-end\"></span><br></div></div>",
+  "Description": "<p></p><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية لأصحاب العمل بهدف الإبلاغ عن إصابات العمل وتقديم الدعم والرعاية الفورية دون الحاجة لمراجعة الجهة.​<span id=\"ms-rterangepaste-end\"></span>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "<div>توفير المستندات التالية عند الحاجة&#58;</div><div>-&#160;تقرير الجهة الحكومية التي باشرت الحادث.<br></div><div>- اثبات الحضور والانصراف لشهر الإصابة.&#160;</div><div>- عقد المشروع او عقد الترسية للمشاريع الحكومية.&#160;</div><div>-&#160;إثبات تكليف بأداء مهمة العمل.&#160;</div><div>-رسم تخطيطي لموقع الإصابة والوجهة (خط السير).&#160;</div><div>- تبليغ الوفاة&#160; / تقرير الوفاة .​</div><br>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/A4nVRiVJ5sQ?si=YodNo8YKWR960FaO%22",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/byuser/FAQ11",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ReportanOccupationalInjuriesARV2.pdf",
+  "Icon": "icon-InquireOrReportAWorkInjury",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "3/14/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "2/2/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 48,
+    "Title": "متابعة الطلبات",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-requestsFollowUp",
+    "IsNewService": false,
+    "RouterLink": "https://ameen.gosi.gov.sa/establishment-public/#/home/transactions/list/history",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Track_Transaction_for_Establishment",
+    "ShortDescription": "متابعة الطلبات أو المعاملات المقدمة للمؤسسة العامة للتأمينات الاجتماعية",
+    "TargetedRoleList": [
+     "3",
+     "1",
+     "5",
+     "4",
+     "6"
+    ]
+   }
+  ],
+  "ResponseTimeName": "يومي عمل",
+  "RouterLink": "https://www.gosi.gov.sa/ar/TaminatyBusinessLogin",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Report_an_Occupational_Injury",
+  "ServiceRequirements": "<span id=\"ms-rterangepaste-start\"></span>وجود تغطية أخطار مهنية للمشترك خلال وقت الإصابة .<br>",
+  "ShortDescription": "أبلغ عن إصابة عمل تعرض لها أحد المشتركين.",
+  "Steps": "<span id=\"ms-rterangepaste-start\"></span><div></div><div>​1- الضغط على &quot;ابدأ الخدمة&quot; وتسجيل الدخول.</div><div><div>2- اختيار المنشأة.</div><div>3- من القائمة الرئيسية، الدخول على خدمات الأخطار المهنية ثم اختيار الإبلاغ عن أخطار مهنية.</div><div>4- اختيار نوع البلاغ&#58; إصابة، ثم إدخال رقم الهوية الوطنية/الإقامة أو رقم الحدود أو الجواز أو الهوية الخليجية أو رقم المشترك.</div><div>5- الضغط على أيقونة بدء الخدمة وإدخال بيانات الإصابة وتفاصيلها ومكان وقوع الإصابة، ثم إدخال بيانات الاتصال.</div><div>6- إرفاق المستندات المطلوبة وتقديم الطلب.</div><div>7 - يمكنك الاطلاع على قائمة المستشفيات المعتمدة من قبل شركة الطرف الثالث (TCS) عبر الرابط التالي&#58;</div><div>https&#58;//tcs-ksa.net/gosiproviders.aspx</div><div><br></div><div>ستصلك رسالة نصية تتضمن رقم الطلب، ويمكنك متابعة الطلب من&#160;<a href=\"https&#58;//www.gosi.gov.sa/ar/TaminatyBusinessLogin\">هنا​</a>​&#160;​<br></div><br></div><span id=\"ms-rterangepaste-end\"></span>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "أصحاب العمل",
+    "DisplayTitle": "أصحاب العمل - التأمينات",
+    "Icon": "icon-man1"
+   },
+   {
+    "Created": null,
+    "ID": 6,
+    "Title": "الأخطار المهنية",
+    "DisplayTitle": "الأخطار المهنية",
+    "Icon": ""
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ReportanOccupationalInjuriesARV2.pdf"
+ },
+ "LastPublishedDate": "2026/12/24 06:23:32 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

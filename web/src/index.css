@@ -1,0 +1,237 @@
+@import "tailwindcss";
+
+/* ───────────────────────────────────────────────────────────────────────
+   Taken from GOSI's own site (gosi.gov.sa, December 2026): midnight and
+   navy, four service colours, flat tinted panels, square-shouldered green
+   buttons, and the chevron of the logo. Its typeface is licensed (Ping), so
+   this uses IBM Plex Sans Arabic, the nearest free one. See DESIGN.md.
+   ─────────────────────────────────────────────────────────────────────── */
+
+@font-face { font-family: "Plex Arabic"; font-weight: 400; font-display: swap; src: url("/app/fonts/plex-arabic-arabic-400.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+8A0-8FF, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Plex Arabic"; font-weight: 500; font-display: swap; src: url("/app/fonts/plex-arabic-arabic-500.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+8A0-8FF, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Plex Arabic"; font-weight: 600 700; font-display: swap; src: url("/app/fonts/plex-arabic-arabic-600.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+8A0-8FF, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Plex Arabic"; font-weight: 400; font-display: swap; src: url("/app/fonts/plex-arabic-latin-400.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Plex Arabic"; font-weight: 500; font-display: swap; src: url("/app/fonts/plex-arabic-latin-500.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Plex Arabic"; font-weight: 600 700; font-display: swap; src: url("/app/fonts/plex-arabic-latin-600.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212; }
+
+@theme {
+  --color-midnight: #00122d;
+  --color-navy: #00004e;
+  --color-green: #00bf00;
+  --color-blue: #0064ff;
+  --color-lavender: #a37dfc;
+  --color-silver: #bfbfd3;
+
+  /* These follow the theme (below). */
+  --color-canvas: var(--canvas);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-mark: var(--mark);
+  --color-link: var(--link);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+
+  --font-sans: "Plex Arabic", "Segoe UI", system-ui, sans-serif;
+  --spacing-19: 4.75rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ─── Themes ───────────────────────────────────────────────────────────── */
+
+:root {
+  color-scheme: dark;
+  --canvas: #00122d;
+  --panel: #14253f;
+  --panel-2: #22374f;
+  --ink: #ffffff;
+  --soft: #c3cddb;
+  --line: rgb(255 255 255 / 0.16);
+  --mark: #00bf00;
+  --link: #81e791;
+  --warn: #ffc65c;
+  --bad: #ff9aa6;
+  --bar: #00122d;
+  --foot: #1c3048;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --canvas: #ffffff;
+  --panel: #f3f4f5;
+  --panel-2: #e5e7ea;
+  --ink: #00004e;
+  --soft: #45476f;
+  --line: rgb(0 0 78 / 0.15);
+  --mark: #00a300;
+  --link: #00731c;
+  --warn: #855600;
+  --bad: #b81d33;
+  --bar: #ffffff;
+  --foot: #e5e7ea;
+}
+.for-light, :root[data-theme="light"] .for-dark { display: none; }
+:root[data-theme="light"] .for-light { display: block; }
+
+/* ─── Base ─────────────────────────────────────────────────────────────── */
+
+@layer base {
+  html, body, #root { min-height: 100%; }
+  #root { display: flex; min-height: 100dvh; flex-direction: column; }
+
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.7;
+    background-color: var(--canvas);
+    -webkit-font-smoothing: antialiased;
+  }
+  /* The glow behind GOSI's dark pages: green from one side, blue from the other. */
+  :root[data-theme="dark"] body {
+    background-image:
+      radial-gradient(60rem 46rem at -8% 88%, rgb(0 191 0 / 0.3), transparent 70%),
+      radial-gradient(56rem 44rem at 106% 62%, rgb(0 100 255 / 0.28), transparent 70%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3 { text-wrap: balance; line-height: 1.4; }
+  p { text-wrap: pretty; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  .ltr { direction: ltr; unicode-bidi: isolate; }
+  .tabular { font-variant-numeric: tabular-nums; }
+
+  :focus-visible { outline: 3px solid var(--color-blue); outline-offset: 3px; }
+  :root[data-theme="dark"] :focus-visible { outline-color: #7fb1ff; }
+  ::selection { background: var(--color-green); color: var(--color-navy); }
+  * { scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+}
+
+/* ─── Components ───────────────────────────────────────────────────────── */
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1296px] px-4 sm:px-8; }
+  .panel { @apply rounded-[20px] bg-panel; }
+
+  .site-header { position: sticky; top: 0; z-index: 30; background: var(--bar); border-bottom: 1px solid var(--line); }
+  .site-footer { margin-top: auto; background: var(--foot); }
+  .nabeh img { filter: var(--nabeh, invert(1)); }
+  :root[data-theme="light"] .nabeh { --nabeh: none; }
+
+  /* GOSI marks the current page with a thick green rule under the word. */
+  .nav-link { @apply relative whitespace-nowrap py-2; }
+  .nav-link::after { content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 4px; background: var(--color-green); transform: scaleX(0); transform-origin: right; transition: transform 0.35s var(--ease-out); }
+  .nav-link:hover::after, .nav-link[aria-current]::after { transform: none; }
+
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2.5 rounded-lg bg-green px-7 text-[17px] font-semibold text-navy transition-colors hover:bg-[#33cc33] active:bg-[#00a800] disabled:opacity-60; }
+  .btn-line { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-green px-5 text-[15px] font-semibold text-ink transition-colors hover:bg-green hover:text-navy; }
+  .btn-end { @apply inline-flex min-h-12 items-center justify-center gap-2.5 rounded-lg bg-[#c9203a] px-6 text-[17px] font-semibold text-white transition-colors hover:bg-[#b01730]; }
+  .icon-btn { @apply grid h-11 w-10 place-items-center rounded-full text-ink transition-colors hover:bg-panel-2 sm:w-11; }
+
+  /* GOSI's "read more": an underlined phrase and a green arrow. */
+  .more { @apply inline-flex items-center gap-2 text-[15px] font-semibold text-ink; }
+  .more > :first-child { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 6px; }
+  .more svg { color: var(--mark); transition: transform 0.35s var(--ease-out); }
+  .more:hover svg { transform: translateX(-5px); }
+
+  .theme-switch { @apply flex h-9 items-center gap-0.5 rounded-full bg-panel-2 p-[3px]; }
+  .theme-switch span { @apply grid size-[30px] place-items-center rounded-full; }
+  @media (max-width: 639px) { .theme-switch span:not([data-on]) { display: none; } }
+  @media (max-width: 349px) { .theme-switch { display: none; } }
+  .theme-switch span[data-on] { background: var(--color-green); color: var(--color-navy); }
+
+  /* The blue band GOSI heads a list with. */
+  .band { @apply flex flex-wrap items-center justify-between gap-x-8 gap-y-2 rounded-t-[20px] bg-blue px-6 py-4 text-white sm:px-9; }
+
+  .field-label { @apply text-[14px] text-soft; }
+  .select { @apply mt-2 min-h-12 w-full rounded-lg border border-line bg-canvas px-3 text-[15px] text-ink; }
+}
+
+/* ─── The call panel ───────────────────────────────────────────────────── */
+
+.stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; align-items: center; overflow: hidden; padding: 1.75rem 1.5rem; }
+.stage-words { min-width: 0; }
+@media (min-width: 900px) {
+  .stage { grid-template-columns: minmax(0, 1fr) min(41vw, 33rem); column-gap: 9.5rem; min-height: 20.5rem; padding: 2.25rem 2.75rem 2.25rem 1.75rem; }
+}
+/* What is being said, large enough for a room. Long lines keep their newest words in view. */
+.caption { display: flex; flex-direction: column-reverse; overflow: hidden; height: 4.8em; font-size: clamp(1.25rem, 2vw, 1.7rem); line-height: 1.6; font-weight: 500; }
+.caption > p { margin-bottom: auto; }
+
+.field { display: block; width: 100%; overflow: visible; }
+.field path { transform-box: fill-box; transform-origin: center; }
+.field-small { fill: var(--tone); transform: scaleX(var(--dir)); transition: transform 0.6s var(--ease-out), fill 0.4s, opacity 0.4s; transition-delay: calc(var(--step) * 45ms), 0s, 0s; }
+.field-big { fill: var(--color-blue); transition: fill 0.4s, opacity 0.4s; }
+.field-echo { fill: var(--color-green); opacity: 0; }
+
+/* Ringing, then thinking: a wave runs through the chevrons to the arrow. */
+.field:is([data-state="connecting"], [data-state="processing"]) .field-small { transform: none; animation: pass 1.15s calc(var(--step) * 0.15s) var(--ease-out) infinite; }
+.field[data-state="processing"] .field-small { fill: var(--color-lavender); }
+@keyframes pass { 0%, 100% { opacity: 0.28; } 35% { opacity: 1; } }
+
+/* The caller: every chevron faces the arrow and follows the microphone. */
+.field:is([data-state="listening"], [data-state="user-speaking"]) .field-small { fill: var(--color-blue); }
+.field[data-state="listening"] .field-small { transform: scale(calc(0.62 + var(--level) * 0.45)); opacity: 0.75; }
+.field[data-state="user-speaking"] .field-small { transform: scale(calc(0.58 + var(--level) * 0.75)); transition-duration: 0.07s, 0.3s, 0.3s; transition-delay: 0s; }
+.field:is([data-state="listening"], [data-state="user-speaking"]) .field-big { fill: var(--color-green); }
+.field[data-muted] .field-small { opacity: 0.2; transform: scale(0.5); }
+
+/* The assistant: the arrow turns green and echoes towards the words. */
+.field[data-state="ai-speaking"] .field-small { fill: var(--color-green); transform: scale(0.5); opacity: 0.3; }
+.field[data-state="ai-speaking"] .field-big { fill: var(--color-green); transform: scale(calc(0.94 + var(--ai-audio-level, 0) * 0.08)); }
+.field[data-state="ai-speaking"] .field-echo { opacity: calc((var(--ai-audio-level, 0) - 0.12 * var(--n)) * (0.95 - 0.28 * var(--n))); transform: scale(calc(1 - 0.12 * var(--n))); }
+.field:is([data-state="ended"], [data-state="error"]) :is(.field-small, .field-big) { opacity: 0.45; }
+
+/* ─── Topic cards ──────────────────────────────────────────────────────── */
+
+.tone-green { background: var(--color-green); color: var(--color-navy); }
+.tone-blue { background: var(--color-blue); color: #fff; }
+.tone-lavender { background: var(--color-lavender); color: var(--color-navy); }
+.tone-silver { background: var(--color-silver); color: var(--color-navy); }
+
+.topics { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; }
+.topic { position: relative; overflow: hidden; border-radius: 14px; min-height: 6.5rem; }
+.topic-head { position: absolute; inset: 0; z-index: 2; display: flex; width: 100%; align-items: flex-start; justify-content: space-between; gap: 1rem; padding: 1.25rem 1.4rem; text-align: start; }
+.topic-title { max-width: 13rem; }
+.topic-head:focus-visible { outline-offset: -6px; }
+.topic[data-open] .topic-head { inset-block-end: auto; }
+.topic-photo { position: absolute; bottom: 0; left: 0; height: 100%; width: auto; max-width: none; pointer-events: none; transition: transform 0.6s var(--ease-out), height 0.6s var(--ease-out); }
+.topic:not([data-open]):hover .topic-photo { transform: scale(1.04); transform-origin: bottom left; }
+.topic-body { position: relative; z-index: 1; padding: 4.75rem 1.4rem 1.25rem; }
+.topic-body li { border-top: 1px solid color-mix(in srgb, currentColor 28%, transparent); padding-block: 0.5rem; }
+.topic-chevron { transition: transform 0.45s var(--ease-out); }
+.topic[data-open] .topic-chevron { transform: rotate(-90deg); }
+@media (max-width: 899px) {
+  .topic-head { padding-inline-end: 8.5rem; }
+  .topic .topic-chevron { position: absolute; left: 1.1rem; top: 1.4rem; }
+  .topic-photo { left: 2.75rem; height: 6.2rem; bottom: auto; top: 0.3rem; }
+  .topic[data-open] .topic-photo { display: none; }
+}
+@media (min-width: 900px) {
+  .topics { gap: 1.25rem; grid-template-columns: var(--cols); transition: grid-template-columns 0.6s var(--ease-out); }
+  .topic { height: 25rem; }
+  .topic-photo { height: 66%; left: 0; }
+  .topic.tone-lavender .topic-photo { height: 80%; } /* wide enough to hide where the photo ends */
+  /* One card open: its questions take the right, its person the rest. */
+  .topics:has([data-open]) .topic .topic-photo { height: 58%; }
+  .topic[data-open] .topic-photo { max-width: calc(100% - 20.5rem); object-fit: contain; object-position: left bottom; }
+  .topic-body { width: 20.25rem; padding: 5.25rem 1.75rem 1rem 0; }
+  .topic-head { padding: 1.6rem 1.75rem; }
+  .topic[data-open] .topic-title { max-width: none; }
+}
+
+/* The arrow-shaped panel from GOSI's pension-calculator banner. */
+.arrow-panel { background: var(--color-blue); color: #fff; }
+@media (min-width: 900px) { .arrow-panel { clip-path: polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%); padding-inline: 8.5rem 2rem !important; } }
+
+/* ─── Motion ───────────────────────────────────────────────────────────── */
+
+.enter { animation: enter 0.5s var(--ease-out) both; }
+@keyframes enter { from { opacity: 0; transform: translateX(14px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; transition-delay: 0s !important; }
+}

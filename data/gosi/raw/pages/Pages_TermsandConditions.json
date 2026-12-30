@@ -1,0 +1,19 @@
+{
+ "PageContent": "<ul><li><a href=\"https&#58;//www.gosi.gov.sa/ar/Pages/SocialMediaTerms\">شروط وأحكام استخدام&#160;وسائل التواصل الاجتماعي</a></li><li><a href=\"https&#58;//www.gosi.gov.sa/ar/Pages/ChatbotTerms\" style=\"font-size&#58;1rem;\">شروط وأحكام استخدام خدمة المحادثة الفورية</a></li><li><a href=\"https&#58;//www.gosi.gov.sa/ar/Pages/WhatsAppTerms\">شروط وأحكام استخدام تطبيقات المراسلات الفوري (&#160;WhatsApp )</a></li><li><a href=\"https&#58;//www.gosi.gov.sa/ar/Pages/VirtualvisitTerms\">شروط وأحكام استخدام خدمة الزيارة الافتراضية</a>&#160;</li><li><a href=\"https&#58;//www.gosi.gov.sa/ar/Pages/AppTerms\">شروط وأحكام استخدام&#160; موقع المؤسسة و تطبيقات الأجهزة الذكية</a></li><li><a href=\"https&#58;//www.gosi.gov.sa/ar/Pages/CallCenterTerms\" style=\"font-size&#58;1rem;\">شروط وأحكام&#160;مركز الاتصال (الهاتف المجاني)</a>&#160;</li><li><a href=\"https&#58;//www.gosi.gov.sa/ar/Pages/TaqdeerTerms\">شروط وأحكام برنامج تقدير</a><br></li></ul><a href=\"https&#58;//www.gosi.gov.sa/ar/Pages/AITerms.aspx\"><ul><li><span class=\"ms-rteFontSize-4\"><strong class=\"ms-rteFontSize-3\"><span lang=\"AR-SA\" dir=\"RTL\" style=\"font-family&#58;tahoma, sans-serif;color&#58;#00004e;\">إخلاء\r\nالمسؤولية عند استخدام خدمات الذكاء الاصطناعي</span></strong><strong></strong><br></span></li></ul></a><div><br></div>\r\n<div><br></div><p><br></p>",
+ "PageTitle": "الشروط والأحكام",
+ "CreatedDate": "2023-04-13 11:21:44 AM",
+ "ModifiedDate": "2026-12-15 12:03:30 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [],
+ "LastPublishedDate": "2026/12/15 12:03:30 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "Pages",
+  "pageName": "TermsandConditions"
+ }
+}

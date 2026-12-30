@@ -1,0 +1,205 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 38,
+  "Title": "رد الرصيد الدائن للمشترك الاختياري",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الخدمات الاستباقية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​​<br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<p><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، تتيح للمشترك الاختياري رد الرصيد الدائن المتعلق بمدد الاشتراك الاختيارية دون الحاجة لمراجعة الجهة​.​<span id=\"ms-rterangepaste-end\"></span></p>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "<span id=\"ms-rterangepaste-start\"></span><div><ol><li>​خطاب رسمي برد الرصيد الدائن.</li><li>كشف الحساب البنكي.<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br><br></li></ol></div>",
+  "ExplainerVideoLink": "#",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/ByUser/FAQ14",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/Voluntaryindividualcontributorcreditrefund%20.pdf",
+  "Icon": "icon-voluntaryIndividualContributorCreditRefund",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "2/25/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/21/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 35,
+    "Title": "تسجيل مشترك اختياري ",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-registerViceng",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "registerviceng",
+    "ServiceRating": [],
+    "ShortDescription": "سجل كمشترك اختياري في فرع المعاشات للسعوديين ",
+    "TargetedRoleList": [
+     "9"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 39,
+    "Title": "خدمة الغاء مدة اشتراك اختياري",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-cancelVoluntaryIndividualContributor",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Cancel__Voluntary_individual_contributor",
+    "ServiceRating": [],
+    "ShortDescription": "ألغِ مدة الاشتراك الاختيارية سواءً نشطة أو غير نشطة.",
+    "TargetedRoleList": [
+     "9"
+    ]
+   },
+   {
+    "Created": null,
+    "ID": 37,
+    "Title": "إنهاء مدة اشتراك اختياري (خدمة إيقاف مدة اشتراك اختياري)",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-terminateVoluntaryEngagement",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Terminate_Voluntary_Engagement",
+    "ServiceRating": [],
+    "ShortDescription": "قم بإنهاء مدة اشتراكك الاختياري النشطة",
+    "TargetedRoleList": [
+     "9"
+    ]
+   }
+  ],
+  "ResponseTimeName": "فوري",
+  "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Voluntary_individual_contributor_credit_refund_",
+  "ServiceRequirements": "<span id=\"ms-rterangepaste-start\"></span><div><ol dir=\"\" class=\"\" style=\"\"><li><span id=\"ms-rterangecursor-start\"></span>&#160;توفر رصيد دائن يغطي أكثر من اشتراك شهر واحد في حساب المشترك.</li><li>توفر ح​ساب IBAN نشط في ملف المشترك.<span id=\"ms-rterangecursor-end\"></span></li></ol><p></p><p><br></p></div>",
+  "ShortDescription": "اطلب رد الرصيد الدائن المتعلق بمدد الاشتراك الاختيارية.",
+  "Steps": "<p>1- الدخول على الخدمة بالضغط على &quot;ابدأ الخدمة&quot;.</p><p>2- اختيار الخدمات المالية</p><p>3- خدمة رد الرصيد الدائن للمشترك الاختياري</p><p>4- تحديد مبلغ الرصيد المطلوب استرداده</p><p>5- تقديم الطلب</p><p>6- ستصلك رسالة نصية تتضمن رقم الطلب، ويمكنك متابعة الطلب من&#160;<a href=\"https&#58;//taminaty.gosi.gov.sa/#/do-login\">هنا​​</a></p><div><span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></div>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 9,
+    "Title": "مشترك اختياري",
+    "DisplayTitle": "مشترك اختياري - التأمينات",
+    "Icon": "icon-male"
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/Voluntaryindividualcontributorcreditrefund%20.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

@@ -1,0 +1,164 @@
+{
+ "PageContent": "<p><span style=\"font-size&#58;1rem;\"></span>نحرص في&#160;التأمينات الاجتماعية على تعزيز الحماية التأمينية، وتقديم منتجات وخدمات تمنح عُملاءها مُستقبلًا مشرقاً.<strong class=\"ms-rteThemeForeColor-2-0\"><br></strong></p><p><strong class=\"ms-rteThemeForeColor-2-0\">برنامج تقدير</strong><strong class=\"ms-rteThemeForeColor-2-0\">&#58;</strong><br></p><p></p><div>لأنهم يستحقون التقدير؛ تأتي مبادرة تقدير كمبادرة وطنية مقدمة من التأمينات الاجتماعية للمتقاعدين والمستفيدين من القطاعين العام والخاص؛ لتقدير جهودهم وما بذوله من عطاء في خدمة الوطن، عبر منحهم خدمات ومزايا متنوعة في وفقًا لمسارات البرنامج وأهدافه.&#160;<br></div><p></p><p>تصفح&#160;<a href=\"https&#58;//www.tqr.sa/\">الموقع الإلكتروني</a>.</p><p><strong>برنامج مساكن</strong><strong>&#58;</strong></p><p></p><div>برنامج تمويلي تقدمه التأمينات الاجتماعية للمتقاعدين والمستفيدين المؤهلين من القطاعين العام&#160; والخاص، حيث صُمم خصيصًا؛ لزيادة نسبة تملك المواطنين لمساكنهم بتقديم العديد من المميزات الخاصة.<br></div><p></p><p>تصفح <a href=\"https&#58;//www.daraltamleek.com/ar/apply\">الموقع الإلكتروني</a>.<br></p><p><strong>برنامج النخبة</strong><strong>&#58;</strong></p><p>برنامج تدريبي تقدمه التأمينات الاجتماعية يهدف إلى تأهيل الكفاءات الواعدة من حديثي التخرج وتسريع عملية بناء المهارات عبر توفير مجموعة من البرامج والأساليب التدريبية المكثفة.</p><p><strong>برنامج اعتزاز</strong><strong>&#58;</strong><strong> </strong></p><p></p><p>برنامج يهدف إلى توعية المجتمع بدور منسوبي وزارة الدفاع وتضحياتهم للوطن، ويقدم منتجات وخدمات استثنائية لهم ولعائلاتهم ممن هم على رأس العمل والمتقاعدين وذوي الشهداء عبر شراكات مع القطاعين العام والخاص.</p><p>تصفح&#160;<a href=\"https&#58;//www.mod.gov.sa/Eatizaz\">الموقع الإلكتروني</a>.</p><p></p><p><strong>خدمة نيشان</strong><strong>&#58;</strong></p><p>خدمة متكاملة تقدمها التأمينات الاجتماعية للجهات الحكومية العسكرية لأتمتة إجراءات تسوية المعاشات التقاعدية للمتقاعدين العسكريين عبر قناة التكامل الحكومية.<br></p>",
+ "PageTitle": "البرامج والمبادرات",
+ "CreatedDate": "2022-12-21 10:08:33 AM",
+ "ModifiedDate": "2024-11-04 03:09:59 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2006,
+   "Title": "نبذه عامة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Overview"
+  },
+  {
+   "Created": null,
+   "ID": 2007,
+   "Title": "تاريخ المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/GosiHistory"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "مجلس الإدارة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/BoardOfDirectors"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "الهيكل التنظيمي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/OrganizationalChart"
+  },
+  {
+   "Created": null,
+   "ID": 2008,
+   "Title": "الإدارة التنفيذية",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/ExecutiveManagement"
+  },
+  {
+   "Created": null,
+   "ID": 2009,
+   "Title": "المشاركة الإلكترونية ",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/eparticipation"
+  },
+  {
+   "Created": null,
+   "ID": 2010,
+   "Title": "البرامج والمبادرات",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/AboutGOSI/initiatives"
+  },
+  {
+   "Created": null,
+   "ID": 2011,
+   "Title": "الأخبار والفعاليات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/NewsandEvents"
+  },
+  {
+   "Created": null,
+   "ID": 2012,
+   "Title": "السياسات والاستراتيجيات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Policiesandstrategies"
+  },
+  {
+   "Created": null,
+   "ID": 2013,
+   "Title": "سياسات المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Policies"
+  },
+  {
+   "Created": null,
+   "ID": 2014,
+   "Title": "استراتيجية المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 2015,
+   "Title": "الميزانية والمصروفات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/budget"
+  },
+  {
+   "Created": null,
+   "ID": 2016,
+   "Title": "المنافسات والمشتريات",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/purchases"
+  },
+  {
+   "Created": null,
+   "ID": 2017,
+   "Title": "شركاء المؤسسة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/partners"
+  },
+  {
+   "Created": null,
+   "ID": 2018,
+   "Title": "التنمية المستدامة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/SustainableDevelopment"
+  },
+  {
+   "Created": null,
+   "ID": 2019,
+   "Title": "شركاء القطاع الحكومي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Governmentsector"
+  },
+  {
+   "Created": null,
+   "ID": 2020,
+   "Title": "القطاع غير الربحي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Nonprofitsector"
+  },
+  {
+   "Created": null,
+   "ID": 2021,
+   "Title": "شركاء القطاع الخاص",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/AboutGOSI/Privatesector"
+  }
+ ],
+ "LastPublishedDate": "2024/11/04 03:09:59 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "AboutGOSI",
+  "pageName": "initiatives.aspx"
+ }
+}

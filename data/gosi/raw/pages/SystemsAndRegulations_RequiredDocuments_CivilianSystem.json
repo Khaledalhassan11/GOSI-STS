@@ -1,0 +1,60 @@
+{
+ "PageContent": "<p></p>",
+ "PageTitle": "المستندات المطلوبة",
+ "CreatedDate": "2022-07-25 11:52:44 AM",
+ "ModifiedDate": "2022-07-25 11:52:44 AM",
+ "PublishedDate": "",
+ "SiteNavigationList": [],
+ "SystemsList": [
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "نماذج خدمات نظام التأمينات",
+   "ContentList": [
+    {
+     "Created": null,
+     "ID": 61,
+     "Title": "النموذج الموحد لنظام مد الحماية التأمينية",
+     "Content": "<div><ul><li>يتم تعبئته في حال طلب المشترك لأي خدمة تخص نظام مد الحماية التأمينية، اضغط <a href=\"https://cmsgosi.gosi.gov.sa///SystemsAndRegulations/RequiredDocuments/Documents/form109-1.pdf\">هنا</a> للتحميل</li><li>يتم تعبئته في حال طلب المنشأة الخليجية ال<span id=\"ms-rterangepaste-start\"></span>خاضعة لنظام مد الحماية التأمينية في أحد&#160;دول مجلس التعاون الدخول للخدمات الإلكترونية، اضغط <a href=\"https://cmsgosi.gosi.gov.sa///SystemsAndRegulations/RequiredDocuments/Documents/es002025.pdf\">هنا&#160;<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span></a>للتحميل</li></ul></div><div><div><br><br></div><br></div><div><span id=\"ms-rterangepaste-start\"></span><span id=\"ms-rterangepaste-end\"></span><br><br><br><br></div>"
+    },
+    {
+     "Created": null,
+     "ID": 63,
+     "Title": "نموذج بيان متغيرات الأجور للعاملين السعوديين بدول مجلس التعاون",
+     "Content": "<span lang=\"AR-SA\" dir=\"RTL\" style=\"font-size&#58;16.0pt;font-family&#58;&quot;sakkal majalla&quot;;\">نموذج بيان متغيرات الأجور للعاملين السعوديين بدول مجلس التعاون</span><span id=\"ms-rterangepaste-start\"></span><span style=\"font-family&#58;&quot;din next lt arabic&quot;;font-size&#58;15px;background-color&#58;rgb(248, 248, 248);\"></span><span id=\"ms-rterangepaste-start\"></span>&#160;اضغط&#160; <a href=\"https://cmsgosi.gosi.gov.sa///SystemsAndRegulations/RequiredDocuments/Documents/WageVariablesDataForSaudiWorkersInGCCAR.pdf\" style=\"text-decoration-line&#58;underline;\">هنا</a>&#160;للتحميل<br><div><span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br></div>"
+    }
+   ],
+   "Icon": "user",
+   "LastPublishedDate": "2026/12/10 06:47:52 AM"
+  },
+  {
+   "Created": null,
+   "ID": 4,
+   "Title": "نماذج خدمات لأنظمة التقاعد المدني و العسكري",
+   "ContentList": [
+    {
+     "Created": null,
+     "ID": 62,
+     "Title": "النموذج الموحد لنظام مد الحماية التأمينية",
+     "Content": "<ul><li>يتم تعبئته في حال طلب المشترك لأي خدمة تخص نظام مد الحماية التأمينية، اضغط&#160;<a href=\"https://cmsgosi.gosi.gov.sa///SystemsAndRegulations/RequiredDocuments/Documents/form109-1.pdf\">هنا</a>&#160;للتحميل</li><li>يتم تعبئته في حال طلب المنشأة الخليجية الخاضعة لنظام مد الحماية التأمينية في أحد&#160;دول مجلس التعاون&#160;الدخول للخدمات الإلكترونية، اضغط&#160;<a href=\"https://cmsgosi.gosi.gov.sa///SystemsAndRegulations/RequiredDocuments/Documents/es002025.pdf\">هنا&#160;<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span></a>للتحميل</li></ul><span id=\"ms-rterangepaste-start\"></span><div><div><div><br><br></div><br><br><br></div></div>"
+    },
+    {
+     "Created": null,
+     "ID": 64,
+     "Title": "نموذج بيان متغيرات الأجور للعاملين السعوديين بدول مجلس التعاون",
+     "Content": "<span lang=\"AR-SA\" dir=\"RTL\" style=\"font-size&#58;16pt;font-family&#58;&quot;sakkal majalla&quot;;\"></span><span id=\"ms-rterangepaste-start\"></span><span lang=\"AR-SA\" dir=\"RTL\" style=\"font-size&#58;16pt;font-family&#58;&quot;sakkal majalla&quot;;\">نموذج بيان متغيرات الأجور للعاملين السعوديين بدول مجلس التعاون</span><span></span><span style=\"font-family&#58;&quot;din next lt arabic&quot;;font-size&#58;15px;background-color&#58;rgb(248, 248, 248);\"></span><span></span>&#160;اضغط&#160; <a href=\"https://cmsgosi.gosi.gov.sa///SystemsAndRegulations/RequiredDocuments/Documents/WageVariablesDataForSaudiWorkersInGCCAR.pdf\">هنا</a>&#160;للتحميل&#160;"
+    }
+   ],
+   "Icon": "user",
+   "LastPublishedDate": "2026/12/10 06:47:52 AM"
+  }
+ ],
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetSiteContent",
+  "parentSiteUrl": "SystemsAndRegulations/RequiredDocuments",
+  "siteUrl": "CivilianSystem"
+ }
+}

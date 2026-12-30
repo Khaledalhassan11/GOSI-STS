@@ -1,0 +1,142 @@
+{
+ "BannerList": [
+  {
+   "Created": null,
+   "ID": 225,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/SanedFAQWeb.jpg",
+   "IsForMobile": false,
+   "Link": "https://www.gosi.gov.sa/ContactUs/Faq/BySubject/FAQ110"
+  },
+  {
+   "Created": null,
+   "ID": 226,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/SanedFAQMobile.jpg",
+   "IsForMobile": true,
+   "Link": "https://www.gosi.gov.sa/ContactUs/Faq/BySubject/FAQ110"
+  },
+  {
+   "Created": null,
+   "ID": 209,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/ArPensionMobile.jpg",
+   "IsForMobile": true,
+   "Link": "https://beta.gosi.gov.sa/ar/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 213,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/ARpensionWeb.jpg",
+   "IsForMobile": false,
+   "Link": "https://beta.gosi.gov.sa/ar/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 203,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/ARSavingMobile.jpg",
+   "IsForMobile": true,
+   "Link": "https://beta.gosi.gov.sa/ar/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 210,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/ArSavingweb.jpg",
+   "IsForMobile": false,
+   "Link": "https://beta.gosi.gov.sa/ar/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 199,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/ArECOMobile.jpg",
+   "IsForMobile": true,
+   "Link": "https://beta.gosi.gov.sa/ar/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 206,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/ARwellbeingWeb.jpg",
+   "IsForMobile": false,
+   "Link": "https://beta.gosi.gov.sa/ar/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 208,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/ARecoWeb.jpg",
+   "IsForMobile": false,
+   "Link": "https://beta.gosi.gov.sa/ar/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 211,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/ArwellbeingMobile.jpg",
+   "IsForMobile": true,
+   "Link": "https://beta.gosi.gov.sa/ar/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 184,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/CareerWeb.jpg",
+   "IsForMobile": false,
+   "Link": "https://beta.gosi.gov.sa/ar/strategy"
+  },
+  {
+   "Created": null,
+   "ID": 207,
+   "Title": "",
+   "Description": "",
+   "DisplayOrder": 0,
+   "DisplayTitle": "",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa//BannerList/ARcareerMobile.jpg",
+   "IsForMobile": true,
+   "Link": "https://beta.gosi.gov.sa/ar/strategy"
+  }
+ ],
+ "LastPublishedDate": "2026/12/23 10:41:23 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

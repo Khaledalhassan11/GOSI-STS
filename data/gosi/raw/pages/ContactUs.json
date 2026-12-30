@@ -1,0 +1,36 @@
+{
+ "PageContent": "<span data-teams=\"true\"><p><span style=\"font-size&#58;inherit;\">العنوان&#58;</span></p><p><span style=\"font-size&#58;1rem;\">الوزارات، مدينة الرياض 12622، المملكة العربية السعودية</span></p><p>للوصول إلى &#160;مركز تفاعل المستفيدين (آمر) &#160;<a aria-label=\"ارتباط اضغط هنا\" href=\"https&#58;//www.my.gov.sa/ar/services/user-new-complaint?highlight\" rel=\"noreferrer noopener\" target=\"_blank\" class=\"fui-Link ___pwnw9b0 f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 fes3tcz f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn\" title=\"https&#58;//www.my.gov.sa/ar/services/user-new-complaint?highlight\">اضغط&#160;هنا</a></p><p>للوصول إلى هيئة مكافحة الفساد&#160; <a aria-label=\"ارتباط اضغط هنا\" href=\"https&#58;//nazaha.gov.sa/\" rel=\"noreferrer noopener\" target=\"_blank\" class=\"fui-Link ___pwnw9b0 f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 fes3tcz f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn\" title=\"https&#58;//nazaha.gov.sa/\">اضغط هنا</a></p><p>للوصول إلى سياسة التعامل مع الشكاوى ورضا العملاء <a aria-label=\"ارتباط اضغط هنا\" href=\"https&#58;//www.gosi.gov.sa/ar/Pages/CHACSPolicy\" rel=\"noreferrer noopener\" target=\"_blank\" class=\"fui-Link ___pwnw9b0 f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 fes3tcz f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn\" title=\"https&#58;//www.gosi.gov.sa/ar/pages/chacspolicy\">اضغط هنا</a></p></span><p><br></p>",
+ "PageTitle": "اتصل بنا",
+ "CreatedDate": "2022-07-25 11:30:47 AM",
+ "ModifiedDate": "2026-06-10 01:22:48 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "أدلة الاستخدام",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/ContactUs/UsersGuides"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "الأسئلة الشائعة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/ContactUs/Faq"
+  }
+ ],
+ "LastPublishedDate": "2026/06/10 01:22:48 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "ContactUs",
+  "pageName": "default"
+ }
+}

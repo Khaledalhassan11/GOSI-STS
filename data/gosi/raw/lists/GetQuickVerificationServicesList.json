@@ -1,0 +1,48 @@
+{
+ "QuickVerificationServicesList": [
+  {
+   "Created": null,
+   "ID": 1,
+   "Title": "شهادة إلكترونية",
+   "Icon": "icon-certificate",
+   "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Verify_e-Certificate",
+   "RouterLinkTitle": "إستعلام",
+   "ShortDescription": "تحقق من صحة الشهادة وصلاحيتها الصادرة بطلبك سواءً كنت مشتركًا أو مستفيدًا"
+  },
+  {
+   "Created": null,
+   "ID": 2,
+   "Title": "الحالة الوظيفية",
+   "Icon": "icon-briefcase",
+   "RouterLink": "/IndividualsServices/ServiceDetails/CheckEmploymentStatus",
+   "RouterLinkTitle": "إستعلام",
+   "ShortDescription": "تحقق من الحالة الوظيفية وحالة الاشتراك في التأمينات الاجتماعية"
+  },
+  {
+   "Created": null,
+   "ID": 3,
+   "Title": "أهلية ساند",
+   "Icon": "icon-user-circle",
+   "RouterLink": "https://www.gosi.gov.sa/ar/CheckSanedEligibility",
+   "RouterLinkTitle": "إستعلام",
+   "ShortDescription": "تحقق من أهليتك لنظام ساند"
+  },
+  {
+   "Created": null,
+   "ID": 4,
+   "Title": "مستحقات تأمينية",
+   "Icon": "icon-hand-coins",
+   "RouterLink": "https://www.gosi.gov.sa/ar/CheckInsuranceDues",
+   "RouterLinkTitle": "إستعلام",
+   "ShortDescription": "تحقق من وجود مستحقات تأمينية لم تصرف من التأمينات الاجتماعية"
+  }
+ ],
+ "DisplayTitle": "التحقق السريع",
+ "ItemsCount": 4,
+ "LastPublishedDate": "2026/12/10 07:09:02 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

@@ -1,0 +1,44 @@
+{
+ "PageContent": "<p>استشعارًا من التأمينات الاجتماعية بأهمية الشفافية وتعزيزاً لمبدأ المشاركة ورفع مستوى المعرفة للمستخدمين كافة؛ أتاحت التأمينات الاجتماعية بياناتها وإحصاءاتها الخاصة عبر توفير منصة للتقارير الإحصائية السنوية، والنشرات الدورية، ومؤشرات أداء، إذ تهدف هذه البيانات إلى إيضاح عمل التأمينات الاجتماعية للأفراد، ودعم المجالات البحثية والعلمية والأكاديمية.<br></p>",
+ "PageTitle": "الصفحة الرئيسية",
+ "CreatedDate": "2022-07-25 11:30:24 AM",
+ "ModifiedDate": "2024-09-08 01:36:02 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2001,
+   "Title": "البيانات المفتوحة",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/StatisticsAndData/OpenedData"
+  },
+  {
+   "Created": null,
+   "ID": 2002,
+   "Title": "التقرير الاحصائي السنوي",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/StatisticsAndData/AnnualReport"
+  },
+  {
+   "Created": null,
+   "ID": 2003,
+   "Title": "النشرات الاحصائية",
+   "ChildSiteNavigation": [],
+   "IsActive": false,
+   "RouterLink": "/StatisticsAndData/StatisticLetters"
+  }
+ ],
+ "LastPublishedDate": "2024/09/08 01:36:02 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "StatisticsAndData",
+  "pageName": "default"
+ }
+}

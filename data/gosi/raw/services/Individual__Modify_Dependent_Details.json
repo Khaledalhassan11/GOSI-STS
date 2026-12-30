@@ -1,0 +1,213 @@
+{
+ "ServiceDetails": {
+  "Created": null,
+  "ID": 59,
+  "Title": "إضافة/تعديل حالة معال",
+  "AgreementUrl": "https://gosi.gov.sa/ar/Pages/SLA",
+  "AttentionMessage": "",
+  "ChannelList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "البوابة الإلكترونية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 5,
+    "Title": "الزيارة الافتراضية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   },
+   {
+    "Created": null,
+    "ID": 3,
+    "Title": "تطبيق عملاء نظام التأمينات الاجتماعية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 3,
+     "Title": "تطبيق GOSI",
+     "AppGalleryLink": "#",
+     "AppleDownload": "6.5M",
+     "AppleStoreLink": "https://apps.apple.com/sa/app/id6467094116",
+     "Description": "الآن كافة خدماتك في تطبيق واحد ! يأتي التطبيق الرسمي للمؤسسة العامة للتأمينات الاجتماعية ليمنح جميع العملاء فرصة الاستفادة من الخدمات الإلكترونية باللغة العربية والإنجليزية ",
+     "GoogleDownload": "3.0M",
+     "GooglePlayLink": "https://play.google.com/store/apps/details?id=sa.gov.gosi.taminaty",
+     "HuaweiDownload": "400K",
+     "Icon": "mobile-animated-victor-mobile-view.svg"
+    }
+   },
+   {
+    "Created": null,
+    "ID": 7,
+    "Title": "الخدمات الاستباقية",
+    "MobileApp": {
+     "Created": null,
+     "ID": 0,
+     "Title": null,
+     "AppGalleryLink": null,
+     "AppleDownload": null,
+     "AppleStoreLink": null,
+     "Description": null,
+     "GoogleDownload": null,
+     "GooglePlayLink": null,
+     "HuaweiDownload": null,
+     "Icon": null
+    }
+   }
+  ],
+  "CostList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "مجانية"
+   }
+  ],
+  "CustomerService": "<span id=\"ms-rterangepaste-start\"></span><p>من&#160;داخل&#160;المملكة&#58;</p><p><a href=\"http&#58;//tel&#58;199044/\">199044​</a><br></p><p>&#160;من خارج المملكة&#160;&#58;</p><p><a href=\"http&#58;//tel&#58;920014000/\">920014000</a>&#160;</p><p></p><div><div>ساعات العمل&#58;<br></div><div>الأحد - الخميس &#58; من 8 صباحًا حتى 8 مساءً​<br>​<br>​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><br><br></div></div><span id=\"ms-rterangepaste-end\"></span>",
+  "Description": "<p></p><span id=\"ms-rterangepaste-start\"></span>خدمة إلكترونية تقدمها التأمينات الاجتماعية، تتيح للمستفيد صاحب المعاش ممن لديه مدد اشتراك مسجلة قبل تاريخ 1/1/1422هـ، إضافة أو تعديل حالة المعالين عند حدوث أي تغيير في حالتهم دون الحاجة لمراجعة الجهة.​<span id=\"ms-rterangepaste-end\"></span>",
+  "DisplayAttention": false,
+  "DocumentsRequirments": "<ol dir=\"\" class=\"\" style=\"\"><li><strong><span id=\"ms-rterangecursor-start\"></span>إ</strong>رفاق مستند إثبات الدراسة للطالب المعال من 21 سنة إلى 26 سنة.</li><li>إرفاق مستند (الزواج - الطلاق - الترمل) للمعالة.</li><li>إرفاق شهادة التخرج أو طي القيد للمعال الابن الذي ترك الدراسة.</li><li>إرفاق التقارير الطبية للمعال العاجز.</li><li>إرفاق شهادة الوفاة للمعال المتوفي.<span id=\"ms-rterangecursor-end\"></span>​</li></ol>",
+  "ExplainerVideoLink": "https://www.youtube.com/embed/muBcH8Z5vSw?si=t9qGp3qwMIT3cAJu",
+  "FaqURL": "https://www.gosi.gov.sa/ContactUs/Faq/byuser/FAQ13",
+  "GeneralGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/ModifydependentdetailsAR.pdf",
+  "Icon": "icon-modifyDependentDetails",
+  "IsNewService": false,
+  "IsUnderMaintenance": false,
+  "LangugeList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "إنجليزي"
+   },
+   {
+    "Created": null,
+    "ID": 2,
+    "Title": "عربي"
+   }
+  ],
+  "LastUpdateDate": "2/25/2023 12:00:00 AM",
+  "MaintenanceMessage": "",
+  "MaintenanceTitle": "",
+  "PayList": [],
+  "ReleaseDate": "8/21/2022 12:00:00 AM",
+  "ReleatedServices": [
+   {
+    "Created": null,
+    "ID": 54,
+    "Title": "صرف مستحقات العجز غير المهني",
+    "AttentionMessage": "",
+    "DisplayAttention": false,
+    "DisplayOrder": 0,
+    "Icon": "icon-non-OccupationalDisabilityBenefit",
+    "IsNewService": false,
+    "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+    "SelectedCategory": [],
+    "SelectedChannel": [],
+    "ServiceID": "Non-Occupational_Disability_Benefit",
+    "ServiceRating": [],
+    "ShortDescription": "اطلب صرف مستحقات العجز غير المهني للمشتركين الخاضعين لفرع المعاشات.",
+    "TargetedRoleList": [
+     "12",
+     "16",
+     "15",
+     "8",
+     "21"
+    ]
+   }
+  ],
+  "ResponseTimeName": "يومي عمل",
+  "RouterLink": "https://www.gosi.gov.sa/GOSIOnline/Login?userType=individual&locale=ar_SA",
+  "SelectedCategoryList": [
+   {
+    "Created": null,
+    "ID": 1,
+    "Title": "التأمينات"
+   }
+  ],
+  "ServiceID": "Modify_Dependent_Details",
+  "ServiceRequirements": "<ol dir=\"\" class=\"\" style=\"\"><li><span id=\"ms-rterangecursor-start\"></span>إرفاق مستند إثبات الدراسة للطالب المعال من 21 سنة إلى 26 سنة.</li><li>إرفاق مستند (الزواج - الطلاق - الترمل) للمعالة.</li><li>إرفاق شهادة التخرج أو طي القيد للمعال الابن الذي ترك الدراسة.</li><li>إرفاق التقارير الطبية للمعال العاجز.</li><li>إرفاق شهادة الوفاة للمعال المتوفي.​​<span id=\"ms-rterangecursor-end\"></span></li></ol><p></p><span id=\"ms-rterangepaste-end\"></span><p><br></p><span id=\"ms-rterangepaste-start\"></span><p></p>",
+  "ShortDescription": "قدّم طلب لتعديل حالة المعال.",
+  "Steps": "<p></p><div>1- الدخول على الخدمة بالضغط على &quot;ابدأ الخدمة&quot;.</div><div>2- اختيار المنافع ثم النقر على المنفعة.</div><div>3-&#160; اختيار المعالين ثم النقر على &quot;إضافة / تعديل على المعالين&quot;</div><div>4- النقر على إضافة معال آخر أو علامة التعديل لتعديل معال.</div><div>5- تعبئة بيانات المعالين أو تعديلها.</div><div>6- الاطلاع على تفاصيل المنفعة ثم حفظ ومتابعة.</div><div>7- إرفاق المستندات المطلوبة والموافقة على الإقرار ثم تقديم الطلب.</div><div><br></div><div></div><span id=\"ms-rterangepaste-start\"></span><span data-teams=\"true\"><span class=\"fui-ChatMyMessage__body r1wkpnb0 ___18jnj66 f10pi13n ftqa4ok f2hkw1w f8hki3x ffh67wi f1bjia2o f1d2448m f1j6vpng f1ffjurs f987i1v f1pniga2 f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd fs1por5 f480a47 f4stah7 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 fzqqayd f1ozlkrg f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fo7qwa0 ffyari3 f16xkysk fxowb0n f11ghf3q f13aoclr flypziy f10kwr27 fquw1qa fftr39l f13lathq f15hsm81 f2ss68y ffb60jq f8nuap2 f13nk4fk f7jacry fq08z5q fd9af6s fr74w9q fcl9uv6 f1ml9s4u f1u6qqly f16wpxbl faim3u9 f6cs3qo f1ffqseq fd39nx6 f10gn8j9 fy3vz03 f1w9ws4k f1ddxkqj f1vkimdl fvuz61 f1nbc6gw\"><span dir=\"auto\" aria-label=\"ستصلك رسالة نصية تتضمن رقم الطلب, ويمكنك متابعة الطلب من  ارتباط هنا\" class=\"fui-Primitive ___13n0iud f1oy3dpc fqtknz5 fyvcxda\"><p><span style=\"font-size&#58;inherit;\">ستصلك رسالة نصية تتضمن رقم الطلب, ويمكنك متابعة الطلب من </span><a aria-label=\"ارتباط هنا\" href=\"https&#58;//taminaty.gosi.gov.sa/#/do-login\" rel=\"noreferrer noopener\" target=\"_blank\" class=\"fui-Link ___pwnw9b0 f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 fes3tcz f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn\" title=\"https&#58;//taminaty.gosi.gov.sa/#/do-login\">هنا</a><br></p></span></span><em></em></span>​<span id=\"ms-rterangecursor-start\"></span><span id=\"ms-rterangecursor-end\"></span><span id=\"ms-rterangepaste-end\"></span><p><br><br><br></p>",
+  "TargetedRoleList": [
+   {
+    "Created": null,
+    "ID": 12,
+    "Title": "الأخطار المهنية",
+    "DisplayTitle": "الأخطار المهنية - التأمينات",
+    "Icon": "icon-warning1"
+   },
+   {
+    "Created": null,
+    "ID": 16,
+    "Title": "ذوي الإعاقة",
+    "DisplayTitle": "ذوي الإعاقة - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 14,
+    "Title": "عائلة سجين",
+    "DisplayTitle": "عائلة سجين - التأمينات",
+    "Icon": "icon-network3"
+   },
+   {
+    "Created": null,
+    "ID": 15,
+    "Title": "كبار السن",
+    "DisplayTitle": "كبار السن - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 10,
+    "Title": "متقاعد",
+    "DisplayTitle": "متقاعد - الـتأمينات",
+    "Icon": "icon-man1"
+   },
+   {
+    "Created": null,
+    "ID": 21,
+    "Title": "الشباب",
+    "DisplayTitle": "الشباب - التأمينات",
+    "Icon": ""
+   },
+   {
+    "Created": null,
+    "ID": 19,
+    "Title": "النساء او المرأة",
+    "DisplayTitle": "النساء او المرأة - التأمينات",
+    "Icon": ""
+   }
+  ],
+  "UsageGuideLink": "https://cmsgosi.gosi.gov.sa/eServices/Documents/AddModifyDependentAR.pdf"
+ },
+ "LastPublishedDate": "2026/12/29 07:49:58 AM",
+ "SeoMetaDescription": "  اكتشف مجموعة واسعة من الخدمات التي تقدمها المؤسسة العامة للتأمينات الاجتماعية، بما في ذلك الفوائد والبرامج والخدمات الإلكترونية.",
+ "SeoKeywords": " خدمات التأمينات مزايا التأمين الاجتماعي خدمات المعاشات برامج التأمينات مطالبات التأمين خدمات السعودية   خدمات التأمينات الاجتماعية، فوائد التأمينات الاجتماعية، برامج التأمينات الاجتماعية، خدمات التأمين الإلكتروني، تفاصيل خدمات التأمينات الاجتماعية، مزايا",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

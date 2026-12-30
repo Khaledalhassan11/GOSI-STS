@@ -1,0 +1,96 @@
+{
+ "SystemsBooksList": [
+  {
+   "Created": null,
+   "ID": 31,
+   "Title": "كتيب أصحاب العمل",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard14.jpg",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/Employer.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 30,
+   "Title": "كتيب التقاعد",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard12.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/bookPensionV14.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 29,
+   "Title": "كتيب المستحقين والمنتفعين في أنظمة التأمين الاجتماعي",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard10.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/Abookforeligibleandbeneficiariesinsocialinsurance.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 20,
+   "Title": "كتيب نظام التأمينات الاجتماعية",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard1.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/SocialInsuranceSystem142102.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 21,
+   "Title": "كتيب اللوائح التنفيذية لنظام التأمينات الاجتماعية",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard2.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/ImplementingRegulationsoftheBenefitsTransferSystem2.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 22,
+   "Title": "كتيب نظام التأمين ضد التعطل عن العمل",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard3.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/UnemploymentInsuranceSystem202.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 23,
+   "Title": "اللوائح التنفيذية لنظام التعطل عن العمل",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard4.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/ImplementingRegulationsoftheUnemploymentInsuranceSystem.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 24,
+   "Title": "نظام التقاعد المدني",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard5.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/CivilRetirementSystem2.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 25,
+   "Title": "نظام التقاعد العسكري",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard6.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/ArmedForcesPensionScheme1.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 26,
+   "Title": "نظام تبادل منافع",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard7.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/BenefitsTransferSystem.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 27,
+   "Title": "نظام مد الحماية المدني",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard8.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/UnifiedLawForExtensionOfInsuranceCoverageToGCCCivil.pdf"
+  },
+  {
+   "Created": null,
+   "ID": 28,
+   "Title": "نظام مد الحماية العسكري",
+   "ImageUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/BooksList/Artboard9.png",
+   "PdfUrl": "https://cmsgosi.gosi.gov.sa/SystemsAndRegulations/Books/Documents/UnifiedLawForExtensionOfInsuranceCoverageToGCCMilitary.pdf"
+  }
+ ],
+ "SiteNavigationList": [],
+ "DisplayTitle": "كتيبات الأنظمة",
+ "LastPublishedDate": "2026/12/10 06:47:53 AM",
+ "SeoMetaDescription": null,
+ "SeoKeywords": null,
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": []
+}

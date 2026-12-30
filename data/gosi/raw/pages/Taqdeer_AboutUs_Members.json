@@ -1,0 +1,28 @@
+{
+ "PageContent": "<p></p><div><strong>المتقاعدون&#58; </strong>جميع المتقاعدون والمتقاعدات في القطاعين العام والخاص.</div><div><br></div><div><strong>المستفيدون&#58; </strong>الزوجة والأبناء، المستحقون من المتقاعدين والمتقاعدات.<br></div><p><br></p>",
+ "PageTitle": "أعضاء تقدير ",
+ "CreatedDate": "2024-10-05 01:51:23 PM",
+ "ModifiedDate": "2024-10-05 05:09:35 PM",
+ "PublishedDate": "",
+ "SiteNavigationList": [
+  {
+   "Created": null,
+   "ID": 2001,
+   "Title": "أعضاء تقدير ",
+   "ChildSiteNavigation": [],
+   "IsActive": true,
+   "RouterLink": "/Taqdeer/AboutUs/Members"
+  }
+ ],
+ "LastPublishedDate": "2024/10/05 05:09:35 PM",
+ "SeoMetaDescription": "",
+ "SeoKeywords": "",
+ "ReturnCode": 0,
+ "Message": "",
+ "ControlValidations": [],
+ "_source": {
+  "endpoint": "GetPageContent",
+  "siteUrl": "Taqdeer/AboutUs",
+  "pageName": "Members"
+ }
+}
