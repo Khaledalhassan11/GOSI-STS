@@ -146,16 +146,17 @@ PERSONAS: dict[str, tuple[str, str]] = {
 # Wittify also announces "yazeed", which sounds female (about 210 Hz), and
 # "kadi", which nobody has listened to yet. Both are left out.
 _SPELLINGS = {"muhammad": "mohammed", "mohammad": "mohammed", "mohamed": "mohammed", "dana": "danah"}
-TTS_VOICE = _env("TTS_VOICE", "reem").lower()
+DEFAULT_VOICE = "muhannad"
+TTS_VOICE = _env("TTS_VOICE", DEFAULT_VOICE).lower()
 TTS_VOICE = _SPELLINGS.get(TTS_VOICE, TTS_VOICE)
 if TTS_VOICE not in PERSONAS:
-    TTS_VOICE = "reem"
+    TTS_VOICE = DEFAULT_VOICE
 TTS_VOICES = tuple(PERSONAS)
 
 
 def persona(voice: str) -> tuple[str, str]:
     """(agent name, grammatical gender) for a voice; the default voice's if unknown."""
-    return PERSONAS.get((voice or "").lower()) or PERSONAS.get(TTS_VOICE) or PERSONAS["reem"]
+    return PERSONAS.get((voice or "").lower()) or PERSONAS[TTS_VOICE]
 
 
 # ── Audio plumbing ───────────────────────────────────────────────────────

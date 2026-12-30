@@ -34,6 +34,6 @@ services:
       - key: APP_PASSCODE
         sync: false
 
-      # The agent introduces itself by this voice's name (محمد).
+      # The agent introduces itself by this voice's name (مهند).
       - key: TTS_VOICE
-        value: mohammed
+        value: muhannad
