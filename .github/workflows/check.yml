@@ -10,8 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: pip install -q -r requirements-gosi.txt -r demo/requirements.txt pytest==9.2.0 pytest-asyncio==1.5.0
       - run: python -m pytest -q
@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: docker build -q -t gosi .
       - name: It does not start on Render without a passcode
         run: |
@@ -57,7 +57,7 @@ jobs:
         run: |
           docker exec gosi python -c "
           import os, signal
-          for p in filter(str.isdigit, os.listdir('/proc')):
+          for p in set(filter(str.isdigit, os.listdir('/proc'))) - {str(os.getpid())}:
               try: line = open(f'/proc/{p}/cmdline').read()
               except OSError: continue
               if 'gosi.server' in line: os.kill(int(p), signal.SIGKILL)"
