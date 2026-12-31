@@ -87,6 +87,7 @@ _HALLUCINATIONS = (
     "ترجمة نانسي قنقر",
     "ترجمة",
     "اشترك في القناة",
+    "اشتركوا في القناة",
     "شكرا للمشاهدة",
     "شكرا لكم على المشاهدة",
     "شكرا على المشاهدة",
@@ -131,6 +132,9 @@ def repair(text: str) -> str:
     return text
 
 
+_HAMZA = str.maketrans("أإآ", "ااا")
+
+
 def looks_hallucinated(text: str, audio_seconds: float) -> bool:
     """True if `text` is probably Whisper filling in silence."""
     stripped = text.strip().strip(".،,!?؟").casefold()
@@ -139,8 +143,9 @@ def looks_hallucinated(text: str, audio_seconds: float) -> bool:
     if len(stripped) < _MIN_MEANINGFUL_CHARS:
         return stripped not in _SHORT_ANSWERS
 
+    stripped = stripped.translate(_HAMZA)
     for phrase in _HALLUCINATIONS:
-        folded = phrase.casefold()
+        folded = phrase.casefold().translate(_HAMZA)
         # An exact-ish match on a short utterance is the signature. A long
         # answer that merely contains "ترجمة" is left alone.
         if stripped == folded or (folded in stripped and len(stripped) < len(folded) + 12):

@@ -13,6 +13,7 @@ import asyncio
 import contextlib
 import json
 import logging
+import time
 import uuid
 from collections.abc import AsyncIterator
 from urllib.parse import urlsplit
@@ -30,6 +31,8 @@ logger = logging.getLogger(__name__)
 
 MAX_CHARS = 2000
 CONNECT_ATTEMPTS = 3
+OPEN_TIMEOUT_S = 6.0
+DOWN_FOR_S = 10.0  # after no answer at all, how long lines fail at once instead of each waiting again
 _RATIO = config.TTS_NATIVE_SAMPLE_RATE // config.OUTPUT_SAMPLE_RATE  # 48k -> 16k
 _TAPS = firwin(63, 7200, fs=config.TTS_NATIVE_SAMPLE_RATE).astype(np.float64)
 
@@ -75,6 +78,7 @@ class WittifyTTS:
         self._lock = asyncio.Lock()
         self._abandoned: set[str] = set()
         self._offered: tuple[str, ...] = ()
+        self._unanswered_at: float | None = None
 
     async def connect(self) -> None:
         """Open the socket ahead of the first line, so the caller does not wait for it."""
@@ -92,6 +96,9 @@ class WittifyTTS:
             return self._ws
         self._ws = None
         self._abandoned.clear()
+        silent = f"{'The Wittify gateway' if _through_gateway() else 'Wittify'} does not answer (timed out)."
+        if self._unanswered_at is not None and time.monotonic() - self._unanswered_at < DOWN_FOR_S:
+            raise TTSError(silent)
         key = config.require("WITTIFY_TTS_API_KEY", config.WITTIFY_TTS_API_KEY)
         headers = {"X-API-Key": key}
         if config.WITTIFY_GATEWAY_TOKEN and _through_gateway():
@@ -105,7 +112,7 @@ class WittifyTTS:
                     additional_headers=headers,
                     user_agent_header=config.USER_AGENT,
                     max_size=None,
-                    open_timeout=10,
+                    open_timeout=OPEN_TIMEOUT_S,
                     ping_interval=20,
                 )
                 hello = json.loads(await asyncio.wait_for(ws.recv(), config.TTS_TIMEOUT_S))
@@ -124,7 +131,10 @@ class WittifyTTS:
                 if exc.response.status_code in (401, 403):
                     raise TTSError(f"Wittify refused the connection (HTTP {exc.response.status_code}): check WITTIFY_TTS_API_KEY.") from exc
                 failure = f"HTTP {exc.response.status_code}"
-            except (ConnectionClosed, OSError, asyncio.TimeoutError, ValueError) as exc:
+            except TimeoutError as exc:  # nobody there: trying again only keeps the caller waiting
+                self._unanswered_at = time.monotonic()
+                raise TTSError(silent) from exc
+            except (ConnectionClosed, OSError, ValueError) as exc:
                 failure = repr(exc)  # 1013 while the model warms up lands here
             finally:
                 if ws is not None and self._ws is not ws:

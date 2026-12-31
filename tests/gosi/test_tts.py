@@ -143,3 +143,26 @@ def test_wittify_itself_is_not_taken_for_the_gateway(monkeypatch):
     assert not tts._through_gateway()
     monkeypatch.setattr(config, "WITTIFY_TTS_URL", "wss://gateway.example/wittify_tts/v1/tts/stream")
     assert tts._through_gateway()
+
+
+async def test_a_server_that_never_answers_fails_fast_and_once(key, monkeypatch):
+    calls = []
+
+    async def hold(reader, writer):  # takes the connection and says nothing
+        calls.append(1)
+        await reader.read(-1)
+        writer.close()
+
+    monkeypatch.setattr(tts, "OPEN_TIMEOUT_S", 0.3)
+    async with await asyncio.start_server(hold, "127.0.0.1", 0) as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", f"ws://127.0.0.1:{server.sockets[0].getsockname()[1]}/tts")
+        voice, began = tts.WittifyTTS(), asyncio.get_running_loop().time()
+        for _ in range(3):  # the greeting, then two answers
+            with pytest.raises(tts.TTSError, match="gateway does not answer"):
+                [p async for p in voice.stream("تمام", "muhannad")]
+        assert asyncio.get_running_loop().time() - began < 1.5 and len(calls) == 1
+        async with FakeWittify() as back:  # once it is up again, the same call speaks
+            monkeypatch.setattr(config, "WITTIFY_TTS_URL", back.url)
+            monkeypatch.setattr(tts, "DOWN_FOR_S", 0.0)
+            assert [p async for p in voice.stream("تمام", "muhannad")]
+            await voice.close()

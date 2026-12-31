@@ -167,3 +167,10 @@ def test_what_is_not_speech_is_left_out(written, said):
 def test_what_nabeh_writes_for_silence_is_dropped():
     assert providers.looks_hallucinated("نهاية الدرس", 1.0) and providers.looks_hallucinated(providers.repair("@@@فراغ"), 1.0)
     assert not providers.looks_hallucinated("متى نهاية الدوام عندكم؟", 2.0)
+
+
+def test_the_channel_phrase_is_dropped_however_it_is_spelt():
+    for heard in ("أشترك في القناة", "اشترك في القناة.", "اشتركوا في القناة"):
+        assert providers.looks_hallucinated(heard, 2.0)
+    for said in ("كيف أشترك في التأمينات؟", "أشترك في ساند كيف؟", "أبي أعرف قنوات التواصل"):
+        assert not providers.looks_hallucinated(said, 2.0)
