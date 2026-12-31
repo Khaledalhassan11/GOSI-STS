@@ -1,5 +1,5 @@
 # Render → New → Blueprint → choose this repository. Render then asks for the
-# seven values marked `sync: false`; nothing else needs setting.
+# values marked `sync: false`; nothing else needs setting.
 services:
   - type: web
     name: gosi-voice-bot
@@ -23,9 +23,18 @@ services:
         sync: false
       - key: WITTIFY_TTS_API_KEY
         sync: false
-      # Wittify refuses Render's servers, so its voice is reached through the
-      # company gateway: the address, and the X-Gateway-Token it asks for. On a
-      # service that already exists, add both by hand under Environment.
+      # Wittify refuses Render's servers, so the caller's browser connects to it
+      # instead; that works for callers in Saudi Arabia. "server" goes back to
+      # connecting from here, which needs the company gateway below.
+      - key: WITTIFY_VIA
+        value: browser
+      # Optional: a key for the browsers alone (speech only, with an expiry
+      # date). Without it they are given WITTIFY_TTS_API_KEY.
+      - key: WITTIFY_BROWSER_API_KEY
+        sync: false
+      # Only for WITTIFY_VIA=server: the gateway's address, and the
+      # X-Gateway-Token it asks for. On a service that already exists, add
+      # values marked `sync: false` by hand under Environment.
       - key: WITTIFY_TTS_URL
         sync: false
       - key: WITTIFY_GATEWAY_TOKEN

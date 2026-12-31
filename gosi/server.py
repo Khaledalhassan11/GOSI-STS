@@ -25,7 +25,7 @@ VOICE_CHECK: dict = {}
 
 async def _check_voice() -> None:
     VOICE_CHECK.update(await tts.check())
-    logger.log(logging.INFO if VOICE_CHECK["status"] == "ready" else logging.ERROR, "Wittify's voice, asked at startup: %s", VOICE_CHECK)
+    logger.log(logging.INFO if (VOICE_CHECK["status"] == "ready" or config.WITTIFY_VIA == "browser") else logging.ERROR, "Wittify's voice, asked at startup: %s", VOICE_CHECK)
 
 
 async def _refresh_summaries() -> None:

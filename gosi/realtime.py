@@ -11,6 +11,8 @@ Implements the subset of the protocol that `demo/ws/s2s-ws-client.js` speaks:
        response.output_audio.delta · response.done · error
        gosi.sources      (extension: the published pages behind the answer)
        gosi.call.ended   (extension: the agent said goodbye)
+  both wittify.*         (extension: the caller's browser holds the speech socket,
+                          see demo/ws/wittify-relay.js; only when WITTIFY_VIA=browser)
 
 An inbound call: the agent greets, the caller asks, and each answer is written
 from the passages found for that question, with GOSI's public pension
@@ -38,7 +40,7 @@ import numpy as np
 from fastapi import WebSocket, WebSocketDisconnect
 
 from gosi import agent, config, followup, knowledge, live, providers, recording, script
-from gosi.tts import WittifyTTS
+from gosi.tts import BrowserLink, WittifyTTS
 from gosi.vad import TurnDetector
 
 logger = logging.getLogger(__name__)
@@ -66,7 +68,9 @@ class RealtimeSession:
         self.detector = TurnDetector()
 
         self.voice = config.TTS_VOICE
-        self.tts = WittifyTTS()
+        by_browser = config.WITTIFY_VIA == "browser" and getattr(websocket, "channel", "web") == "web"
+        self._browser = BrowserLink(self.send) if by_browser else None
+        self.tts = WittifyTTS(self._browser)
         self._warm: asyncio.Task | None = None
         # What the call is about: the last question that named a subject, the
         # pages found for it, and the question before this one. "وكم مدتها؟" is
@@ -183,6 +187,9 @@ class RealtimeSession:
 
         if kind == "input_audio_buffer.append":
             await self._on_audio(event.get("audio") or "")
+        elif isinstance(kind, str) and kind.startswith("wittify."):
+            if self._browser is not None:
+                self._browser.receive(event)
         elif kind == "session.update":
             await self._on_session_update(event.get("session") or {})
         elif kind == "conversation.item.create":

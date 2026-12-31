@@ -30,7 +30,7 @@ class FakeWittify:
 
     async def _serve(self, ws):
         self.connections += 1
-        if ws.request.headers.get("X-API-Key") != self.key:
+        if self.key not in (ws.request.headers.get("X-API-Key"), ws.request.path.partition("?api_key=")[2]):
             await ws.send(json.dumps({"type": "error", "request_id": None, "code": "unauthorized", "message": "Invalid API key"}))
             await ws.close(1008)
             return

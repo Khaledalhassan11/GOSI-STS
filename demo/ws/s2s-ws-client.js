@@ -97,6 +97,7 @@ import {
 } from "./codec.js";
 import { OrbVisualiser, VIS_FFT_SIZE } from "./orb-visualizer.js";
 import { SentAudioRecorder } from "./user-audio-recorder.js";
+import { WittifyRelay } from "./wittify-relay.js";
 
 /** Build an Error carrying a `code` (and optional extra fields) so callers can
  *  branch on the failure kind: "login-required" | "limit" | "queue-full" |
@@ -138,6 +139,7 @@ export class S2sWsRealtimeClient extends EventTarget {
         : "";
     /** @type {(() => Promise<MediaStream>) | null} Lazy mic acquisition (post-grant). */
     this._acquireMic = options.acquireMic ?? null;
+    this._wittify = new WittifyRelay((event) => this._send(event));
     /** @type {boolean} Set by close() to abort a queue wait in progress. */
     this._closed = false;
     /** @type {string} The active queue ticket id while waiting (else ""). */
@@ -668,6 +670,7 @@ export class S2sWsRealtimeClient extends EventTarget {
 
     const type = event?.type;
     if (typeof type !== "string") return;
+    if (this._wittify.handle(event)) return;
     // Opt-in event tracing for diagnosing turn/transcript issues. Enable with
     // `localStorage.setItem("s2s.debug", "1")` in the browser console.
     if (this._debug) {
@@ -1204,6 +1207,7 @@ export class S2sWsRealtimeClient extends EventTarget {
     // Abort a queue wait in progress: flag it and wake the poll sleep so
     // `_pollQueue` throws "aborted" and connect() unwinds cleanly.
     this._closed = true;
+    this._wittify.close();
     this._userAudioRecorder.reset();
     if (this._queueWake) {
       clearTimeout(this._queueTimer);

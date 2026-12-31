@@ -10,19 +10,20 @@ Protocol: https://docs.wittify.ai/en/Systems/API-Management/Text-to-Speech-API
 from __future__ import annotations
 
 import asyncio
+import base64
 import contextlib
 import json
 import logging
 import time
 import uuid
-from collections.abc import AsyncIterator
-from urllib.parse import urlsplit
+from collections.abc import AsyncIterator, Awaitable, Callable
+from urllib.parse import urlencode, urlsplit
 
 import httpx
 import numpy as np
 import websockets
 from scipy.signal import firwin, lfilter
-from websockets.exceptions import ConnectionClosed, InvalidStatus
+from websockets.exceptions import ConnectionClosed, ConnectionClosedError, InvalidStatus
 
 from gosi import config
 from gosi.speechnorm import normalize
@@ -70,11 +71,71 @@ def _through_gateway() -> bool:
     return not (urlsplit(config.WITTIFY_TTS_URL).hostname or "").endswith("wittify.ai")
 
 
-class WittifyTTS:
-    """One call's connection to the synthesiser."""
+class BrowserLink:
+    """Wittify by way of the caller's browser: what it is asked for, and what it passes back."""
 
-    def __init__(self) -> None:
-        self._ws: websockets.ClientConnection | None = None
+    def __init__(self, send: Callable[[dict], Awaitable[None]]) -> None:
+        self._send = send
+        self._socket: BrowserSocket | None = None
+        self._opened = 0
+
+    async def open(self) -> BrowserSocket:
+        self._opened += 1
+        self._socket = BrowserSocket(self._send, self._opened)
+        key = config.require("WITTIFY_TTS_API_KEY", config.WITTIFY_BROWSER_API_KEY)
+        await self._send({"type": "wittify.open", "id": self._opened, "url": f"{config.WITTIFY_URL}?{urlencode({'api_key': key})}"})
+        return self._socket
+
+    def receive(self, event: dict) -> None:
+        if self._socket is not None and event.get("id") == self._socket.id:
+            self._socket.receive(event)
+
+
+class BrowserSocket:
+    """One such connection, with the part of a websockets connection that is used here."""
+
+    def __init__(self, send: Callable[[dict], Awaitable[None]], number: int) -> None:
+        self.id = number
+        self.close_code: int | None = None
+        self._send = send
+        self._inbox: asyncio.Queue[str | bytes | None] = asyncio.Queue()
+
+    def receive(self, event: dict) -> None:
+        kind = event.get("type")
+        if kind == "wittify.audio":
+            with contextlib.suppress(ValueError, TypeError):
+                self._inbox.put_nowait(base64.b64decode(event.get("audio") or ""))
+        elif kind == "wittify.message":
+            self._inbox.put_nowait(str(event.get("data") or ""))
+        elif kind == "wittify.closed":
+            self.close_code = 1006
+            self._inbox.put_nowait(None)
+
+    async def recv(self) -> str | bytes:
+        message = None if self.close_code is not None and self._inbox.empty() else await self._inbox.get()
+        if message is None:
+            raise ConnectionClosedError(None, None)
+        return message
+
+    async def send(self, data: str) -> None:
+        if self.close_code is not None:
+            raise ConnectionClosedError(None, None)
+        await self._send({"type": "wittify.send", "id": self.id, "data": data})
+
+    async def close(self) -> None:
+        if self.close_code is None:
+            self.close_code = 1000
+            self._inbox.put_nowait(None)
+            await self._send({"type": "wittify.close", "id": self.id})
+
+
+class WittifyTTS:
+    """One call's connection to the synthesiser: its own, or one held by the caller's browser."""
+
+    def __init__(self, browser: BrowserLink | None = None) -> None:
+        self._browser = browser
+        self._ws: websockets.ClientConnection | BrowserSocket | None = None
+        self._rate = config.TTS_NATIVE_SAMPLE_RATE
         self._lock = asyncio.Lock()
         self._abandoned: set[str] = set()
         self._offered: tuple[str, ...] = ()
@@ -91,12 +152,15 @@ class WittifyTTS:
             with contextlib.suppress(Exception):
                 await ws.close()
 
-    async def _ensure(self) -> websockets.ClientConnection:
+    async def _ensure(self) -> websockets.ClientConnection | BrowserSocket:
         if self._ws is not None and self._ws.close_code is None:
             return self._ws
         self._ws = None
         self._abandoned.clear()
-        silent = f"{'The Wittify gateway' if _through_gateway() else 'Wittify'} does not answer (timed out)."
+        if self._browser:
+            silent = "The caller's browser could not reach Wittify, which answers only inside Saudi Arabia."
+        else:
+            silent = f"{'The Wittify gateway' if _through_gateway() else 'Wittify'} does not answer (timed out)."
         if self._unanswered_at is not None and time.monotonic() - self._unanswered_at < DOWN_FOR_S:
             raise TTSError(silent)
         key = config.require("WITTIFY_TTS_API_KEY", config.WITTIFY_TTS_API_KEY)
@@ -107,7 +171,7 @@ class WittifyTTS:
         for attempt in range(1, CONNECT_ATTEMPTS + 1):
             ws = None
             try:
-                ws = await websockets.connect(
+                ws = await self._browser.open() if self._browser else await websockets.connect(
                     config.WITTIFY_TTS_URL,
                     additional_headers=headers,
                     user_agent_header=config.USER_AGENT,
@@ -115,10 +179,11 @@ class WittifyTTS:
                     open_timeout=OPEN_TIMEOUT_S,
                     ping_interval=20,
                 )
-                hello = json.loads(await asyncio.wait_for(ws.recv(), config.TTS_TIMEOUT_S))
+                hello = json.loads(await asyncio.wait_for(ws.recv(), OPEN_TIMEOUT_S if self._browser else config.TTS_TIMEOUT_S))
                 if hello.get("type") == "ready":
                     self._ws = ws
                     self._offered = tuple(hello.get("voices") or ())
+                    self._rate = int(hello.get("sample_rate") or config.TTS_NATIVE_SAMPLE_RATE)
                     return ws
                 if hello.get("code") == "unauthorized":
                     raise TTSError("Wittify rejected WITTIFY_TTS_API_KEY: check the key, and that WITTIFY_TTS_URL is the address it was issued for.")
@@ -142,6 +207,9 @@ class WittifyTTS:
                         await ws.close()
             if attempt < CONNECT_ATTEMPTS:
                 await asyncio.sleep(1.5 * attempt)
+        if self._browser:
+            self._unanswered_at = time.monotonic()
+            raise TTSError(silent)
         raise TTSError(f"Could not reach the Wittify synthesiser: {failure}")
 
     async def stream(self, text: str, voice: str) -> AsyncIterator[np.ndarray]:
@@ -181,7 +249,7 @@ class WittifyTTS:
         ws = await self._ensure()
         voice = self._available(voice)
         rid = uuid.uuid4().hex[:16]
-        down = Downsampler()
+        down = Downsampler() if self._rate == config.TTS_NATIVE_SAMPLE_RATE else None  # the browser has done it
         started = finished = False
         try:
             await ws.send(json.dumps({
@@ -197,7 +265,8 @@ class WittifyTTS:
                     raise TTSError("The Wittify synthesiser stopped responding.") from exc
                 if isinstance(message, bytes):
                     # Frames carry no id. Before our `start` they belong to a line that was cut off.
-                    if started and (pcm := down.push(message)).size:
+                    pcm = down.push(message) if down else np.frombuffer(message, dtype="<i2").astype(np.int16)
+                    if started and pcm.size:
                         yield pcm
                     continue
                 event = json.loads(message)
@@ -224,6 +293,8 @@ class WittifyTTS:
 
 async def check() -> dict:
     """Whether Wittify lets this server in, for /health: a silent agent should say why before anyone calls."""
+    if config.WITTIFY_VIA == "browser":
+        return {"status": "each caller's browser connects by itself", "through": "browser"}
     voice, found = WittifyTTS(), {}
     try:
         await voice.connect()

@@ -7,6 +7,7 @@ entrypoints and the server pick up the same values.
 
 from __future__ import annotations
 
+import logging
 import os
 from pathlib import Path
 
@@ -130,12 +131,23 @@ REWRITE_PATIENCE_S = _env_float("REWRITE_PATIENCE_S", 1.5)
 # https://docs.wittify.ai/en/Systems/API-Management/Text-to-Speech-API
 # The docs name wss://api.wittify.ai/tts, which speaks the same protocol but
 # answers our key with "Invalid API key". This address accepts it. A key made in the Wittify console may need the other.
-WITTIFY_TTS_URL = _env("WITTIFY_TTS_URL", "wss://faseeh.wittify.ai/wittify_tts/v1/tts/stream")
+WITTIFY_URL = "wss://faseeh.wittify.ai/wittify_tts/v1/tts/stream"
+WITTIFY_TTS_URL = _env("WITTIFY_TTS_URL", WITTIFY_URL)
 # How the app names itself to the services; Cloudflare refuses some default client names.
 USER_AGENT = "gosi-voice-agent/1.0"
 # Wittify only answers servers it has allowed. Anywhere else, WITTIFY_TTS_URL is
 # the address of a gateway on an allowed server, and this is its X-Gateway-Token.
 WITTIFY_GATEWAY_TOKEN = _env("WITTIFY_GATEWAY_TOKEN")
+# "browser": the caller's browser holds the connection to Wittify and passes it
+# on (demo/ws/wittify-relay.js), which works from any server as long as the
+# caller is in Saudi Arabia. It needs the key, so it is only ever given one over
+# a call that is behind the passcode. Give it a key of its own where possible:
+# speech only, with an expiry date.
+WITTIFY_VIA = _env("WITTIFY_VIA", "server").lower()
+if WITTIFY_VIA == "browser" and not _env("APP_PASSCODE"):
+    logging.getLogger(__name__).error("WITTIFY_VIA=browser needs APP_PASSCODE: without a login, anyone could take the key.")
+    WITTIFY_VIA = "server"
+WITTIFY_BROWSER_API_KEY = _env("WITTIFY_BROWSER_API_KEY") or WITTIFY_TTS_API_KEY
 WITTIFY_DIALECT = _env("WITTIFY_DIALECT", "najdi")
 # Wittify answers only from Saudi Arabia (tested 31 December 2026: Riyadh and Jeddah get
 # through; Frankfurt, the US, Singapore, London and Dubai do not). Elsewhere every
