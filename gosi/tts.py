@@ -15,6 +15,7 @@ import json
 import logging
 import uuid
 from collections.abc import AsyncIterator
+from urllib.parse import urlsplit
 
 import httpx
 import numpy as np
@@ -62,6 +63,10 @@ class Downsampler:
         return np.clip(np.rint(out), -32768, 32767).astype(np.int16)
 
 
+def _through_gateway() -> bool:
+    return not (urlsplit(config.WITTIFY_TTS_URL).hostname or "").endswith("wittify.ai")
+
+
 class WittifyTTS:
     """One call's connection to the synthesiser."""
 
@@ -88,13 +93,16 @@ class WittifyTTS:
         self._ws = None
         self._abandoned.clear()
         key = config.require("WITTIFY_TTS_API_KEY", config.WITTIFY_TTS_API_KEY)
+        headers = {"X-API-Key": key}
+        if config.WITTIFY_GATEWAY_TOKEN and _through_gateway():
+            headers["X-Gateway-Token"] = config.WITTIFY_GATEWAY_TOKEN
         failure = ""
         for attempt in range(1, CONNECT_ATTEMPTS + 1):
             ws = None
             try:
                 ws = await websockets.connect(
                     config.WITTIFY_TTS_URL,
-                    additional_headers={"X-API-Key": key},
+                    additional_headers=headers,
                     user_agent_header=config.USER_AGENT,
                     max_size=None,
                     open_timeout=10,
@@ -110,7 +118,9 @@ class WittifyTTS:
                 failure = str(hello.get("message") or hello)[:200]
             except InvalidStatus as exc:
                 if config.WITTIFY_ELSEWHERE.encode() in (exc.response.body or b""):
-                    raise TTSError("Wittify does not serve the country this server is in. The key is not the problem: ask Wittify to allow this server's outbound IP addresses.") from exc
+                    raise TTSError("Wittify does not serve the country this server is in. The key is not the problem: connect through the gateway (WITTIFY_TTS_URL and WITTIFY_GATEWAY_TOKEN).") from exc
+                if exc.response.status_code == 401 and _through_gateway():
+                    raise TTSError("The Wittify gateway refused the connection (HTTP 401): check WITTIFY_GATEWAY_TOKEN.") from exc
                 if exc.response.status_code in (401, 403):
                     raise TTSError(f"Wittify refused the connection (HTTP {exc.response.status_code}): check WITTIFY_TTS_API_KEY.") from exc
                 failure = f"HTTP {exc.response.status_code}"
@@ -212,6 +222,8 @@ async def check() -> dict:
         found["status"] = str(exc) or repr(exc)
     finally:
         await voice.close()
+    if _through_gateway():
+        return found | {"through": "gateway"}
     with contextlib.suppress(Exception):  # the country Wittify's firewall takes this server to be in
         host = config.WITTIFY_TTS_URL.split("/")[2]
         async with httpx.AsyncClient(timeout=10, headers={"User-Agent": config.USER_AGENT}) as client:

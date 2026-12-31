@@ -23,13 +23,15 @@ Open http://127.0.0.1:7860/ and press «ابدأ المكالمة». Calls are r
 `render.yaml` describes the service: one Docker container, no disk.
 
 1. In Render: **New → Blueprint**, and choose this repository.
-2. Fill in the five values it asks for: `GROQ_API_KEY`, `WITTIFY_TTS_API_KEY`, `NABEH_API_KEY`,
-   `WITTIFY_ASR_API_KEY` and `APP_PASSCODE` (the login; the app does not start without one).
+2. Fill in the seven values it asks for: `GROQ_API_KEY`, `WITTIFY_TTS_API_KEY`, `WITTIFY_TTS_URL`,
+   `WITTIFY_GATEWAY_TOKEN`, `NABEH_API_KEY`, `WITTIFY_ASR_API_KEY` and `APP_PASSCODE` (the login; the app
+   does not start without one).
 3. When the deploy is live, open its `https://….onrender.com` address and log in.
 
-- **Voice:** Wittify answers only from Saudi Arabia, and Render has no region there. Until Wittify allows
-  the service's addresses (Render: **Connect → Outbound**), the agent on Render writes its answers but
-  cannot speak them. On a server in Saudi Arabia the same container needs nothing more.
+- **Voice:** Wittify refuses Render's servers, so there the agent speaks through the company gateway:
+  `WITTIFY_TTS_URL` is its address and `WITTIFY_GATEWAY_TOKEN` its token. Without them it writes its
+  answers but cannot speak them. `/healthz` says under `voice_check` whether the voice was reached when
+  the app started. From Saudi Arabia, leave both empty and it connects to Wittify directly.
 - **Knowledge:** the copy in this repository goes into the image, so the agent answers from it at once,
   even if GOSI's site is down or unreachable. The server then reads GOSI's API as described under
   "The knowledge". A restart begins from the repository's copy again and catches up in a few minutes.

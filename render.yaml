@@ -1,5 +1,5 @@
 # Render → New → Blueprint → choose this repository. Render then asks for the
-# five values marked `sync: false`; nothing else needs setting.
+# seven values marked `sync: false`; nothing else needs setting.
 services:
   - type: web
     name: gosi-voice-bot
@@ -22,6 +22,13 @@ services:
       - key: GROQ_API_KEY
         sync: false
       - key: WITTIFY_TTS_API_KEY
+        sync: false
+      # Wittify refuses Render's servers, so its voice is reached through the
+      # company gateway: the address, and the X-Gateway-Token it asks for. On a
+      # service that already exists, add both by hand under Environment.
+      - key: WITTIFY_TTS_URL
+        sync: false
+      - key: WITTIFY_GATEWAY_TOKEN
         sync: false
       # Hearing: nabeh first, Wittify when it fails or is slow, then Groq.
       - key: NABEH_API_KEY

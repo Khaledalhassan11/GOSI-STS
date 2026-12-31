@@ -133,6 +133,9 @@ REWRITE_PATIENCE_S = _env_float("REWRITE_PATIENCE_S", 1.5)
 WITTIFY_TTS_URL = _env("WITTIFY_TTS_URL", "wss://faseeh.wittify.ai/wittify_tts/v1/tts/stream")
 # How the app names itself to the services; Cloudflare refuses some default client names.
 USER_AGENT = "gosi-voice-agent/1.0"
+# Wittify only answers servers it has allowed. Anywhere else, WITTIFY_TTS_URL is
+# the address of a gateway on an allowed server, and this is its X-Gateway-Token.
+WITTIFY_GATEWAY_TOKEN = _env("WITTIFY_GATEWAY_TOKEN")
 WITTIFY_DIALECT = _env("WITTIFY_DIALECT", "najdi")
 # Wittify answers only from Saudi Arabia (tested 31 December 2026: Riyadh and Jeddah get
 # through; Frankfurt, the US, Singapore, London and Dubai do not). Elsewhere every

@@ -115,3 +115,31 @@ async def test_the_check_says_ready_or_why_not(key, monkeypatch):
     async with FakeWittify(key="another") as server:
         monkeypatch.setattr(config, "WITTIFY_TTS_URL", server.url)
         assert "WITTIFY_TTS_API_KEY" in (await tts.check())["status"]
+
+
+@pytest.mark.parametrize("sent, says", [("the-token", "ready"), ("old-token", "check WITTIFY_GATEWAY_TOKEN"), ("", "check WITTIFY_GATEWAY_TOKEN")])
+async def test_the_gateway_gets_its_token(key, monkeypatch, sent, says):
+    seen = []
+
+    async def ready(ws):
+        await ws.send('{"type": "ready", "voices": ["muhannad"]}')
+        await ws.wait_closed()
+
+    def gate(connection, request):
+        seen.append(request.headers.get("X-API-Key"))
+        if request.headers.get("X-Gateway-Token") != "the-token":
+            return connection.respond(401, "")
+
+    async with websockets.serve(ready, "127.0.0.1", 0, process_request=gate) as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", f"ws://127.0.0.1:{server.sockets[0].getsockname()[1]}/tts")
+        monkeypatch.setattr(config, "WITTIFY_GATEWAY_TOKEN", sent)
+        found = await tts.check()
+    assert says in found["status"] and found["through"] == "gateway"
+    assert seen == ["test-key"], "a wrong token must not be retried"
+
+
+def test_wittify_itself_is_not_taken_for_the_gateway(monkeypatch):
+    monkeypatch.setattr(config, "WITTIFY_TTS_URL", "wss://faseeh.wittify.ai/wittify_tts/v1/tts/stream")
+    assert not tts._through_gateway()
+    monkeypatch.setattr(config, "WITTIFY_TTS_URL", "wss://gateway.example/wittify_tts/v1/tts/stream")
+    assert tts._through_gateway()
