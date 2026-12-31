@@ -926,7 +926,7 @@ if S2S_UPSTREAM:
         url = _upstream_ws_url()
         try:
             # max_size=None: audio frames are larger than the 1 MiB default.
-            upstream = await websockets.connect(url, max_size=None, ping_interval=20)
+            upstream = await websockets.connect(url, max_size=None, ping_interval=20, compression=None)
         except Exception as exc:  # noqa: BLE001 - any failure is "s2s is down"
             logger.warning("s2s upstream unreachable at %s: %r", url, exc)
             await client.close(code=1011)

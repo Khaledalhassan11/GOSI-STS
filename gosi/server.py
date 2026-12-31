@@ -177,6 +177,7 @@ def main() -> None:
         host=config.REALTIME_HOST,
         port=config.REALTIME_PORT,
         log_level="info",
+        ws_per_message_deflate=False,  # speech hardly shrinks, and compressing it was a third of the work
     )
 
 

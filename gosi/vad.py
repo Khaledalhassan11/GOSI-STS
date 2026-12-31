@@ -29,6 +29,10 @@ MODEL_PATH = Path(__file__).resolve().parent / "models" / "silero_vad.onnx"
 # context. Feeding a bare 512 frame returns ~0 for everything, silently.
 WINDOW = 512
 CONTEXT = 64
+# A window that never rises above this (of 32768) holds nobody's voice: a closed
+# noise gate, a silent room. The network is not asked about it, which is most of
+# a call and was half of what a caller cost the processor.
+QUIET = 64
 
 
 def ensure_model() -> Path:
@@ -156,8 +160,8 @@ class TurnDetector:
         frame_start_sample = self._samples_seen
         self._samples_seen += WINDOW
 
-        probability = self._vad.probability(frame.astype(np.float32) / 32768.0)
-        is_speech = probability >= config.VAD_THRESHOLD
+        audible = max(int(frame.max()), -int(frame.min())) > QUIET
+        is_speech = audible and self._vad.probability(frame.astype(np.float32) / 32768.0) >= config.VAD_THRESHOLD
 
         if self._triggered:
             self._utterance.append(frame)

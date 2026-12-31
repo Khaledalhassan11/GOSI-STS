@@ -14,7 +14,7 @@ import sys
 import numpy as np
 import websockets
 
-RATE, FRAME = 16_000, 1_600  # a tenth of a second at a time
+RATE, FRAME = 16_000, 1_280  # 80 ms at a time, as the page sends it
 
 
 async def call(address: str, seconds: float, seed: int) -> str:
@@ -29,7 +29,7 @@ async def call(address: str, seconds: float, seed: int) -> str:
         listening = asyncio.create_task(listen())
         await ws.send(json.dumps({"type": "response.create"}))
         for i in range(int(seconds * RATE / FRAME)):
-            loud = 9_000 if i % 30 < 15 else 30
+            loud = 9_000 if i % 38 < 19 else 30
             pcm = noise.integers(-loud, loud, FRAME).astype("<i2").tobytes()
             await ws.send(json.dumps({"type": "input_audio_buffer.append", "audio": base64.b64encode(pcm).decode()}))
             await asyncio.sleep(FRAME / RATE)

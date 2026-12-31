@@ -75,7 +75,7 @@ done
 
 # The host ends TLS before us and says so in X-Forwarded-Proto; believing it is
 # what marks the login cookie as https-only.
-FORWARDED_ALLOW_IPS='*' python -m uvicorn --app-dir demo server:app --host 0.0.0.0 --port "$PORT" &
+FORWARDED_ALLOW_IPS='*' python -m uvicorn --app-dir demo server:app --host 0.0.0.0 --port "$PORT" --ws-per-message-deflate false &
 WEB_PID=$!
 
 # Stop the whole container if either process dies, rather than serving a UI

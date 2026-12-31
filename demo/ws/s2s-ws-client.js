@@ -192,6 +192,8 @@ export class S2sWsRealtimeClient extends EventTarget {
      * with legacy endpoints that emitted a done event for every text segment. */
     this._asstFullByResp = new Map();
     this._muted = false;
+    /** @type {ArrayBuffer | null} the first of two microphone chunks, waiting for the second */
+    this._heldChunk = null;
     // ── Response lock ────────────────────────────────────────────────────
     // The backend allows only ONE response in flight: creating a second while
     // one is active fails with `conversation_already_has_active_response`. So
@@ -636,11 +638,20 @@ export class S2sWsRealtimeClient extends EventTarget {
    * @param {ArrayBuffer} pcm16Buffer
    */
   _onMicChunk(pcm16Buffer) {
+    const first = this._heldChunk;
+    this._heldChunk = null;
     if (!this._ws || this._ws.readyState !== WebSocket.OPEN) return;
     if (!this._sessionConfigured) return; // Server rejects audio before session.update.
     if (this._muted) return;
-    const b64 = base64FromArrayBuffer(pcm16Buffer);
-    this._send({ type: "input_audio_buffer.append", audio: b64 });
+    // Two chunks to a message: half the messages for the server to handle.
+    if (!first) {
+      this._heldChunk = pcm16Buffer;
+      return;
+    }
+    const pair = new Uint8Array(first.byteLength + pcm16Buffer.byteLength);
+    pair.set(new Uint8Array(first), 0);
+    pair.set(new Uint8Array(pcm16Buffer), first.byteLength);
+    this._send({ type: "input_audio_buffer.append", audio: base64FromArrayBuffer(pair.buffer) });
     // Record only after the append is accepted for sending. This intentionally
     // excludes pre-configuration and muted audio, just like the backend input.
     this._userAudioRecorder.append(pcm16Buffer);

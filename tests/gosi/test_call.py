@@ -780,10 +780,10 @@ def test_the_first_sound_of_a_sentence_is_kept(monkeypatch):
     detector = vad.TurnDetector()
     loud = iter([0.0] * 30 + [1.0] * 40 + [0.0] * 40)
     monkeypatch.setattr(detector._vad, "probability", lambda frame: next(loud))
-    sound = np.concatenate([np.full(vad.WINDOW, n + 1, np.int16) for n in range(110)])
+    sound = np.concatenate([np.full(vad.WINDOW, 1000 + n, np.int16) for n in range(1, 111)])
     heard = np.frombuffer(next(e["audio"] for e in detector.push(sound.tobytes()) if e["type"] == "speech_stopped"), np.int16)
-    before = (31 - heard[0]) * vad.WINDOW / config.INPUT_SAMPLE_RATE * 1000
-    assert config.VAD_SPEECH_PAD_MS <= before + 32 and 70 in heard
+    before = (1031 - heard[0]) * vad.WINDOW / config.INPUT_SAMPLE_RATE * 1000
+    assert config.VAD_SPEECH_PAD_MS <= before + 32 and 1070 in heard
 
 
 @pytest.mark.parametrize("text, waits", [("لحظة", True), ("لحظة!", True), ("ثانية بس", True), ("طيب انتظر شوي", True), ("دقيقة لو سمحت", True), ("كم دقيقة ياخذ الطلب", False), ("لحظة، كم مدة ساند؟", False)])
@@ -840,3 +840,12 @@ async def test_a_click_after_the_question_does_not_lose_it(line, monkeypatch):
     await line.session._on_speech_started({"audio_start_ms": 0})
     await line.session._on_speech_stopped({"audio_end_ms": 0, "audio": b"\1\0" * 1600})
     await line.until(lambda: transcript(line) == "المدة سنة.")
+
+
+def test_silence_is_not_looked_at_and_speech_after_it_is_heard(monkeypatch):
+    detector = vad.TurnDetector()
+    asked = []
+    monkeypatch.setattr(detector._vad, "probability", lambda frame: asked.append(1) or 0.9)
+    assert not detector.push(np.full(16_000, 20, dtype=np.int16).tobytes()) and not asked
+    events = detector.push(np.full(16_000, 900, dtype=np.int16).tobytes()) + detector.push(np.zeros(48_000, dtype=np.int16).tobytes())
+    assert [e["type"] for e in events] == ["speech_started", "speech_stopped"] and len(asked) <= 32
