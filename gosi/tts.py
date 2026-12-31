@@ -107,6 +107,8 @@ class WittifyTTS:
                     raise TTSError("Wittify rejected WITTIFY_TTS_API_KEY: check the key, and that WITTIFY_TTS_URL is the address it was issued for.")
                 failure = str(hello.get("message") or hello)[:200]
             except InvalidStatus as exc:
+                if config.WITTIFY_ELSEWHERE.encode() in (exc.response.body or b""):
+                    raise TTSError("Wittify does not serve the country this server is in. The key is not the problem: ask Wittify to allow this server's outbound IP addresses.") from exc
                 if exc.response.status_code in (401, 403):
                     raise TTSError(f"Wittify refused the connection (HTTP {exc.response.status_code}): check WITTIFY_TTS_API_KEY.") from exc
                 failure = f"HTTP {exc.response.status_code}"

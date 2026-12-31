@@ -166,6 +166,8 @@ async def _transcribe_wittify(wav: bytes) -> str:
         data={"language": config.STT_LANGUAGE},
         timeout=config.STT_TIMEOUT_S,
     )
+    if config.WITTIFY_ELSEWHERE in response.text:
+        raise RuntimeError("Wittify does not serve the country this server is in")
     if response.status_code == 403 and "html" in response.headers.get("content-type", ""):
         # Cloudflare, not Wittify: now and then it takes a recording's bytes for an attack.
         raise RuntimeError("Wittify's firewall blocked this recording")

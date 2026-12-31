@@ -132,6 +132,10 @@ REWRITE_PATIENCE_S = _env_float("REWRITE_PATIENCE_S", 1.5)
 # answers our key with "Invalid API key". This address accepts it. A key made in the Wittify console may need the other.
 WITTIFY_TTS_URL = _env("WITTIFY_TTS_URL", "wss://faseeh.wittify.ai/wittify_tts/v1/tts/stream")
 WITTIFY_DIALECT = _env("WITTIFY_DIALECT", "najdi")
+# Wittify answers only from Saudi Arabia (tested 31 December 2026: Riyadh and Jeddah get
+# through; Frankfurt, the US, Singapore, London and Dubai do not). Elsewhere every
+# request, whatever its key, gets a page with these words.
+WITTIFY_ELSEWHERE = "Unavailable in Your Region"
 TTS_NATIVE_SAMPLE_RATE = 48_000
 TTS_TIMEOUT_S = _env_float("TTS_TIMEOUT_S", 20.0)
 

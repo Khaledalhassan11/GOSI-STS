@@ -3,6 +3,7 @@ import contextlib
 
 import numpy as np
 import pytest
+import websockets
 
 from gosi import config, tts
 from gosi.speechnorm import normalize
@@ -94,3 +95,14 @@ async def test_bad_key_says_so(key, monkeypatch):
         with pytest.raises(tts.TTSError, match="WITTIFY_TTS_API_KEY"):
             await tts.synthesize("تمام", "reem")
         assert server.connections == 1, "a wrong key must not be retried"
+
+
+@pytest.mark.parametrize("page, says", [
+    ("<h1>Service Unavailable in Your Region</h1>", "does not serve the country"),
+    ("<h1>Forbidden</h1>", "check WITTIFY_TTS_API_KEY"),
+])
+async def test_a_refusal_by_country_is_not_blamed_on_the_key(key, monkeypatch, page, says):
+    async with websockets.serve(lambda ws: None, "127.0.0.1", 0, process_request=lambda c, r: c.respond(403, page)) as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", f"ws://127.0.0.1:{server.sockets[0].getsockname()[1]}/tts")
+        with pytest.raises(tts.TTSError, match=says):
+            await tts.synthesize("تمام", "reem")
