@@ -55,18 +55,31 @@ jobs:
           echo "::notice::Memory peak (with file cache): $((peak / 1048576)) MB; now: $(docker stats --no-stream --format '{{.MemUsage}}' gosi)"
           test "$(docker inspect -f '{{.State.Running}} {{.State.OOMKilled}}' gosi)" = "true false"
           docker exec gosi sh -c "grep -E 'oom|max' /sys/fs/cgroup/memory.events" || true
-      - name: Many callers at once do not bring it down, and their memory comes back
+      - name: Many callers at once are all answered in time, and their memory comes back
         run: |
-          used() { docker exec gosi awk '$1 == "anon" {print int($2 / 1048576)}' /sys/fs/cgroup/memory.stat; }
-          before=$(used)
-          docker exec -i gosi python - 15 20 < tests/callers.py
-          docker exec -i gosi python - 20 20 < tests/callers.py  # five more than MAX_CALLS: told to try later
+          # The hosted services are stand-ins, as slow as the real ones: this measures the server alone.
+          docker run -d --name services --network host -v "$PWD/tests:/t:ro" gosi python /t/stand_ins.py 9000
+          docker run -d --name busy --memory 512m --memory-swap 512m --cpus 0.5 --network host \
+            -e PORT=10001 -e REALTIME_PORT=8766 -e RENDER=true -e RENDER_EXTERNAL_URL=https://check.onrender.com -e APP_PASSCODE=only-for-this-check \
+            -e WITTIFY_VIA=browser -e WITTIFY_TTS_API_KEY=x -e GROQ_API_KEY=x -e NABEH_API_KEY=x -e LIVE_REFRESH_MINUTES=0 -e VAD_THRESHOLD=0 \
+            -e GROQ_BASE_URL=http://127.0.0.1:9000 -e NABEH_STT_URL=http://127.0.0.1:9000/hear gosi
+          for _ in $(seq 1 90); do curl -sf -m 5 localhost:10001/healthz >/dev/null && break; sleep 2; done
+          curl -sf -c jar2 -H 'Content-Type: application/json' -d '{"passcode":"only-for-this-check"}' localhost:10001/api/login
+          token=$(awk '$6 == "gosi_session" {print $7}' jar2)
+          used() { docker exec busy awk '$1 == "anon" {print int($2 / 1048576)}' /sys/fs/cgroup/memory.stat; }
+          before=$(used); failed=""
+          for callers in 1 6 10 17; do  # MAX_CALLS is 15: the last two are told to try later
+            said=$(docker run --rm --network host -v "$PWD/tests:/t:ro" gosi python /t/callers.py $callers 2 ws://127.0.0.1:10001/v1/realtime "$token") || failed="$failed $callers"
+            echo "::notice::$said"
+          done
           sleep 15
           after=$(used)
-          echo "::notice::Memory before the calls: $before MB; after 35 of them: $after MB"
-          test "$(docker inspect -f '{{.State.Running}} {{.State.OOMKilled}}' gosi)" = "true false"
+          echo "::notice::Memory before the calls: $before MB; after them: $after MB"
+          test "$(docker inspect -f '{{.State.Running}} {{.State.OOMKilled}}' busy)" = "true false"
           test "$after" -lt 350
-          curl -sf -m 5 localhost:10000/healthz >/dev/null
+          test -z "$failed"
+      - if: failure()
+        run: docker logs busy 2>&1 | grep -vE 'INFO' | tail -40
       - name: If the agent stops, the container stops too
         run: |
           docker exec gosi python -c "

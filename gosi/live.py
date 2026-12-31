@@ -529,6 +529,7 @@ def call_centre_open(now: datetime) -> bool:
 # page says. When it stops saying so the line is dropped, and the published text
 # alone answers: a law can change overnight, a sentence in the code cannot.
 _WRITTEN_FROM = {
+    "voluntary": ("service", r"^تسجيل مشترك اختياري", r"مشمولًا بالنظام الجديد، يجب أن يكون يعمل خارج المملكة"),
     "nafath": ("service", r"^احتساب مدة إعارة", r"النفاذ الوطني الموحد"),
     "hours": ("contact", r"مركز الاتصال", r"199044.*920014000.*من الأحد إلى الخميس 8 صباحًا - 8 مساءً"),
     "payday": ("faq", r"متى سيصرف معاشي", r"الأول من كل شهر ميلادي"),
