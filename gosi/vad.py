@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import logging
 import urllib.request
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -39,19 +40,28 @@ def ensure_model() -> Path:
     return MODEL_PATH
 
 
+@lru_cache(maxsize=1)
+def _network():
+    """The model, loaded once for every call: what a call remembers is passed in and out of it.
+
+    A copy for each took 11 MB, and a dozen callers at once ran a 512 MB server
+    out of memory (seen live, 2026-12-31).
+    """
+    import onnxruntime as ort
+
+    options = ort.SessionOptions()
+    options.inter_op_num_threads = 1
+    options.intra_op_num_threads = 1
+    options.log_severity_level = 3
+    options.enable_cpu_mem_arena = False
+    return ort.InferenceSession(str(ensure_model()), sess_options=options, providers=["CPUExecutionProvider"])
+
+
 class SileroVad:
     """Frame-level speech probability with its own recurrent state."""
 
     def __init__(self) -> None:
-        import onnxruntime as ort
-
-        options = ort.SessionOptions()
-        options.inter_op_num_threads = 1
-        options.intra_op_num_threads = 1
-        options.log_severity_level = 3
-        self._session = ort.InferenceSession(
-            str(ensure_model()), sess_options=options, providers=["CPUExecutionProvider"]
-        )
+        self._session = _network()
         self._sample_rate = np.array(config.INPUT_SAMPLE_RATE, dtype=np.int64)
         self.reset()
 

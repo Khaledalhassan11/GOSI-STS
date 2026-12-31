@@ -18,6 +18,7 @@ from __future__ import annotations
 import asyncio
 import json
 import logging
+import tempfile
 import time
 import wave
 from datetime import datetime, timezone
@@ -30,9 +31,6 @@ from gosi import config
 from gosi.live import clean_id
 
 logger = logging.getLogger("gosi.recording")
-
-# (offset in samples, samples) for one contiguous run of audio on one channel.
-_Chunk = tuple[int, np.ndarray]
 
 CATEGORIES = (
     "المعاشات والتقاعد", "ساند والتعطل عن العمل", "الاشتراكات والتسجيل", "خدمات المنشآت", "الأخطار المهنية",
@@ -152,25 +150,47 @@ def _iso(ts: float) -> str:
     return datetime.fromtimestamp(ts, tz=timezone.utc).isoformat(timespec="seconds")
 
 
-def _assemble(chunks: list[_Chunk], total: int) -> np.ndarray:
-    """Lay chunks onto a silent track of `total` samples at their offsets."""
-    track = np.zeros(total, dtype=np.int16)
-    for offset, samples in chunks:
-        if samples.size == 0 or offset >= total:
-            continue
-        end = min(offset + samples.size, total)
-        track[offset:end] = samples[: end - offset]
-    return track
+# Samples written to the recording at a time: ten seconds.
+_BLOCK = config.INPUT_SAMPLE_RATE * 10
+
+
+class _Track:
+    """One side of the call as 16-bit samples, on disk from the moment it is heard.
+
+    Not in memory: a server with 512 MB holds many calls, and a long one is tens
+    of megabytes. The file has no name to clean up; it goes when it is closed.
+    """
+
+    def __init__(self) -> None:
+        self._file = tempfile.TemporaryFile(dir=storage_dir(), buffering=0)
+        self.end = 0  # in samples
+
+    def put(self, at: int, pcm: bytes) -> None:
+        """Lay audio at sample `at`; whatever is skipped over is silence."""
+        self._file.seek(at * 2)
+        self._file.write(pcm)
+        self.end = max(self.end, at + len(pcm) // 2)
+
+    def cut(self, at: int) -> None:
+        """Forget everything from sample `at` on."""
+        if at < self.end:
+            self._file.truncate(at * 2)
+            self.end = at
+
+    def read(self, at: int, count: int) -> np.ndarray:
+        """`count` samples from `at`, with silence past the end."""
+        self._file.seek(at * 2)
+        block = np.zeros(count, dtype=np.int16)
+        heard = np.frombuffer(self._file.read(count * 2), dtype=np.int16)
+        block[: heard.size] = heard
+        return block
+
+    def close(self) -> None:
+        self._file.close()
 
 
 class CallRecorder:
-    """Accumulates one call in memory, then writes it out on close.
-
-    In memory rather than streaming to disk because a call is small (a ten
-    minute conversation is about 19 MB of int16) and because the alternative
-    is holding a file handle open across a session that may end by
-    disconnection at any point.
-    """
+    """Keeps both sides of one call as they are heard, and writes the recording when it closes."""
 
     def __init__(self, call_id: str, *, voice: str, channel: str = "web") -> None:
         self.id = call_id
@@ -178,8 +198,7 @@ class CallRecorder:
         self.channel = channel
         self.started_at = time.time()
         self._t0 = time.monotonic()
-        self._caller: list[_Chunk] = []
-        self._agent: list[_Chunk] = []
+        self._caller, self._agent = _Track(), _Track()
         self._turns: list[dict[str, Any]] = []
         self._sources: list[dict[str, str]] = []
         self._closed = False
@@ -194,7 +213,7 @@ class CallRecorder:
         if self._closed or not pcm:
             return
         try:
-            self._caller.append((self._offset(), np.frombuffer(pcm, dtype=np.int16)))
+            self._caller.put(self._offset(), pcm[: len(pcm) & ~1])
         except Exception:
             logger.debug("dropped a caller chunk", exc_info=True)
 
@@ -202,20 +221,15 @@ class CallRecorder:
         """Audio sent to the caller: it plays after whatever is still queued."""
         if self._closed or pcm is None or pcm.size == 0:
             return
-        start = self._offset()
-        if self._agent:
-            offset, last = self._agent[-1]
-            start = max(start, offset + last.size)
-        self._agent.append((start, pcm.astype(np.int16, copy=False)))
+        try:
+            self._agent.put(max(self._offset(), self._agent.end), pcm.astype(np.int16, copy=False).tobytes())
+        except Exception:
+            logger.debug("dropped a piece of the reply", exc_info=True)
 
     def cut_agent(self) -> None:
         """The caller spoke and the browser emptied its queue: drop what was never played."""
-        now = self._offset()
-        while self._agent and self._agent[-1][0] >= now:
-            self._agent.pop()
-        if self._agent:
-            offset, last = self._agent[-1]
-            self._agent[-1] = (offset, last[: now - offset])
+        if not self._closed:
+            self._agent.cut(self._offset())
 
     def add_sources(self, sources: list[dict[str, str]]) -> None:
         """Pages shown for the turn in progress; kept with it when it is written down."""
@@ -249,16 +263,13 @@ class CallRecorder:
         return list(self._turns)
 
     def _write_wav(self, path: Path, total: int) -> None:
-        left = _assemble(self._caller, total)
-        right = _assemble(self._agent, total)
-        interleaved = np.empty(total * 2, dtype=np.int16)
-        interleaved[0::2] = left
-        interleaved[1::2] = right
         with wave.open(str(path), "wb") as w:
             w.setnchannels(2)
             w.setsampwidth(2)
             w.setframerate(config.INPUT_SAMPLE_RATE)
-            w.writeframes(interleaved.tobytes())
+            for at in range(0, total, _BLOCK):
+                count = min(_BLOCK, total - at)
+                w.writeframes(np.column_stack((self._caller.read(at, count), self._agent.read(at, count))).tobytes())
 
     async def _summarise(self) -> dict[str, Any]:
         """The outcome, extracted by the model that held the call."""
@@ -271,14 +282,10 @@ class CallRecorder:
         if self._closed:
             return
         self._closed = True
-        if not self._caller and not self._agent:
-            return  # A connection that never carried audio is not a call.
-
-        total = max(
-            (offset + samples.size for offset, samples in (*self._caller, *self._agent)),
-            default=0,
-        )
-        if total <= 0:
+        total = max(self._caller.end, self._agent.end)
+        if not total:  # A connection that never carried audio is not a call.
+            self._caller.close()
+            self._agent.close()
             return
 
         try:
@@ -287,7 +294,11 @@ class CallRecorder:
             # The WAV is the artefact worth having; write it before spending a
             # network round-trip on the summary, so a summary failure (or a
             # shutdown during one) cannot cost us the recording.
-            await asyncio.to_thread(self._write_wav, wav_path, total)
+            try:
+                await asyncio.to_thread(self._write_wav, wav_path, total)
+            finally:
+                self._caller.close()
+                self._agent.close()
 
             summary = await self._summarise()
             ended = time.time()
@@ -324,8 +335,7 @@ def start(call_id: str, *, voice: str, channel: str = "web") -> CallRecorder | N
     if not config.RECORDING_ENABLED:
         return None
     try:
-        storage_dir()
+        return CallRecorder(call_id, voice=voice, channel=channel)
     except Exception as exc:  # noqa: BLE001 - unwritable disk disables recording
         logger.warning("Recording disabled: %s is not writable (%r)", config.RECORDINGS_DIR, exc)
         return None
-    return CallRecorder(call_id, voice=voice, channel=channel)

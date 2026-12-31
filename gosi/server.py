@@ -6,6 +6,8 @@
 from __future__ import annotations
 
 import asyncio
+import ctypes
+import gc
 import json
 import logging
 from contextlib import asynccontextmanager
@@ -132,10 +134,39 @@ async def service() -> dict:
     }
 
 
+_calls = 0
+_tidying: asyncio.TimerHandle | None = None
+
+
+def _tidy() -> None:
+    """Give a finished call's memory back to the system.
+
+    A call's parts refer to each other, so Python frees them only when it next
+    looks, and the C library then keeps the space: after twenty calls a server
+    that idles at 200 MB held 500 (Render, 2026-12-31).
+    """
+    global _tidying
+    _tidying = None
+    gc.collect()
+    try:
+        ctypes.CDLL("libc.so.6").malloc_trim(0)
+    except (OSError, AttributeError):  # not Linux
+        pass
+
+
 @app.websocket("/v1/realtime")
 async def realtime(websocket: WebSocket) -> None:
+    global _calls, _tidying
     await websocket.accept()
-    await RealtimeSession(websocket).run()
+    _calls += 1
+    try:
+        if busy := _calls > config.MAX_CALLS:
+            logger.warning("%d calls at once, more than MAX_CALLS: telling this caller to try later", _calls)
+        await RealtimeSession(websocket, busy=busy).run()
+    finally:
+        _calls -= 1
+        if _tidying is None:  # once for calls that end together
+            _tidying = asyncio.get_running_loop().call_later(1, _tidy)
 
 
 def main() -> None:

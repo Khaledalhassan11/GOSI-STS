@@ -55,6 +55,18 @@ jobs:
           echo "::notice::Memory peak (with file cache): $((peak / 1048576)) MB; now: $(docker stats --no-stream --format '{{.MemUsage}}' gosi)"
           test "$(docker inspect -f '{{.State.Running}} {{.State.OOMKilled}}' gosi)" = "true false"
           docker exec gosi sh -c "grep -E 'oom|max' /sys/fs/cgroup/memory.events" || true
+      - name: Many callers at once do not bring it down, and their memory comes back
+        run: |
+          used() { docker exec gosi awk '$1 == "anon" {print int($2 / 1048576)}' /sys/fs/cgroup/memory.stat; }
+          before=$(used)
+          docker exec -i gosi python - 15 20 < tests/callers.py
+          docker exec -i gosi python - 20 20 < tests/callers.py  # five more than MAX_CALLS: told to try later
+          sleep 15
+          after=$(used)
+          echo "::notice::Memory before the calls: $before MB; after 35 of them: $after MB"
+          test "$(docker inspect -f '{{.State.Running}} {{.State.OOMKilled}}' gosi)" = "true false"
+          test "$after" -lt 350
+          curl -sf -m 5 localhost:10000/healthz >/dev/null
       - name: If the agent stops, the container stops too
         run: |
           docker exec gosi python -c "

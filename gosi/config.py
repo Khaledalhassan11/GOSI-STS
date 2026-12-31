@@ -246,6 +246,10 @@ FAREWELL = _env("FAREWELL", "شكراً لتواصلك مع التأمينات �
 THANKS_REPLY = _env("THANKS_REPLY", "العفو، حياك الله. تبي أساعدك بشي ثاني؟")
 # The reply to "لحظة": the line stays open.
 WAIT_REPLY = _env("WAIT_REPLY", "تفضل، خذ راحتك. أنا معك على الخط.")
+# Calls held at once; the next caller hears BUSY_REPLY and the line closes. The
+# hosted model answers about 15 people talking at the same time on this account.
+MAX_CALLS = _env_int("MAX_CALLS", 15)
+BUSY_REPLY = _env("BUSY_REPLY", "حياك الله في التأمينات الاجتماعية. جميع الخطوط مشغولة الآن، فضلاً أعد الاتصال بعد دقائق.")
 # Spoken when a turn fails outright. Silence after the caller speaks is the
 # worst outcome: they cannot tell a dropped line from an agent still thinking.
 FAILURE_REPLY = _env("FAILURE_REPLY", "عذراً، صار خلل تقني مؤقت. ممكن تعيد كلامك؟")

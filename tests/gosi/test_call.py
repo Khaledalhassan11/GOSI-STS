@@ -3,6 +3,7 @@
 import asyncio
 import base64
 import json
+import wave
 import re
 
 import httpx
@@ -183,16 +184,45 @@ async def test_recording_masks_ids_and_keeps_sources(line):
     assert meta["turns"][1]["sources"] and (line.dir / meta["audio"]).stat().st_size > 1000
 
 
-def test_recorder_lays_fast_audio_end_to_end_and_cuts_on_barge_in(monkeypatch):
+async def test_recorder_lays_fast_audio_end_to_end_and_cuts_on_barge_in(monkeypatch, tmp_path):
+    monkeypatch.setattr(config, "RECORDINGS_DIR", str(tmp_path))
+    monkeypatch.setattr(config, "RECORDING_SUMMARY", False)
     rec = recording.CallRecorder("x", voice="reem")
     now = [0]
     monkeypatch.setattr(rec, "_offset", lambda: now[0])
     for _ in range(3):  # three seconds pushed at once
         rec.add_agent(np.ones(16_000, dtype=np.int16))
-    assert [o for o, _ in rec._agent] == [0, 16_000, 32_000]
+    assert rec._agent.end == 48_000
     now[0] = 24_000
     rec.cut_agent()
-    assert sum(p.size for _, p in rec._agent) == 24_000
+    assert rec._agent.end == 24_000
+    now[0] = 400_000  # 25 seconds in: more than one block of the file
+    rec.add_caller(np.full(16_000, 7, dtype=np.int16).tobytes())
+    await rec.close()
+    with wave.open(str(tmp_path / "x.wav")) as w:
+        assert (w.getnchannels(), w.getframerate(), w.getnframes()) == (2, 16_000, 416_000)
+        caller, agent_side = np.frombuffer(w.readframes(416_000), dtype=np.int16).reshape(-1, 2).T
+    assert agent_side[:24_000].all() and not agent_side[24_000:].any()
+    assert (caller[400_000:] == 7).all() and not caller[:400_000].any()
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["x.json", "x.wav"]
+
+
+def test_every_call_shares_one_detector_and_keeps_its_own_state():
+    one, other = vad.TurnDetector(), vad.TurnDetector()
+    assert one._vad._session is other._vad._session
+    one.push((np.random.default_rng(1).integers(-9000, 9000, 16_000).astype(np.int16)).tobytes())
+    assert one._vad._state.any() and not other._vad._state.any()
+
+
+async def test_one_caller_too_many_is_told_so_and_the_line_closes(line):
+    ws = Socket()
+    task = asyncio.create_task(realtime.RealtimeSession(ws, busy=True).run())
+    await ws.inbox.put({"type": "response.create"})
+    await ws.until(lambda: ws.of("gosi.call.ended"))
+    assert transcript(ws) == config.BUSY_REPLY and ws.of("gosi.call.ended")[0]["reason"] == "busy"
+    assert ws.of("response.output_audio.delta")
+    ws.inbox.put_nowait(None)
+    await task
 
 
 async def test_audio_reaches_the_client_as_pcm16(line):

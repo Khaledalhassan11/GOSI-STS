@@ -62,8 +62,9 @@ def _id(prefix: str) -> str:
 
 
 class RealtimeSession:
-    def __init__(self, websocket: WebSocket) -> None:
+    def __init__(self, websocket: WebSocket, *, busy: bool = False) -> None:
         self.ws = websocket
+        self._busy = busy  # one call too many: say so and close
         self.id = _id("sess")
         self.detector = TurnDetector()
 
@@ -110,7 +111,7 @@ class RealtimeSession:
         self.channel = getattr(websocket, "channel", "web")
         self._greeted = False
         self._ended = False
-        self.recorder = recording.start(self.id, voice=self.voice, channel=self.channel)
+        self.recorder = None if busy else recording.start(self.id, voice=self.voice, channel=self.channel)
 
     # ── transport ────────────────────────────────────────────────────────
 
@@ -240,6 +241,8 @@ class RealtimeSession:
             await self.send_error("Invalid base64 audio", "invalid_request_error")
             return
 
+        if self._busy:
+            return
         if self.recorder is not None:
             self.recorder.add_caller(pcm)
 
@@ -539,6 +542,10 @@ class RealtimeSession:
 
     async def _speak_opening(self) -> None:
         self._greeted = True
+        if self._busy:
+            await self._speak_line(config.BUSY_REPLY)
+            await self._end_call(max(0.0, self._playing_until - time.monotonic()), reason="busy")
+            return
         await self._speak_line(agent.opening(self.voice))
 
     async def _speak_line(self, line: str) -> None:
@@ -879,7 +886,7 @@ class RealtimeSession:
         if script.is_farewell(full):
             await self._end_call(max(0.0, self._playing_until - time.monotonic()))
 
-    async def _end_call(self, drain_seconds: float) -> None:
+    async def _end_call(self, drain_seconds: float, *, reason: str = "farewell") -> None:
         """The agent said goodbye. Tell the client, so it can hang up.
 
         Audio reaches the browser far faster than it plays, so the farewell
@@ -887,11 +894,11 @@ class RealtimeSession:
         long the client should let playback run before closing the line.
         """
         self._ended = True
-        logger.info("session %s: call ended by the agent's farewell", self.id)
+        logger.info("session %s: call ended by the agent (%s)", self.id, reason)
         await self.send(
             {
                 "type": "gosi.call.ended",
-                "reason": "farewell",
+                "reason": reason,
                 "drain_ms": int(drain_seconds * 1000),
             }
         )
