@@ -159,6 +159,17 @@ def asks_to_wait(text: str) -> bool:
     return bool(_WAIT.fullmatch(normalise(text)))
 
 
+_STOPS_SHORT = re.compile(
+    r"(?:^|\s)(?:عن|في|من|علي|الي|مع|لو|اذا|هل|او|ان|اني|عشان|علشان|اللي|بخصوص|بالنسبه|بالنسبه ل|و)$"
+    r"|(?:^|\s)(?:ابي|ابغي|ابغا|ودي|بغيت|حاب|حابه|ممكن) (?:اعرف|اسال|استفسر|اسالك|اسالكم)$"
+)
+
+
+def stops_short(text: str) -> bool:
+    """ "أبي أعرف عن": more is coming, so the caller is given longer to say it."""
+    return not text.rstrip().endswith(("؟", "?")) and bool(_STOPS_SHORT.search(normalise(text)))
+
+
 _EARLY = re.compile(r"مبكر|بدري|قبل السن")
 _NOT_HOW_LONG = re.compile(r"معاش|راتب|رواتب|كم (?:يطلع|يعط|اخذ|يصرف|يجي)|كيف|طريقه|اوراق|مستند|عسكر|ضم|ساند|زوج|ابوي|اخوي|اختي|ولدي")
 

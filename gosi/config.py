@@ -205,6 +205,8 @@ VAD_MAX_UTTERANCE_MS = _env_int("VAD_MAX_UTTERANCE_MS", 30_000)
 # separately is worse than a short wait. Nearly free: transcription of the
 # first fragment runs during the window and takes longer than the window.
 TURN_GRACE_MS = _env_int("TURN_GRACE_MS", 900)
+# And this much longer when what was heard plainly stops short ("أبي أعرف عن").
+UNFINISHED_GRACE_MS = _env_int("UNFINISHED_GRACE_MS", 1500)
 
 # ── The organisation ─────────────────────────────────────────────────────
 COMPANY_NAME = _env("COMPANY_NAME", "المؤسسة العامة للتأمينات الاجتماعية")

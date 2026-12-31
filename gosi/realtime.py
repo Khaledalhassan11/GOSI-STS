@@ -289,7 +289,9 @@ class RealtimeSession:
         audio = event.get("audio") or b""
         if len(audio) < int(config.INPUT_SAMPLE_RATE * 0.35) * 2:  # under ~350 ms
             self._user_speaking = False
-            if not self._fragments:
+            if self._fragments:
+                self._arm_grace()  # a click after the question must not leave it unanswered
+            else:
                 self._pending_item_id = ""
             return
 
@@ -344,10 +346,19 @@ class RealtimeSession:
             early[1].cancel()
         return await providers.rewrite_question(talk, agent.SEARCH_PROMPT)
 
+    async def _stops_short(self, fragments: list[tuple[asyncio.Task, float]]) -> bool:
+        try:
+            texts = await asyncio.gather(*(asyncio.shield(task) for task, _ in fragments))
+        except Exception:  # noqa: BLE001 - the turn itself reports it
+            return False
+        return script.stops_short(self._stitch(texts, fragments))
+
     async def _finalize_after_grace(self) -> None:
         early = asyncio.create_task(self._begin_early(list(self._fragments)))
         try:
             await asyncio.sleep(config.TURN_GRACE_MS / 1000)
+            if await self._stops_short(list(self._fragments)):
+                await asyncio.sleep(config.UNFINISHED_GRACE_MS / 1000)
         except asyncio.CancelledError:
             early.cancel()
             self._forget_early()

@@ -783,3 +783,30 @@ async def test_working_without_a_reply_is_asked_again_plainly(line):
                                          ("كيف استفيد من سند", "كيف استفيد من ساند"), ("أحتاج مستند", "أحتاج مستند"), ("سند قبض", "سند قبض")])
 def test_mishearings_put_right(heard, said):
     assert providers.repair(heard) == said
+
+
+@pytest.mark.parametrize("text, short", [("أبي أعرف عن", True), ("أبي أعرف", True), ("طيب لو", True), ("ممكن أسأل", True), ("كم؟", False), ("طيب كم", False), ("عندي سؤال", False),
+                                         ("أبي أعرف عن ساند", False), ("وش تقصد في؟", False), ("لا", False), ("إي", False)])
+def test_a_sentence_that_stops_short(text, short):
+    assert script.stops_short(text) is short
+
+
+async def test_a_long_pause_after_half_a_sentence_is_waited_out(line, monkeypatch):
+    monkeypatch.setattr(config, "TURN_GRACE_MS", 30)
+    monkeypatch.setattr(config, "UNFINISHED_GRACE_MS", 400)
+    line.replies += ["المدة من 25 إلى 30 سنة."]
+    await line.say("أبي أعرف عن", wait=False)
+    await asyncio.sleep(0.15)  # longer than the usual wait
+    assert not line.prompts
+    await line.say("التقاعد المبكر، كم سنة خدمة يحتاج؟", wait=False)
+    await line.until(lambda: transcript(line) == "المدة من 25 إلى 30 سنة.")
+    assert len(line.prompts) == 1 and "أبي أعرف عن التقاعد المبكر" in line.prompts[0]["messages"][-1]["content"]
+
+
+async def test_a_click_after_the_question_does_not_lose_it(line, monkeypatch):
+    monkeypatch.setattr(config, "TURN_GRACE_MS", 60)
+    line.replies += ["المدة سنة."]
+    await line.say("كم مدة الاشتراك المطلوبة لتعويض ساند؟", wait=False)
+    await line.session._on_speech_started({"audio_start_ms": 0})
+    await line.session._on_speech_stopped({"audio_end_ms": 0, "audio": b"\1\0" * 1600})
+    await line.until(lambda: transcript(line) == "المدة سنة.")
