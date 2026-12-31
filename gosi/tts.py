@@ -16,6 +16,7 @@ import logging
 import uuid
 from collections.abc import AsyncIterator
 
+import httpx
 import numpy as np
 import websockets
 from scipy.signal import firwin, lfilter
@@ -94,6 +95,7 @@ class WittifyTTS:
                 ws = await websockets.connect(
                     config.WITTIFY_TTS_URL,
                     additional_headers={"X-API-Key": key},
+                    user_agent_header=config.USER_AGENT,
                     max_size=None,
                     open_timeout=10,
                     ping_interval=20,
@@ -198,6 +200,24 @@ class WittifyTTS:
                 self._abandoned.add(rid)
                 with contextlib.suppress(Exception):
                     await ws.send(json.dumps({"type": "cancel", "request_id": rid}))
+
+
+async def check() -> dict:
+    """Whether Wittify lets this server in, for /health: a silent agent should say why before anyone calls."""
+    voice, found = WittifyTTS(), {}
+    try:
+        await voice.connect()
+        found["status"] = "ready"
+    except Exception as exc:  # noqa: BLE001 - whatever it is, it is the answer
+        found["status"] = str(exc) or repr(exc)
+    finally:
+        await voice.close()
+    with contextlib.suppress(Exception):  # the country Wittify's firewall takes this server to be in
+        host = config.WITTIFY_TTS_URL.split("/")[2]
+        async with httpx.AsyncClient(timeout=10, headers={"User-Agent": config.USER_AGENT}) as client:
+            seen = dict(line.partition("=")[::2] for line in (await client.get(f"https://{host}/cdn-cgi/trace")).text.splitlines())
+        found["seen_from"] = seen.get("loc", "")
+    return found
 
 
 async def synthesize(text: str, voice: str | None = None) -> np.ndarray:

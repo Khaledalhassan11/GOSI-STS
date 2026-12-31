@@ -12,12 +12,20 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, WebSocket
 
-from gosi import config, knowledge, live, providers, resummarise, update
+from gosi import config, knowledge, live, providers, resummarise, tts, update
 from gosi.realtime import RealtimeSession
 from gosi.vad import ensure_model
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s  %(levelname)-7s %(name)s: %(message)s")
 logger = logging.getLogger("gosi.server")
+
+
+VOICE_CHECK: dict = {}
+
+
+async def _check_voice() -> None:
+    VOICE_CHECK.update(await tts.check())
+    logger.log(logging.INFO if VOICE_CHECK["status"] == "ready" else logging.ERROR, "Wittify's voice, asked at startup: %s", VOICE_CHECK)
 
 
 async def _refresh_summaries() -> None:
@@ -71,11 +79,13 @@ async def lifespan(_app: FastAPI):
     for name in missing_keys():
         logger.warning("%s is not set: calls will not work until it is.", name)
     fresh = asyncio.create_task(live.keep_fresh())
+    voice = asyncio.create_task(_check_voice())
     catching_up = asyncio.create_task(_refresh_summaries())
     try:
         yield
     finally:
         fresh.cancel()
+        voice.cancel()
         catching_up.cancel()
         await providers.aclose()
 
@@ -94,6 +104,7 @@ async def health() -> dict:
         "llm": config.GROQ_LLM_MODEL,
         "tts": "wittify",
         "voice": config.TTS_VOICE,
+        "voice_check": VOICE_CHECK,
         "agent": agent_name,
         "missing_keys": missing_keys(),
     }

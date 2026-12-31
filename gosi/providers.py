@@ -27,7 +27,7 @@ from gosi import config
 logger = logging.getLogger(__name__)
 
 # The ASR gateway sits behind Cloudflare, which 403s the default client UA.
-_HEADERS = {"User-Agent": "gosi-voice-agent/1.0"}
+_HEADERS = {"User-Agent": config.USER_AGENT}
 
 # How many times to try a chat completion before giving up.
 LLM_ATTEMPTS = 4

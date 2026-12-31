@@ -106,3 +106,12 @@ async def test_a_refusal_by_country_is_not_blamed_on_the_key(key, monkeypatch, p
         monkeypatch.setattr(config, "WITTIFY_TTS_URL", f"ws://127.0.0.1:{server.sockets[0].getsockname()[1]}/tts")
         with pytest.raises(tts.TTSError, match=says):
             await tts.synthesize("تمام", "reem")
+
+
+async def test_the_check_says_ready_or_why_not(key, monkeypatch):
+    async with FakeWittify() as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", server.url)
+        assert (await tts.check())["status"] == "ready"
+    async with FakeWittify(key="another") as server:
+        monkeypatch.setattr(config, "WITTIFY_TTS_URL", server.url)
+        assert "WITTIFY_TTS_API_KEY" in (await tts.check())["status"]

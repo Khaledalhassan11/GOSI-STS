@@ -131,6 +131,8 @@ REWRITE_PATIENCE_S = _env_float("REWRITE_PATIENCE_S", 1.5)
 # The docs name wss://api.wittify.ai/tts, which speaks the same protocol but
 # answers our key with "Invalid API key". This address accepts it. A key made in the Wittify console may need the other.
 WITTIFY_TTS_URL = _env("WITTIFY_TTS_URL", "wss://faseeh.wittify.ai/wittify_tts/v1/tts/stream")
+# How the app names itself to the services; Cloudflare refuses some default client names.
+USER_AGENT = "gosi-voice-agent/1.0"
 WITTIFY_DIALECT = _env("WITTIFY_DIALECT", "najdi")
 # Wittify answers only from Saudi Arabia (tested 31 December 2026: Riyadh and Jeddah get
 # through; Frankfurt, the US, Singapore, London and Dubai do not). Elsewhere every
