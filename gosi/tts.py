@@ -163,8 +163,7 @@ class WittifyTTS:
             silent = f"{'The Wittify gateway' if _through_gateway() else 'Wittify'} does not answer (timed out)."
         if self._unanswered_at is not None and time.monotonic() - self._unanswered_at < DOWN_FOR_S:
             raise TTSError(silent)
-        key = config.require("WITTIFY_TTS_API_KEY", config.WITTIFY_TTS_API_KEY)
-        headers = {"X-API-Key": key}
+        headers = {} if self._browser else {"X-API-Key": config.require("WITTIFY_TTS_API_KEY", config.WITTIFY_TTS_API_KEY)}
         if config.WITTIFY_GATEWAY_TOKEN and _through_gateway():
             headers["X-Gateway-Token"] = config.WITTIFY_GATEWAY_TOKEN
         failure = ""
