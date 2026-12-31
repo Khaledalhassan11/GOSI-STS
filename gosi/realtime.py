@@ -763,7 +763,8 @@ class RealtimeSession:
         async def speak(chunk: str) -> None:
             nonlocal tts_failed
             heard = [m["content"] for m in self.history if m["role"] == "user"]
-            chunk = agent.without_a_guessed_rank(agent.without_misplaced_condolence(chunk, heard), heard)
+            told = [m["content"] for m in self.history if m["role"] == "assistant"]
+            chunk = agent.without_a_guessed_rank(agent.without_misplaced_condolence(chunk, heard, told), heard)
             if not re.search(r"\w", chunk):
                 return  # the guess was all of it
             first = not rendered
@@ -795,7 +796,8 @@ class RealtimeSession:
                     if "done" in event:
                         continue
                     chunk = event["text"]
-                    alone = not transcript_parts and not script.without_farewell(chunk)
+                    # The farewell itself comes in two pieces, cut at its comma.
+                    alone = not script.without_farewell(" ".join([*transcript_parts, chunk]))
                     if asked or script.asks_question(chunk) or not alone:
                         chunk = script.without_farewell(chunk)
                         if not chunk:

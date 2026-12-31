@@ -194,7 +194,10 @@ VAD_MIN_SPEECH_MS = _env_int("VAD_MIN_SPEECH_MS", 200)
 # so it is the first knob for perceived latency; below ~500 ms it starts
 # cutting people off mid-sentence, which costs far more than it saves.
 VAD_SILENCE_MS = _env_int("VAD_SILENCE_MS", 550)
-VAD_SPEECH_PAD_MS = _env_int("VAD_SPEECH_PAD_MS", 120)
+# Kept from before the speech began, besides the VAD_MIN_SPEECH_MS it takes to
+# recognise it. With less the first word goes missing: it was heard right in 31
+# of 44 questions with 120 ms in all, in 41 with 320 or 500 (2026-12-31).
+VAD_SPEECH_PAD_MS = _env_int("VAD_SPEECH_PAD_MS", 300)
 VAD_MAX_UTTERANCE_MS = _env_int("VAD_MAX_UTTERANCE_MS", 30_000)
 # After the VAD calls the end of an utterance, wait this long for the
 # caller to carry on before treating it as a finished turn. People pause

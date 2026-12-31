@@ -128,6 +128,34 @@ def contribution_rates(today: date) -> str:
     Under the new law the pension share climbs each July. Handed the table, the
     model quotes its last row, so the row in force is picked here instead.
     """
+    rates = _rates(today)
+    if not rates:
+        return ""
+    before, now, ahead, hazards = rates
+    rising = f"، وترتفع إلى {'، ثم '.join(f'{w:g}% و{e:g}% من {day} يوليو {year}' for day, year, w, e in ahead)}" if ahead else ""
+    return (
+        f"من له مدة اشتراك قبل 3 يوليو 2024 يُخصم من أجره {before[0]:g}% ويدفع صاحب العمل {before[1]:g}%؛ "
+        f"ومن يخضع للنظام الجديد (لا مدة له قبل ذلك التاريخ) يُخصم منه {now[0]:g}% ويدفع صاحب العمل {now[1]:g}%{rising}؛ "
+        f"وغير السعودي مشمول بالأخطار المهنية فقط: يدفع صاحب العمل {hazards:g}% ولا يُخصم من الموظف شيء"
+    )
+
+
+def contributions(wage: int, today: date) -> str:
+    """The same for one wage, in riyals. Left to do the sum, the model gives the percentages and stops."""
+    rates = _rates(today)
+    if not rates:
+        return ""
+    (worker, employer), (new_worker, new_employer), _, hazards = rates
+    due = min(wage, 45_000)
+    part = lambda percent: f"{round(due * percent / 100, 2):g}"  # noqa: E731
+    return (
+        f"على أجر {wage} ريال شهرياً. سعودي له اشتراك قبل 3 يوليو 2024: يُخصم منه {part(worker)} ريالاً ويدفع صاحب العمل {part(employer)}. "
+        f"سعودي على النظام الجديد: يُخصم منه {part(new_worker)} ويدفع صاحب العمل {part(new_employer)}. غير السعودي: يدفع صاحب العمل {part(hazards)} ولا يُخصم منه شيء"
+    )
+
+
+def _rates(today: date) -> tuple | None:
+    """((worker, employer) before the reform, the same under the new law today, its rises to come, the hazards share), in percent."""
     table = shares = None
     for c in knowledge.load().chunks:
         if c["kind"] == "faq" and "الزيادة التدريجية في نسب اشتراكات" in c["title"]:
@@ -137,17 +165,12 @@ def contribution_rates(today: date) -> str:
             before = re.search(r"نسبة \((\d+)%\)، ونسبة \((\d+)%\)", c["text"])
     due = [r for r in table or () if date(int(r[1]), 7, int(r[0])) <= today]
     if not due or not shares:
-        return ""
+        return None
     hazards, saned = float(shares[2]), float(shares[3])
     old_employer, old_worker = float(before[1]), float(before[2])
     worker, employer = float(due[-1][2]), float(due[-1][3])
-    ahead = [f"{float(w) + saned:g}% و{float(e) + saned + hazards:g}% من {int(day)} يوليو {year}" for day, year, w, e in table[len(due):]]
-    rising = f"، وترتفع إلى {'، ثم '.join(ahead)}" if ahead else ""
-    return (
-        f"من له مدة اشتراك قبل 3 يوليو 2024 يُخصم من أجره {old_worker + saned:g}% ويدفع صاحب العمل {old_employer + saned + hazards:g}%؛ "
-        f"ومن يخضع للنظام الجديد (لا مدة له قبل ذلك التاريخ) يُخصم منه {worker + saned:g}% ويدفع صاحب العمل {employer + saned + hazards:g}%{rising}؛ "
-        f"وغير السعودي مشمول بالأخطار المهنية فقط: يدفع صاحب العمل {hazards:g}% ولا يُخصم من الموظف شيء"
-    )
+    ahead = [(int(day), year, float(w) + saned, float(e) + saned + hazards) for day, year, w, e in table[len(due):]]
+    return (old_worker + saned, old_employer + saned + hazards), (worker + saned, employer + saned + hazards), ahead, hazards
 
 
 EARLY_TABLE = "ما هي المدة المؤهلة لاستحقاق معاش التقاعد المبكر"  # the entry that holds it
@@ -506,6 +529,7 @@ def call_centre_open(now: datetime) -> bool:
 # page says. When it stops saying so the line is dropped, and the published text
 # alone answers: a law can change overnight, a sentence in the code cannot.
 _WRITTEN_FROM = {
+    "nafath": ("service", r"^احتساب مدة إعارة", r"النفاذ الوطني الموحد"),
     "hours": ("contact", r"مركز الاتصال", r"199044.*920014000.*من الأحد إلى الخميس 8 صباحًا - 8 مساءً"),
     "payday": ("faq", r"متى سيصرف معاشي", r"الأول من كل شهر ميلادي"),
     "maternity": ("faq", r"تعويض الأمومة", r"قبل شهر من التاريخ المحدد للولادة"),

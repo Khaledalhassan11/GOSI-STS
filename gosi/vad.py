@@ -93,14 +93,15 @@ class TurnDetector:
         self._samples_seen = 0
         self._speech_start_sample = 0
 
-        # Rolling pre-roll used to prepend context to a detected utterance.
-        pad_samples = int(config.VAD_SPEECH_PAD_MS * config.INPUT_SAMPLE_RATE / 1000)
-        self._pad_samples = pad_samples
+        rate = config.INPUT_SAMPLE_RATE
+        self._min_speech_frames = max(1, int(config.VAD_MIN_SPEECH_MS * rate / 1000 / WINDOW))
+        # Rolling pre-roll used to prepend context to a detected utterance. It
+        # also holds the frames that trip the detector, so it must be longer
+        # than those or the utterance would begin after its own first sound.
+        self._pad_samples = int(config.VAD_SPEECH_PAD_MS * rate / 1000) + self._min_speech_frames * WINDOW
         self._preroll = np.empty(0, dtype=np.int16)
         self._utterance: list[np.ndarray] = []
 
-        rate = config.INPUT_SAMPLE_RATE
-        self._min_speech_frames = max(1, int(config.VAD_MIN_SPEECH_MS * rate / 1000 / WINDOW))
         self._min_silence_frames = max(1, int(config.VAD_SILENCE_MS * rate / 1000 / WINDOW))
         self._max_utterance_samples = int(config.VAD_MAX_UTTERANCE_MS * rate / 1000)
 

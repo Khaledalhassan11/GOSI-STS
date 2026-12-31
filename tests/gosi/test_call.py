@@ -9,7 +9,7 @@ import httpx
 import numpy as np
 import pytest
 
-from gosi import agent, config, knowledge, live, providers, realtime, recording, script
+from gosi import agent, config, knowledge, live, providers, realtime, recording, script, vad
 from tests.gosi.fake_wittify import FakeWittify
 
 
@@ -213,7 +213,7 @@ async def test_thanks_brings_no_sources_and_yes_follows_the_offer(line):
 
 
 @pytest.mark.parametrize("text,courtesy", [("شكراً مع السلامة", True), ("لا شكراً", True), ("يعطيك العافية", True), ("لا", False),
-                                           ("شهادة السلامة المهنية", False), ("شكراً بس كم مدة ساند", False), ("نعم", False)])
+                                           ("شهادة السلامة المهنية", False), ("طيب شكراً، مع السلامة", True), ("تمام مشكور", True), ("طيب", False), ("تمام", False), ("شكراً بس كم مدة ساند", False), ("نعم", False)])
 def test_courtesy(text, courtesy):
     assert script.is_courtesy(text) is courtesy
 
@@ -715,3 +715,42 @@ def test_what_the_model_thinks_is_never_part_of_the_answer():
         assert await told("<think>never closed") == ""
 
     asyncio.run(run())
+
+
+async def test_a_farewell_from_the_model_is_said_whole_and_hangs_up(line):
+    line.replies.append(config.FAREWELL)
+    await line.say("خلصت أسئلتي كلها")
+    assert line.of("response.output_audio_transcript.done")[-1]["transcript"] == config.FAREWELL
+    assert line.of("gosi.call.ended")
+
+
+def test_condolences_are_said_once():
+    said, told = ["أبوي توفى"], ["عظم الله أجرك، لها المعاش."]
+    assert agent.without_misplaced_condolence("عظم الله أجرك. لا، المتزوجة لا تستحق.", said, told) == "لا، المتزوجة لا تستحق."
+
+
+@pytest.mark.parametrize("written, spoken", [
+    ("نعم، تقدر تخدمك الحكومية مع الخاص.", "نعم، تقدر تضم خدمتك الحكومية مع الخاص."), ("تقدر تخدمتك في الحكومة", "تقدر تضم خدمتك في الحكومة"),
+    ("وعملك ما يزيد عن 59 سنة", "وعمرك ما يزيد عن 59 سنة"), ("كم كان راتبك وعملك يوم الإصابة؟", "كم كان راتبك وعمرك يوم الإصابة؟"),
+    ("30 سنة،حسب مدتك", "30 سنة، حسب مدتك"), ("راتبك وعملك في الشركة", "راتبك وعملك في الشركة"), ("خدمة تخدمك", "خدمة تخدمك"),
+])
+def test_slips_of_the_model_are_put_right(written, spoken):
+    assert agent.clean_for_speech(written) == spoken
+
+
+async def test_a_number_is_never_cut_at_its_comma():
+    async def pieces():
+        for text in ("أعلى راتب مسجل للاشتراك هو 45", ",", "000 ريال شهرياً، وما زاد عنه لا يحتسب."):
+            yield {"text": text}
+    assert "45000 ريال" in [e async for e in agent.speakable_chunks(pieces())][0]["text"]
+
+
+def test_the_first_sound_of_a_sentence_is_kept(monkeypatch):
+    """What trips the detector takes 192 ms; the utterance begins before that, not after."""
+    detector = vad.TurnDetector()
+    loud = iter([0.0] * 30 + [1.0] * 40 + [0.0] * 40)
+    monkeypatch.setattr(detector._vad, "probability", lambda frame: next(loud))
+    sound = np.concatenate([np.full(vad.WINDOW, n + 1, np.int16) for n in range(110)])
+    heard = np.frombuffer(next(e["audio"] for e in detector.push(sound.tobytes()) if e["type"] == "speech_stopped"), np.int16)
+    before = (31 - heard[0]) * vad.WINDOW / config.INPUT_SAMPLE_RATE * 1000
+    assert config.VAD_SPEECH_PAD_MS <= before + 32 and 70 in heard

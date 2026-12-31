@@ -61,14 +61,19 @@ def without_farewell(text: str) -> str:
 
 _COURTESY = re.compile(
     r"(?:^|\s)(?:شكرا|مشكور|مشكوره|جزيلا|لك|لكم|مع السلامه|السلام عليكم|في امان الله|الله يحفظك|الله يعافيك|يعطيك العافيه"
+    r"|طيب|تمام|زين|ماشي|اوكي|اوك|اوكيه|يلا|حسنا|ابد|سلمت|سلمتي|كفيت|ووفيت|كفيتي|ووفيتي"
     r"|ما قصرت|ما قصرتي|باي|خلاص|لا|بس|كذا|ما عندي شي ثاني|هذا كل شي|جزاك الله خير|تسلم|تسلمين)(?=\s|$)"
 )
+
+
+# On their own these answer what the agent just asked.
+_ANSWERS = {"لا", "طيب", "تمام", "زين", "ماشي", "اوكي", "اوك", "اوكيه", "حسنا", "يلا"}
 
 
 def is_courtesy(text: str) -> bool:
     """True for thanks and goodbyes with no question in them. A bare "لا" is an answer, not one of these."""
     folded = normalise(text)
-    return bool(folded) and folded != "لا" and not asks_for_more(text) and not _COURTESY.sub("", _COURTESY.sub("", folded)).strip()
+    return bool(folded) and folded not in _ANSWERS and not asks_for_more(text) and not _COURTESY.sub("", _COURTESY.sub("", folded)).strip()
 
 
 _LEAVING = re.compile(r"مع السلامه|في امان الله|باي|خلاص|ما عندي شي ثاني|هذا كل شي|^لا(?=\s)")

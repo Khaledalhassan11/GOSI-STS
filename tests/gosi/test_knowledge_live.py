@@ -644,3 +644,29 @@ def test_five_to_ten_years_can_be_made_up_to_a_pension():
 ])
 def test_two_jobs_are_not_taken_for_the_years_of_one(said, years):
     assert live.own_service([said]) == years
+
+
+def test_the_share_of_pay_is_the_benefits_after_a_benefit():
+    rule = agent._own_rules(["وش هو ساند؟", "كم مدة صرف التعويض؟", "طيب وكم نسبته من الراتب؟"])
+    assert "نسبة ما يُصرف له" in rule and "11.75%" not in rule
+    assert "11.75%" in agent._own_rules(["كم نسبة التأمينات من الراتب؟"])
+
+
+def test_contributions_are_worked_out_in_riyals():
+    sums = live.contributions(5000, date(2026, 12, 31))
+    assert all(f" {n}" in sums for n in ("487.5", "587.5", "537.5", "637.5", "100"))
+    assert "587.5" in agent._own_rules(["كم أدفع عن السعودي راتبه 5000؟"]) and live.contributions(60_000, date(2026, 12, 31)).count("4387.5") == 1
+
+
+def test_a_pension_is_told_before_asking_where_they_work():
+    prompt = agent.build_system_prompt(voice="muhannad", context="", said=["راتبي 10 آلاف وخدمتي 25 سنة، كم معاشي؟"])
+    assert "6250 ريالاً شهرياً في القطاع الخاص، وهو كذلك للموظف المدني، وللعسكري 7143" in prompt
+    assert "ولم يقل أين يعمل" not in agent.build_system_prompt(voice="muhannad", context="", said=["أنا عسكري راتبي 10 آلاف وخدمتي 25 سنة، كم معاشي؟"])
+
+
+@pytest.mark.parametrize("question, rule", [
+    ("متى يفتح فرع الدمام؟", "أوقات دوام الفروع غير منشورة"), ("نسيت كلمة المرور", "النفاذ الوطني"), ("وش الفرق بين النظام القديم والنظام الجديد؟", "الفرق بين النظامين"),
+    ("أنا على التأمينات ولا التقاعد المدني؟", "فلا تفترض أيهما"),
+])
+def test_rules_for_what_was_answered_wrong(question, rule):
+    assert rule in agent._own_rules([question])
