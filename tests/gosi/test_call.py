@@ -5,6 +5,7 @@ import base64
 import json
 import wave
 import re
+import time
 
 import httpx
 import numpy as np
@@ -760,6 +761,7 @@ def test_condolences_are_said_once():
 
 
 @pytest.mark.parametrize("written, spoken", [
+    ("لا أستطيع الاطلاع على رصيدي الشخصي.", "لا أستطيع الاطلاع على رصيدك الشخصي."), ("ثم تحفظ وتعتد الطلب.", "ثم تحفظ وتعتمد الطلب."), ("تقدر تطلع على بياناتك", "تقدر تطلع على بياناتك"),
     ("نعم، تقدر تخدمك الحكومية مع الخاص.", "نعم، تقدر تضم خدمتك الحكومية مع الخاص."), ("تقدر تخدمتك في الحكومة", "تقدر تضم خدمتك في الحكومة"),
     ("وعملك ما يزيد عن 59 سنة", "وعمرك ما يزيد عن 59 سنة"), ("كم كان راتبك وعملك يوم الإصابة؟", "كم كان راتبك وعمرك يوم الإصابة؟"),
     ("30 سنة،حسب مدتك", "30 سنة، حسب مدتك"), ("راتبك وعملك في الشركة", "راتبك وعملك في الشركة"), ("خدمة تخدمك", "خدمة تخدمك"), ("لو كانت وحدها ف50%", "لو كانت وحدها 50%"),
@@ -849,3 +851,48 @@ def test_silence_is_not_looked_at_and_speech_after_it_is_heard(monkeypatch):
     assert not detector.push(np.full(16_000, 20, dtype=np.int16).tobytes()) and not asked
     events = detector.push(np.full(16_000, 900, dtype=np.int16).tobytes()) + detector.push(np.zeros(48_000, dtype=np.int16).tobytes())
     assert [e["type"] for e in events] == ["speech_started", "speech_stopped"] and len(asked) <= 32
+
+
+TOLD = [
+    {"role": "assistant", "content": "السلام عليكم، تفضل، كيف أقدر أخدمك؟"},
+    {"role": "user", "content": "كم سن التقاعد؟"},
+    {"role": "assistant", "content": "سن التقاعد 65 سنة في النظام الجديد. وفي النظام السابق من 58 إلى 65."},
+    {"role": "user", "content": "أنا من مواليد 1980"},
+    {"role": "assistant", "content": "سن تقاعدك 60 سنة إذا كان لك اشتراك سابق. تبي أقول لك عن شروط التقاعد المبكر؟"},
+    {"role": "user", "content": "كم راح يكون معاشي لو راتبي 12000؟"},
+    {"role": "assistant", "content": "معاشك التقديري 6000 ريال شهرياً."},
+]
+
+
+@pytest.mark.parametrize("asked, answer", [
+    ("وش قلت لي عن سن التقاعد في البداية؟", "سن التقاعد 65 سنة في النظام الجديد. وفي النظام السابق من 58 إلى 65."),
+    ("طيب كم قلت لي سن تقاعدي؟", "سن تقاعدك 60 سنة إذا كان لك اشتراك سابق."),
+    ("كم قلت معاشي؟", "معاشك التقديري 6000 ريال شهرياً."),
+    ("وش قلت لي عن ساند؟", ""), ("كم سن التقاعد؟", None), ("كم معاشي؟", None),
+])
+def test_what_was_said_is_repeated_not_worked_out_again(asked, answer):
+    assert script.recalled(asked, TOLD) == answer
+
+
+async def test_a_caller_who_asks_what_was_said_hears_it_again(line):
+    line.replies.append("مدة صرف تعويض ساند 12 شهراً.")
+    await line.say("كم مدة صرف تعويض ساند؟")
+    line.replies.append("غرامة التأخير 2% عن كل شهر.")
+    await line.say("وكم غرامة تأخير الاشتراكات؟")
+    asked = len(line.prompts)
+    await line.say("وش قلت لي عن مدة ساند؟")
+    assert transcript(line) == "قلت لك: مدة صرف تعويض ساند 12 شهراً." and len(line.prompts) == asked
+    line.replies.append("ما ذكرت لك هذا بعد. سن التقاعد 65 سنة.")
+    await line.say("وش قلت لي عن سن التقاعد؟")
+    assert agent.RECALL_NOTE in json.dumps(line.prompts[-1]["messages"], ensure_ascii=False)
+
+
+async def test_a_server_that_stands_still_says_so(caplog):
+    from gosi import server
+    watch = asyncio.create_task(server._watch_for_holdups(every=0.01, notice=0.05))
+    await asyncio.sleep(0.05)
+    assert "stood still" not in caplog.text
+    time.sleep(0.15)  # noqa: ASYNC251 - the very thing it is there to notice
+    await asyncio.sleep(0.05)
+    watch.cancel()
+    assert "stood still" in caplog.text

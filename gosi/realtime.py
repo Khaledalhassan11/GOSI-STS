@@ -588,9 +588,13 @@ class RealtimeSession:
             await self._speak_line(agent.SERVICES_REPLIES[min(told, len(agent.SERVICES_REPLIES) - 1)])
             return
         self._services_told = 0
-        if script.asks_own_retirement_age(utterance, self._topic) and await self._tell_own_retirement_age(utterance):
+        told = script.recalled(utterance, self._chat_history()[:-1])
+        if told:
+            await self._speak_line(f"قلت لك: {told}")
             return
-        if await self._tell_own_early_retirement(utterance):
+        if told is None and script.asks_own_retirement_age(utterance, self._topic) and await self._tell_own_retirement_age(utterance):
+            return
+        if told is None and await self._tell_own_early_retirement(utterance):
             return
         response_id = _id("resp")
         await self._open_response(response_id)
@@ -601,7 +605,7 @@ class RealtimeSession:
         detail = script.wants_detail(utterance) or (accepts and script.offers_the_rest(offer))
         hits, context = await self._look_up(utterance, detail=detail)
         await self._send_sources(response_id, hits)
-        notes = []
+        notes = [agent.RECALL_NOTE] if told is not None else []
         if self._ended:
             notes.append(agent.ENDED_NOTE)
         if script.asks_for_more(utterance):
@@ -800,6 +804,7 @@ class RealtimeSession:
             await self._show(response_id, chunk)
             if tts_failed:
                 return  # Reported once; the text still reaches the screen.
+            written = time.perf_counter()
             try:
                 await self._voice(response_id, chunk, rendered)
             except Exception as exc:  # noqa: BLE001 - CancelledError is not an Exception
@@ -807,7 +812,7 @@ class RealtimeSession:
                 await self.send_error(f"Speech synthesis failed: {exc}", "tts_error")
                 return
             if first and rendered:
-                logger.info("first sentence out in %.0f ms", (time.perf_counter() - t0) * 1000)
+                logger.info("first sentence out in %.0f ms (written after %.0f)", (time.perf_counter() - t0) * 1000, (written - t0) * 1000)
 
         try:
             for round_no in range(MAX_TOOL_ROUNDS + 1):

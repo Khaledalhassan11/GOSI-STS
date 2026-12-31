@@ -66,6 +66,7 @@ def missing_keys() -> list[str]:
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
+    held_up = asyncio.create_task(_watch_for_holdups())
     # Pay the model-loading cost at boot, not on the first thing a caller says.
     ensure_model()
     if not knowledge.load().chunks:
@@ -86,6 +87,7 @@ async def lifespan(_app: FastAPI):
     try:
         yield
     finally:
+        held_up.cancel()
         fresh.cancel()
         voice.cancel()
         catching_up.cancel()
@@ -136,6 +138,16 @@ async def service() -> dict:
 
 _calls = 0
 _tidying: asyncio.TimerHandle | None = None
+
+
+async def _watch_for_holdups(every: float = 0.5, notice: float = 0.7) -> None:
+    """Say in the log when the whole server stood still: otherwise a slow answer looks like a slow line."""
+    clock = asyncio.get_running_loop().time
+    while True:
+        due = clock() + every
+        await asyncio.sleep(every)
+        if (late := clock() - due) > notice:
+            logger.warning("The server stood still for %.1f s, with %d calls", late, _calls)
 
 
 def _tidy() -> None:

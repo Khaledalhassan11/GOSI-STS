@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 
-from gosi import config
+from gosi import config, knowledge
 
 
 def normalise(text: str) -> str:
@@ -157,6 +157,46 @@ _WAIT = re.compile(
 def asks_to_wait(text: str) -> bool:
     """ "لحظة", "ثانية بس": nothing to answer, only a line to keep open."""
     return bool(_WAIT.fullmatch(normalise(text)))
+
+
+_SAID_BEFORE = re.compile(
+    r"(?:وش|ايش|شو|كم|ماذا|متي|وين) (?:هو |هي )?(?:اللي |الي )?(?:انت |انتي )?(?:قلتلي|قلتيلي|قلته|قلتي|قلت|ذكرته|ذكرتي|ذكرت)(?: لي)?\b"
+    r"|\b(?:قلت|قلتي|قلتلي) (?:لي )?(?:كم|وش|ايش)\b|\bذكر(?:ني|يني) (?:ب|كم|وش|ايش)"
+)
+_FIRST = re.compile(r"(?:في|ب) ?(?:ال)?بدايه|اول (?:المكالمه|شي|مره)|في الاول|بالاول")
+_WHEN_SAID = re.compile(rf"{_FIRST.pattern}|(?:من |قبل )(?:شوي|شويه|قليل|لحظات)|قبل|عن|طيب|لو سمحت|\b(?:هو|هي|كان|كانت)\b")
+
+
+def recalled(text: str, history: list[dict]) -> str | None:
+    """What the caller was told about the thing in "وش قلت لي عن سن التقاعد؟", word for word.
+
+    Not left to the model: asked for an age it had given eleven turns before, it
+    worked out another. "" when the call holds no such answer; None for any other question.
+    """
+    folded = normalise(text)
+    if len(folded.split()) > 14 or not _SAID_BEFORE.search(folded):
+        return None
+    wanted = set(knowledge.tokens(_WHEN_SAID.sub(" ", _SAID_BEFORE.sub(" ", folded))))
+    if not wanted:
+        return None
+
+    def names(word: str, said: str) -> bool:  # "سن تقاعدك" for "سن التقاعد", but not "سنة" for "سن"
+        ending = "(?:ت?(?:ك|كم|ي|ه|ها|هم))?" if len(word) > 2 else "(?:ك|كم|ي)?"
+        return bool(re.search(rf"\b[وف]?[بل]?(?:ال|ل)?{re.escape(word)}{ending}\b", said))
+
+    told, asked = [], ""
+    for message in history:
+        if message["role"] == "user":
+            asked = message["content"]
+        elif _SAID_BEFORE.search(normalise(asked)) is None:
+            said = normalise(message["content"])
+            if any(names(w, said) for w in wanted) and all(names(w, f"{normalise(asked)} {said}") for w in wanted):
+                told.append(message["content"])
+    if not told:
+        return ""
+    answer = told[0] if _FIRST.search(folded) else told[-1]
+    question = last_question(answer)
+    return answer[: answer.rindex(question)].strip() or answer if question and question in answer else answer
 
 
 _STOPS_SHORT = re.compile(

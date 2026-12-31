@@ -28,6 +28,8 @@ Open http://127.0.0.1:7860/ and press «ابدأ المكالمة». Calls are r
    others belong to the voice, below, and may stay empty.
 3. When the deploy is live, open its `https://….onrender.com` address and log in.
 
+- **Callers at once:** 15 on the smallest plan (`MAX_CALLS`); the next one hears that all lines are busy.
+  Every push measures this with `tests/callers.py`, within that plan's half processor and 512 MB.
 - **Voice:** Wittify answers only inside Saudi Arabia, so on Render (`WITTIFY_VIA=browser`) the caller's
   browser holds the connection to it and passes the sound on (`demo/ws/wittify-relay.js`). A caller
   abroad reads the answers but does not hear them. The browser needs the key for this: it is given one
