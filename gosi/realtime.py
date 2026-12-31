@@ -557,6 +557,11 @@ class RealtimeSession:
             if manners == "bye":
                 await self._end_call(max(0.0, self._playing_until - time.monotonic()))
             return
+        if script.asks_to_wait(utterance):
+            answered = self._last_answer, self._last_answer_audio
+            await self._speak_line(config.WAIT_REPLY)
+            self._last_answer, self._last_answer_audio = answered  # "أعد" after the pause means the answer before it
+            return
         if script.asks_what_we_offer(utterance) or (self._services_told and script.asks_for_more(utterance)):
             told = self._services_told if script.asks_for_more(utterance) else 0
             self._services_told = told + 1
@@ -591,8 +596,8 @@ class RealtimeSession:
         self._last_context = context
         # Nothing to weigh where nothing was looked up.
         length = ("وافياً كما طُلب منك أعلاه" if detail else "جملتان إلى ثلاث") if context else ""
-        messages = agent.build_messages(self._chat_history(), voice=self.voice, context=context, note=" ".join(notes), length=length)
-        await self._stream_response(response_id, messages, t0=t0)
+        ask = partial(agent.build_messages, self._chat_history(), voice=self.voice, context=context, note=" ".join(notes))
+        await self._stream_response(response_id, ask(length=length), t0=t0, plain=ask() if length else None)
 
     async def _tell_own_retirement_age(self, utterance: str) -> bool:
         """When this caller retires, from GOSI's table and the age they gave; False if they gave none.
@@ -750,8 +755,13 @@ class RealtimeSession:
         messages: list[dict[str, Any]],
         *,
         t0: float,
+        plain: list[dict[str, Any]] | None = None,
     ) -> None:
-        """Speak a streamed reply, running any tools the model asks for on the way."""
+        """Speak a streamed reply, running any tools the model asks for on the way.
+
+        Now and then all of it is working and no reply: then `plain`, the same
+        question without the working, is asked instead.
+        """
         transcript_parts: list[str] = []
         rendered: list[np.ndarray] = []
         tts_failed = False
@@ -817,6 +827,11 @@ class RealtimeSession:
                     ]},
                     *({"role": "tool", "tool_call_id": c["id"], "content": r} for c, r in zip(calls, results)),
                 ]
+            if not transcript_parts and plain:
+                logger.warning("No reply after the working; asking again without it")
+                async for event in agent.speakable_chunks(agent.reply_only(providers.stream_chat(plain))):
+                    if chunk := script.without_farewell(event.get("text", "")):
+                        await speak(chunk)
             if not transcript_parts:
                 raise RuntimeError("The model returned an empty reply.")
 

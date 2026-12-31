@@ -242,6 +242,8 @@ OPENING = _env(
 FAREWELL = _env("FAREWELL", "شكراً لتواصلك مع التأمينات الاجتماعية، في أمان الله.")
 # The reply to thanks that is not yet a goodbye.
 THANKS_REPLY = _env("THANKS_REPLY", "العفو، حياك الله. تبي أساعدك بشي ثاني؟")
+# The reply to "لحظة": the line stays open.
+WAIT_REPLY = _env("WAIT_REPLY", "تفضل، خذ راحتك. أنا معك على الخط.")
 # Spoken when a turn fails outright. Silence after the caller speaks is the
 # worst outcome: they cannot tell a dropped line from an agent still thinking.
 FAILURE_REPLY = _env("FAILURE_REPLY", "عذراً، صار خلل تقني مؤقت. ممكن تعيد كلامك؟")

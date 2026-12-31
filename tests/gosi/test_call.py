@@ -213,7 +213,7 @@ async def test_thanks_brings_no_sources_and_yes_follows_the_offer(line):
 
 
 @pytest.mark.parametrize("text,courtesy", [("شكراً مع السلامة", True), ("لا شكراً", True), ("يعطيك العافية", True), ("لا", False),
-                                           ("شهادة السلامة المهنية", False), ("طيب شكراً، مع السلامة", True), ("تمام مشكور", True), ("طيب", False), ("تمام", False), ("شكراً بس كم مدة ساند", False), ("نعم", False)])
+                                           ("شهادة السلامة المهنية", False), ("طيب شكراً، مع السلامة", True), ("تمام مشكور", True), ("ممتاز، ما قصرت", True), ("ممتاز", False), ("طيب", False), ("تمام", False), ("شكراً بس كم مدة ساند", False), ("نعم", False)])
 def test_courtesy(text, courtesy):
     assert script.is_courtesy(text) is courtesy
 
@@ -732,7 +732,7 @@ def test_condolences_are_said_once():
 @pytest.mark.parametrize("written, spoken", [
     ("نعم، تقدر تخدمك الحكومية مع الخاص.", "نعم، تقدر تضم خدمتك الحكومية مع الخاص."), ("تقدر تخدمتك في الحكومة", "تقدر تضم خدمتك في الحكومة"),
     ("وعملك ما يزيد عن 59 سنة", "وعمرك ما يزيد عن 59 سنة"), ("كم كان راتبك وعملك يوم الإصابة؟", "كم كان راتبك وعمرك يوم الإصابة؟"),
-    ("30 سنة،حسب مدتك", "30 سنة، حسب مدتك"), ("راتبك وعملك في الشركة", "راتبك وعملك في الشركة"), ("خدمة تخدمك", "خدمة تخدمك"),
+    ("30 سنة،حسب مدتك", "30 سنة، حسب مدتك"), ("راتبك وعملك في الشركة", "راتبك وعملك في الشركة"), ("خدمة تخدمك", "خدمة تخدمك"), ("لو كانت وحدها ف50%", "لو كانت وحدها 50%"),
 ])
 def test_slips_of_the_model_are_put_right(written, spoken):
     assert agent.clean_for_speech(written) == spoken
@@ -754,3 +754,32 @@ def test_the_first_sound_of_a_sentence_is_kept(monkeypatch):
     heard = np.frombuffer(next(e["audio"] for e in detector.push(sound.tobytes()) if e["type"] == "speech_stopped"), np.int16)
     before = (31 - heard[0]) * vad.WINDOW / config.INPUT_SAMPLE_RATE * 1000
     assert config.VAD_SPEECH_PAD_MS <= before + 32 and 70 in heard
+
+
+@pytest.mark.parametrize("text, waits", [("لحظة", True), ("لحظة!", True), ("ثانية بس", True), ("طيب انتظر شوي", True), ("دقيقة لو سمحت", True), ("كم دقيقة ياخذ الطلب", False), ("لحظة، كم مدة ساند؟", False)])
+def test_asking_to_wait(text, waits):
+    assert script.asks_to_wait(text) is waits
+
+
+async def test_a_pause_keeps_the_line_and_the_answer(line):
+    line.replies.append("المدة 12 شهراً.")
+    await line.say("كم مدة ساند؟")
+    asked = len(line.prompts)
+    await line.say("لحظة")
+    assert line.of("response.output_audio_transcript.done")[-1]["transcript"] == config.WAIT_REPLY
+    await line.say("أعد لو سمحت")
+    assert line.of("response.output_audio_transcript.done")[-1]["transcript"] == "المدة 12 شهراً."
+    assert len(line.prompts) == asked and not line.of("gosi.call.ended")
+
+
+async def test_working_without_a_reply_is_asked_again_plainly(line):
+    line.replies += ["السؤال: مدة ساند\nالنص: [1] المدة", "المدة 12 شهراً."]
+    await line.say("كم مدة صرف تعويض ساند؟")
+    assert line.of("response.output_audio_transcript.done")[-1]["transcript"] == "المدة 12 شهراً."
+    assert not line.of("error")
+
+
+@pytest.mark.parametrize("heard, said", [("كم سنة التقاعد؟", "كم سن التقاعد؟"), ("كم سنة التقاعد المبكر", "كم سنة التقاعد المبكر"), ("كم سنة للتقاعد", "كم سنة للتقاعد"),
+                                         ("كيف استفيد من سند", "كيف استفيد من ساند"), ("أحتاج مستند", "أحتاج مستند"), ("سند قبض", "سند قبض")])
+def test_mishearings_put_right(heard, said):
+    assert providers.repair(heard) == said
